@@ -56,8 +56,8 @@
   },
   "referendum": {
     "explanation": "a public vote on a single question",
-    "count": 2,
-    "last_used": "2026-10-21"
+    "count": 3,
+    "last_used": "2026-11-29"
   },
   "ICC": {
     "explanation": "International Criminal Court, the world's war crimes court",
@@ -901,8 +901,8 @@
   },
   "Chapter 11": {
     "explanation": "bankruptcy that lets a company keep operating",
-    "count": 2,
-    "last_used": "2026-11-27"
+    "count": 3,
+    "last_used": "2026-11-29"
   },
   "stalking-horse bidder": {
     "explanation": "first offer that sets an auction's minimum price",
@@ -1286,8 +1286,8 @@
   },
   "megawatt": {
     "explanation": "unit of electrical power",
-    "count": 1,
-    "last_used": "2026-10-20"
+    "count": 2,
+    "last_used": "2026-11-29"
   },
   "API secret": {
     "explanation": "password one app uses to talk to another",
@@ -1771,8 +1771,8 @@
   },
   "benchmark": {
     "explanation": "standard test for comparing AI systems",
-    "count": 1,
-    "last_used": "2026-10-25"
+    "count": 2,
+    "last_used": "2026-11-29"
   },
   "capex": {
     "explanation": "capital expenses, e.g. data centers",
@@ -3656,8 +3656,8 @@
   },
   "TSA": {
     "explanation": "American airport security agency",
-    "count": 1,
-    "last_used": "2026-11-14"
+    "count": 2,
+    "last_used": "2026-11-29"
   },
   "Copilot": {
     "explanation": "Microsoft's AI assistant",
@@ -3856,8 +3856,8 @@
   },
   "platformization": {
     "explanation": "replacing many security tools with one vendor platform",
-    "count": 4,
-    "last_used": "2026-11-24"
+    "count": 5,
+    "last_used": "2026-11-29"
   },
   "proof point": {
     "explanation": "hard evidence behind a marketing claim",
@@ -4456,8 +4456,8 @@
   },
   "Black Hat Europe": {
     "explanation": "big hacker and security conference in London",
-    "count": 1,
-    "last_used": "2026-11-23"
+    "count": 2,
+    "last_used": "2026-11-29"
   },
   "integration": {
     "explanation": "combining a bought company into the bigger one",
@@ -4631,8 +4631,8 @@
   },
   "Gartner Magic Quadrant": {
     "explanation": "Gartner's chart ranking vendors in a category",
-    "count": 2,
-    "last_used": "2026-11-28"
+    "count": 3,
+    "last_used": "2026-11-29"
   },
   "preliminary coalition deal": {
     "explanation": "a first-draft agreement to govern together",
@@ -4706,8 +4706,8 @@
   },
   "International Stabilization Force": {
     "explanation": "foreign troops meant to keep order in Gaza",
-    "count": 1,
-    "last_used": "2026-11-28"
+    "count": 2,
+    "last_used": "2026-11-29"
   },
   "Rent Guidelines Board": {
     "explanation": "NYC panel that sets yearly rent increases",
@@ -4721,8 +4721,8 @@
   },
   "Cyber Monday": {
     "explanation": "big online shopping day after Thanksgiving weekend",
-    "count": 1,
-    "last_used": "2026-11-28"
+    "count": 2,
+    "last_used": "2026-11-29"
   },
   "conversion": {
     "explanation": "when a visitor actually buys",
@@ -4743,5 +4743,90 @@
     "explanation": "protecting the most powerful accounts, like admins",
     "count": 1,
     "last_used": "2026-11-28"
+  },
+  "alternate prime minister": {
+    "explanation": "partner waiting his turn in a rotation, keeping senior power",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "taqiyya": {
+    "explanation": "Arabic term for hiding one's true beliefs",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "Islamist": {
+    "explanation": "rooted in political Islam",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "security cabinet": {
+    "explanation": "small group of ministers making war decisions",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "MSF": {
+    "explanation": "Doctors Without Borders, international medical charity",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "convoy": {
+    "explanation": "group of ships traveling together",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "OPEC plus": {
+    "explanation": "oil producers' group led by Saudi Arabia and Russia",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "Kharg Island": {
+    "explanation": "Iran's main oil export terminal",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "KMT": {
+    "explanation": "Taiwan party favoring closer ties with China",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "DPP": {
+    "explanation": "Taiwan's ruling party, leaning toward independence",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "bulk carrier": {
+    "explanation": "ship carrying loose cargo like grain or ore",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "collateral": {
+    "explanation": "assets a lender can seize if unpaid",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "pipeline": {
+    "explanation": "the deals currently in progress",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "pre-sales": {
+    "explanation": "team helping customers before a deal is signed",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "customer success": {
+    "explanation": "team keeping customers happy after a sale",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "attribution (marketing)": {
+    "explanation": "measuring which campaigns actually produced deals",
+    "count": 1,
+    "last_used": "2026-11-29"
+  },
+  "national infrastructure": {
+    "explanation": "status that fast-tracks permits for key projects",
+    "count": 1,
+    "last_used": "2026-11-29"
   }
 }
