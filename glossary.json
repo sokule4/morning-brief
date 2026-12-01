@@ -12,7 +12,7 @@
   "Knesset": {
     "explanation": "Israel's parliament",
     "count": 10,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "Central Elections Committee": {
     "explanation": "body that approves who can run in elections",
@@ -22,7 +22,7 @@
   "Haredi": {
     "explanation": "ultra-Orthodox Jews",
     "count": 5,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "the draft": {
     "explanation": "mandatory military service",
@@ -32,7 +32,7 @@
   "Houthis": {
     "explanation": "Iran-backed rebel group controlling much of Yemen",
     "count": 6,
-    "last_used": "2026-10-29"
+    "last_used": "2026-12-01"
   },
   "Bab el-Mandeb": {
     "explanation": "narrow sea passage key to world shipping",
@@ -52,7 +52,7 @@
   "minority government": {
     "explanation": "most seats but no majority on its own",
     "count": 7,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "referendum": {
     "explanation": "a public vote on a single question",
@@ -67,17 +67,17 @@
   "valuation": {
     "explanation": "what investors say the whole company is worth",
     "count": 9,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "AI agents": {
     "explanation": "AI tools that take actions on their own",
     "count": 8,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "Series C": {
     "explanation": "a company's third big funding round",
     "count": 3,
-    "last_used": "2026-11-03"
+    "last_used": "2026-12-01"
   },
   "GTM": {
     "explanation": "go-to-market, how companies sell and market",
@@ -112,7 +112,7 @@
   "coalition": {
     "explanation": "group of parties that together form a government",
     "count": 7,
-    "last_used": "2026-11-10"
+    "last_used": "2026-12-01"
   },
   "Visa Waiver Program": {
     "explanation": "lets Israelis visit the US without a visa",
@@ -192,12 +192,12 @@
   "attorney general": {
     "explanation": "the government's top legal officer",
     "count": 5,
-    "last_used": "2026-11-12"
+    "last_used": "2026-12-01"
   },
   "state commission of inquiry": {
     "explanation": "independent investigation led by a judge",
     "count": 4,
-    "last_used": "2026-11-10"
+    "last_used": "2026-12-01"
   },
   "shadow fleet": {
     "explanation": "hidden tankers used to sneak oil past sanctions",
@@ -232,7 +232,7 @@
   "Series A": {
     "explanation": "a startup's first big institutional funding round",
     "count": 6,
-    "last_used": "2026-11-12"
+    "last_used": "2026-12-01"
   },
   "Series B": {
     "explanation": "a startup's second big funding round",
@@ -267,7 +267,7 @@
   "CRO": {
     "explanation": "chief revenue officer, the executive over all sales",
     "count": 5,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "run rate": {
     "explanation": "yearly earnings at your current pace",
@@ -382,7 +382,7 @@
   "CMO": {
     "explanation": "chief marketing officer",
     "count": 6,
-    "last_used": "2026-11-12"
+    "last_used": "2026-12-01"
   },
   "roll-up": {
     "explanation": "buying many companies and running them together",
@@ -402,7 +402,7 @@
   "creative director": {
     "explanation": "person who sets a fashion house's whole look",
     "count": 5,
-    "last_used": "2026-11-01"
+    "last_used": "2026-12-01"
   },
   "Pop Art": {
     "explanation": "art borrowing from comics and ads",
@@ -422,7 +422,7 @@
   "CENTCOM": {
     "explanation": "US military command for the Middle East",
     "count": 4,
-    "last_used": "2026-11-01"
+    "last_used": "2026-12-01"
   },
   "naval blockade": {
     "explanation": "warships stopping ships going in or out of a country",
@@ -612,7 +612,7 @@
   "Unit 8200": {
     "explanation": "Israeli army's elite intelligence tech unit",
     "count": 5,
-    "last_used": "2026-11-24"
+    "last_used": "2026-12-01"
   },
   "world model": {
     "explanation": "AI that simulates a realistic interactive environment",
@@ -727,7 +727,7 @@
   "seed round": {
     "explanation": "a startup's very first funding",
     "count": 7,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "zero trust": {
     "explanation": "nobody gets more network access than needed",
@@ -781,8 +781,8 @@
   },
   "GLP-1": {
     "explanation": "gut hormone the weight loss drugs mimic",
-    "count": 1,
-    "last_used": "2026-10-13"
+    "count": 2,
+    "last_used": "2026-12-01"
   },
   "caretaker prime minister": {
     "explanation": "PM who runs the government temporarily until a new one forms",
@@ -882,7 +882,7 @@
   "stealth": {
     "explanation": "startup operating secretly before announcing itself",
     "count": 4,
-    "last_used": "2026-11-24"
+    "last_used": "2026-12-01"
   },
   "shadow AI": {
     "explanation": "AI tools employees adopt without security approval",
@@ -1276,8 +1276,8 @@
   },
   "outcome-based pricing": {
     "explanation": "customers pay for results, not seats",
-    "count": 1,
-    "last_used": "2026-10-20"
+    "count": 2,
+    "last_used": "2026-12-01"
   },
   "public benefit corporation": {
     "explanation": "company legally required to weigh public good",
@@ -1827,7 +1827,7 @@
   "CEO": {
     "explanation": "chief executive officer",
     "count": 8,
-    "last_used": "2026-11-10"
+    "last_used": "2026-12-01"
   },
   "provenance": {
     "explanation": "ownership history of an artwork",
@@ -1886,8 +1886,8 @@
   },
   "Muslim Brotherhood": {
     "explanation": "Islamist political movement founded in Egypt",
-    "count": 1,
-    "last_used": "2026-10-26"
+    "count": 2,
+    "last_used": "2026-12-01"
   },
   "Reform Judaism": {
     "explanation": "largest liberal Jewish movement in America",
@@ -1992,7 +1992,7 @@
   "mandate": {
     "explanation": "official permission",
     "count": 5,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "prospectus": {
     "explanation": "official document a company files before listing",
@@ -2072,7 +2072,7 @@
   "CTO": {
     "explanation": "chief technology officer",
     "count": 3,
-    "last_used": "2026-11-10"
+    "last_used": "2026-12-01"
   },
   "quantum computing": {
     "explanation": "computing using particle physics to solve some problems faster",
@@ -2097,7 +2097,7 @@
   "Ra'am": {
     "explanation": "Islamist Arab party led by Mansour Abbas",
     "count": 6,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "double-envelope ballots": {
     "explanation": "votes cast away from your home polling station",
@@ -2247,7 +2247,7 @@
   "rotation": {
     "explanation": "two leaders take turns as prime minister",
     "count": 4,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "Espionage Act": {
     "explanation": "US law against leaking national defense secrets",
@@ -2261,8 +2261,8 @@
   },
   "AWS": {
     "explanation": "Amazon's cloud business renting computing power",
-    "count": 2,
-    "last_used": "2026-11-23"
+    "count": 3,
+    "last_used": "2026-12-01"
   },
   "net revenue retention": {
     "explanation": "how much existing customers spend vs. last year",
@@ -2552,7 +2552,7 @@
   "SNAP": {
     "explanation": "US food stamp program",
     "count": 3,
-    "last_used": "2026-11-18"
+    "last_used": "2026-12-01"
   },
   "brand safety": {
     "explanation": "keeping ads away from hateful or harmful content",
@@ -2892,7 +2892,7 @@
   "data center": {
     "explanation": "giant warehouses full of computers that power AI",
     "count": 3,
-    "last_used": "2026-11-08"
+    "last_used": "2026-12-01"
   },
   "moratorium": {
     "explanation": "a full, temporary pause",
@@ -2957,7 +2957,7 @@
   "go-to-market": {
     "explanation": "how a company brings its product to customers",
     "count": 5,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "White House chief of staff": {
     "explanation": "president's top aide who runs the White House",
@@ -2982,7 +2982,7 @@
   "United Torah Judaism": {
     "explanation": "Ashkenazi ultra-Orthodox party alliance",
     "count": 5,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "ANC": {
     "explanation": "African National Congress, Mandela's party",
@@ -4197,12 +4197,12 @@
   "re:Invent": {
     "explanation": "Amazon's big cloud conference",
     "count": 4,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "AWS Marketplace": {
     "explanation": "Amazon's online store for business software",
     "count": 3,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "co-sell": {
     "explanation": "sell alongside a partner",
@@ -4287,7 +4287,7 @@
   "exit": {
     "explanation": "when investors get paid because a company is sold or goes public",
     "count": 4,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-01"
   },
   "previews": {
     "explanation": "early screenings before a film officially opens",
@@ -4491,8 +4491,8 @@
   },
   "Trainium": {
     "explanation": "Amazon's own AI chips",
-    "count": 1,
-    "last_used": "2026-11-24"
+    "count": 2,
+    "last_used": "2026-12-01"
   },
   "controlling shareholder": {
     "explanation": "owner whose stake gives control of a company",
@@ -4641,8 +4641,8 @@
   },
   "first reading": {
     "explanation": "first of three full Knesset votes on a bill",
-    "count": 1,
-    "last_used": "2026-11-27"
+    "count": 2,
+    "last_used": "2026-12-01"
   },
   "false flag": {
     "explanation": "an attack staged to blame someone else",
@@ -4706,8 +4706,8 @@
   },
   "International Stabilization Force": {
     "explanation": "foreign troops meant to keep order in Gaza",
-    "count": 2,
-    "last_used": "2026-11-29"
+    "count": 3,
+    "last_used": "2026-12-01"
   },
   "Rent Guidelines Board": {
     "explanation": "NYC panel that sets yearly rent increases",
@@ -4806,8 +4806,8 @@
   },
   "pipeline": {
     "explanation": "the deals currently in progress",
-    "count": 1,
-    "last_used": "2026-11-29"
+    "count": 2,
+    "last_used": "2026-12-01"
   },
   "pre-sales": {
     "explanation": "team helping customers before a deal is signed",
@@ -4901,8 +4901,8 @@
   },
   "procurement": {
     "explanation": "process and software for approving company purchases",
-    "count": 1,
-    "last_used": "2026-11-30"
+    "count": 2,
+    "last_used": "2026-12-01"
   },
   "expansion revenue": {
     "explanation": "existing customers buying more",
@@ -4913,5 +4913,70 @@
     "explanation": "limited set of identical copies of an artwork",
     "count": 1,
     "last_used": "2026-11-30"
+  },
+  "bereaved families": {
+    "explanation": "relatives of fallen soldiers and terror victims",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "PTSD": {
+    "explanation": "post-traumatic stress disorder",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "Judicial Selection Committee": {
+    "explanation": "the panel that picks Israel's judges",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "conscription": {
+    "explanation": "mandatory army service",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "unmanned surface vessel": {
+    "explanation": "a drone boat",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "federal poverty level": {
+    "explanation": "the US government's official income line for poverty",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "Fair Fares": {
+    "explanation": "NYC program giving half-price subway and bus rides",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "prefect": {
+    "explanation": "the French government's top official in a region",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "keynote": {
+    "explanation": "the main opening speech at a conference",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "CPU": {
+    "explanation": "the main processor in a computer",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "cash and stock": {
+    "explanation": "a deal paid partly in money, partly in shares",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "R&D": {
+    "explanation": "research and development, the people who build the product",
+    "count": 1,
+    "last_used": "2026-12-01"
+  },
+  "consumption pricing": {
+    "explanation": "paying for how much you use",
+    "count": 1,
+    "last_used": "2026-12-01"
   }
 }
