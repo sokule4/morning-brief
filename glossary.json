@@ -316,8 +316,8 @@
   },
   "technocratic government": {
     "explanation": "government run by non-political experts",
-    "count": 1,
-    "last_used": "2026-10-10"
+    "count": 2,
+    "last_used": "2026-12-02"
   },
   "ICE": {
     "explanation": "US immigration enforcement agency",
@@ -1376,13 +1376,13 @@
   },
   "Abraham Accords": {
     "explanation": "2020 normalization deals between Israel and Gulf states",
-    "count": 1,
-    "last_used": "2026-10-21"
+    "count": 2,
+    "last_used": "2026-12-02"
   },
   "DDoS": {
     "explanation": "flooding a site with fake traffic to crash it",
-    "count": 2,
-    "last_used": "2026-10-27"
+    "count": 3,
+    "last_used": "2026-12-02"
   },
   "API key": {
     "explanation": "a password letting software use a paid service",
@@ -2756,8 +2756,8 @@
   },
   "majority leader": {
     "explanation": "senator who controls what reaches the floor",
-    "count": 1,
-    "last_used": "2026-11-05"
+    "count": 2,
+    "last_used": "2026-12-02"
   },
   "House Speaker": {
     "explanation": "the leader of the House",
@@ -3251,8 +3251,8 @@
   },
   "GPU": {
     "explanation": "chips that train and run AI",
-    "count": 1,
-    "last_used": "2026-11-10"
+    "count": 2,
+    "last_used": "2026-12-02"
   },
   "foundation model": {
     "explanation": "big general-purpose AI model",
@@ -3761,8 +3761,8 @@
   },
   "meta-analysis": {
     "explanation": "study combining many earlier studies",
-    "count": 2,
-    "last_used": "2026-11-24"
+    "count": 3,
+    "last_used": "2026-12-02"
   },
   "Reich flight tax": {
     "explanation": "Nazi levy on people fleeing Germany",
@@ -3981,8 +3981,8 @@
   },
   "filibuster": {
     "explanation": "talking for hours to delay a vote",
-    "count": 1,
-    "last_used": "2026-11-18"
+    "count": 2,
+    "last_used": "2026-12-02"
   },
   "Area A": {
     "explanation": "West Bank zone under full Palestinian Authority control",
@@ -4406,8 +4406,8 @@
   },
   "secret ballot": {
     "explanation": "a vote where nobody sees how you voted",
-    "count": 1,
-    "last_used": "2026-11-23"
+    "count": 2,
+    "last_used": "2026-12-02"
   },
   "mezuzah": {
     "explanation": "small scroll case Jews hang on the doorpost",
@@ -4641,8 +4641,8 @@
   },
   "first reading": {
     "explanation": "first of three full Knesset votes on a bill",
-    "count": 2,
-    "last_used": "2026-12-01"
+    "count": 3,
+    "last_used": "2026-12-02"
   },
   "false flag": {
     "explanation": "an attack staged to blame someone else",
@@ -4831,8 +4831,8 @@
   },
   "swearing-in vote": {
     "explanation": "Knesset vote that installs a new government",
-    "count": 1,
-    "last_used": "2026-11-30"
+    "count": 2,
+    "last_used": "2026-12-02"
   },
   "interim prime minister": {
     "explanation": "caretaker leader until a new government forms",
@@ -4978,5 +4978,70 @@
     "explanation": "paying for how much you use",
     "count": 1,
     "last_used": "2026-12-01"
+  },
+  "government shutdown": {
+    "explanation": "Congress refusing to pass funding, closing agencies",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "state visit": {
+    "explanation": "highest level of official visit, with full ceremony",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "low-traffic neighborhood": {
+    "explanation": "area where through traffic is blocked",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "AI factories": {
+    "explanation": "data centers built only for AI",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "tourist tax": {
+    "explanation": "extra per-night fee charged to visitors",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "ETIAS": {
+    "explanation": "EU's new online travel authorization",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "Series E": {
+    "explanation": "late-stage round for a mature startup",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "growth equity": {
+    "explanation": "investing in fast-growing companies with real revenue",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "incident response": {
+    "explanation": "teams companies call after being hacked",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "angel investors": {
+    "explanation": "individuals investing their own money",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "billable hours": {
+    "explanation": "paid hours a firm's experts work",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "retainer": {
+    "explanation": "paying in advance to guarantee help",
+    "count": 1,
+    "last_used": "2026-12-02"
+  },
+  "acting prime minister": {
+    "explanation": "fills in when the prime minister is away",
+    "count": 1,
+    "last_used": "2026-12-02"
   }
 }
