@@ -1,18 +1,18 @@
 {
   "National Security Council": {
     "explanation": "Israeli body advising the PM on security",
-    "count": 1,
-    "last_used": "2026-10-07"
+    "count": 2,
+    "last_used": "2026-12-03"
   },
   "Shin Bet": {
     "explanation": "Israel's internal security service",
     "count": 6,
-    "last_used": "2026-11-24"
+    "last_used": "2026-12-03"
   },
   "Knesset": {
     "explanation": "Israel's parliament",
     "count": 10,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "Central Elections Committee": {
     "explanation": "body that approves who can run in elections",
@@ -22,7 +22,7 @@
   "Haredi": {
     "explanation": "ultra-Orthodox Jews",
     "count": 5,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "the draft": {
     "explanation": "mandatory military service",
@@ -47,12 +47,12 @@
   "NATO": {
     "explanation": "Western military alliance; attack on one is attack on all",
     "count": 4,
-    "last_used": "2026-11-24"
+    "last_used": "2026-12-03"
   },
   "minority government": {
     "explanation": "most seats but no majority on its own",
     "count": 7,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "referendum": {
     "explanation": "a public vote on a single question",
@@ -67,12 +67,12 @@
   "valuation": {
     "explanation": "what investors say the whole company is worth",
     "count": 9,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "AI agents": {
     "explanation": "AI tools that take actions on their own",
     "count": 8,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "Series C": {
     "explanation": "a company's third big funding round",
@@ -127,7 +127,7 @@
   "Strait of Hormuz": {
     "explanation": "narrow Gulf waterway a fifth of world oil passes",
     "count": 10,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-03"
   },
   "midterms": {
     "explanation": "US congressional elections halfway through a president's term",
@@ -232,12 +232,12 @@
   "Series A": {
     "explanation": "a startup's first big institutional funding round",
     "count": 6,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "Series B": {
     "explanation": "a startup's second big funding round",
     "count": 4,
-    "last_used": "2026-11-03"
+    "last_used": "2026-12-03"
   },
   "runtime security": {
     "explanation": "protecting software while it's actually running",
@@ -427,7 +427,7 @@
   "naval blockade": {
     "explanation": "warships stopping ships going in or out of a country",
     "count": 9,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-03"
   },
   "safety net": {
     "explanation": "backing a coalition from outside without joining it",
@@ -451,8 +451,8 @@
   },
   "RSF": {
     "explanation": "Rapid Support Forces, Sudan's paramilitary group",
-    "count": 1,
-    "last_used": "2026-10-11"
+    "count": 2,
+    "last_used": "2026-12-03"
   },
   "public matching funds": {
     "explanation": "the state matches small campaign donations",
@@ -531,8 +531,8 @@
   },
   "Kirya": {
     "explanation": "the army's headquarters in Tel Aviv",
-    "count": 2,
-    "last_used": "2026-11-30"
+    "count": 3,
+    "last_used": "2026-12-03"
   },
   "Palestinian Authority": {
     "explanation": "governs parts of the West Bank",
@@ -642,17 +642,17 @@
   "interceptor": {
     "explanation": "missile that shoots down incoming missiles",
     "count": 3,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-03"
   },
   "Brent crude": {
     "explanation": "the global oil price benchmark",
     "count": 5,
-    "last_used": "2026-10-30"
+    "last_used": "2026-12-03"
   },
   "Revolutionary Guard": {
     "explanation": "Iran's elite military force",
     "count": 7,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-03"
   },
   "submunition": {
     "explanation": "small bomblet scattered by a cluster rocket",
@@ -727,7 +727,7 @@
   "seed round": {
     "explanation": "a startup's very first funding",
     "count": 7,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "zero trust": {
     "explanation": "nobody gets more network access than needed",
@@ -981,8 +981,8 @@
   },
   "oversubscribed": {
     "explanation": "investors wanted in for more than offered",
-    "count": 3,
-    "last_used": "2026-11-20"
+    "count": 4,
+    "last_used": "2026-12-03"
   },
   "doxxing": {
     "explanation": "posting someone's personal details online",
@@ -1022,7 +1022,7 @@
   "unity government": {
     "explanation": "coalition joining the rival big parties",
     "count": 6,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-03"
   },
   "normalization": {
     "explanation": "formal diplomatic ties between countries",
@@ -1167,7 +1167,7 @@
   "MSP": {
     "explanation": "IT firms that run tech for other companies",
     "count": 3,
-    "last_used": "2026-11-05"
+    "last_used": "2026-12-03"
   },
   "supply-chain attack": {
     "explanation": "hacking victims through a vendor they trust",
@@ -1236,8 +1236,8 @@
   },
   "ultra-processed food": {
     "explanation": "industrial foods like chips and sweetened cereals",
-    "count": 2,
-    "last_used": "2026-10-20"
+    "count": 3,
+    "last_used": "2026-12-03"
   },
   "silent stroke": {
     "explanation": "a stroke with no symptoms, seen only on a scan",
@@ -1827,7 +1827,7 @@
   "CEO": {
     "explanation": "chief executive officer",
     "count": 8,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "provenance": {
     "explanation": "ownership history of an artwork",
@@ -1992,7 +1992,7 @@
   "mandate": {
     "explanation": "official permission",
     "count": 5,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "prospectus": {
     "explanation": "official document a company files before listing",
@@ -2092,12 +2092,12 @@
   "Joint List": {
     "explanation": "alliance of Arab-led parties in Israel",
     "count": 4,
-    "last_used": "2026-11-03"
+    "last_used": "2026-12-03"
   },
   "Ra'am": {
     "explanation": "Islamist Arab party led by Mansour Abbas",
     "count": 6,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "double-envelope ballots": {
     "explanation": "votes cast away from your home polling station",
@@ -2247,7 +2247,7 @@
   "rotation": {
     "explanation": "two leaders take turns as prime minister",
     "count": 4,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "Espionage Act": {
     "explanation": "US law against leaking national defense secrets",
@@ -2982,7 +2982,7 @@
   "United Torah Judaism": {
     "explanation": "Ashkenazi ultra-Orthodox party alliance",
     "count": 5,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "ANC": {
     "explanation": "African National Congress, Mandela's party",
@@ -3851,8 +3851,8 @@
   },
   "limited partners": {
     "explanation": "investors who put money into a venture fund",
-    "count": 1,
-    "last_used": "2026-11-16"
+    "count": 2,
+    "last_used": "2026-12-03"
   },
   "platformization": {
     "explanation": "replacing many security tools with one vendor platform",
@@ -3961,8 +3961,8 @@
   },
   "category creation": {
     "explanation": "inventing a new category so you're not compared to rivals",
-    "count": 2,
-    "last_used": "2026-11-25"
+    "count": 3,
+    "last_used": "2026-12-03"
   },
   "repositioning": {
     "explanation": "changing how the market sees you",
@@ -3996,8 +3996,8 @@
   },
   "Quad": {
     "explanation": "US partnership with Australia, India and Japan",
-    "count": 1,
-    "last_used": "2026-11-18"
+    "count": 2,
+    "last_used": "2026-12-03"
   },
   "dirty bomb": {
     "explanation": "explosive that spreads radioactive material",
@@ -4202,7 +4202,7 @@
   "AWS Marketplace": {
     "explanation": "Amazon's online store for business software",
     "count": 3,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-03"
   },
   "co-sell": {
     "explanation": "sell alongside a partner",
@@ -4281,8 +4281,8 @@
   },
   "venture capital fund": {
     "explanation": "fund investing in young startups for a stake",
-    "count": 1,
-    "last_used": "2026-11-21"
+    "count": 2,
+    "last_used": "2026-12-03"
   },
   "exit": {
     "explanation": "when investors get paid because a company is sold or goes public",
@@ -4596,8 +4596,8 @@
   },
   "agentic commerce": {
     "explanation": "shopping done with the help of AI agents",
-    "count": 1,
-    "last_used": "2026-11-26"
+    "count": 2,
+    "last_used": "2026-12-03"
   },
   "hatchet job": {
     "explanation": "a deliberately damaging attack piece",
@@ -5043,5 +5043,80 @@
     "explanation": "fills in when the prime minister is away",
     "count": 1,
     "last_used": "2026-12-02"
+  },
+  "B'Yachad": {
+    "explanation": "Bennett and Lapid's joint party",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "Arrow 4": {
+    "explanation": "Israel's next-generation ballistic missile interceptor",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "metastasize": {
+    "explanation": "spread like a disease",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "paramilitary": {
+    "explanation": "armed force outside the regular army",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "holding company": {
+    "explanation": "company whose business is owning other businesses",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "Giving Pledge": {
+    "explanation": "billionaires' promise to give away half their wealth",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "chametz": {
+    "explanation": "leavened food Jews may not own on Passover",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "RAVEC": {
+    "explanation": "UK committee deciding who gets royal police protection",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "working royal": {
+    "explanation": "royal who carries out official duties",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "opportunity fund": {
+    "explanation": "VC fund for bigger later rounds in its own companies",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "follow-on investing": {
+    "explanation": "putting more money into companies a fund already backs",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "facial authentication": {
+    "explanation": "using your face to unlock or log in",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "strategic investor": {
+    "explanation": "company in the same industry investing, not a VC",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "design partner": {
+    "explanation": "early customer that helps shape a product",
+    "count": 1,
+    "last_used": "2026-12-03"
+  },
+  "agent experience": {
+    "explanation": "making websites usable by AI agents",
+    "count": 1,
+    "last_used": "2026-12-03"
   }
 }
