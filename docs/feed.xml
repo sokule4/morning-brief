@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.04.26 · Bennett&#x27;s party walks out, Rubio&#x27;s doubts, Aikido at $4B</title>
+      <description>Six of Naftali Bennett&#x27;s own lawmakers break with him to back Gadi Eisenkot; Marco Rubio privately tells NATO that Russia isn&#x27;t serious about peace; Belgium&#x27;s Aikido raises 370 million dollars at a four billion dollar valuation.</description>
+      <pubDate>Fri, 04 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-04.mp3" length="8593148" type="audio/mpeg"/>
+      <itunes:duration>1432</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.03.26 · Bennett draws a line, Buffett dies, Cyberstarts&#x27; $460M</title>
       <description>Naftali Bennett rules out a government that relies on the Joint List as Eisenkot&#x27;s deadline nears; Warren Buffett dies at ninety-six; Israel&#x27;s Cyberstarts raises four hundred sixty million dollars to keep backing its cyber companies.</description>
       <pubDate>Thu, 03 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-10-08</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-08.mp3" length="10697709" type="audio/mpeg"/>
       <itunes:duration>1782</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10.07.26 · Three years since October 7, and a race to the ballot box</title>
-      <description>Israel marks three years since October 7; Arab parties cleared for the October 27 election; a 450 million dollar Van Gogh and Cézanne sale heads to New York.</description>
-      <pubDate>Wed, 07 Oct 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-07</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-07.mp3" length="7141773" type="audio/mpeg"/>
-      <itunes:duration>1190</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
