@@ -51,8 +51,8 @@
   },
   "minority government": {
     "explanation": "most seats but no majority on its own",
-    "count": 7,
-    "last_used": "2026-12-03"
+    "count": 8,
+    "last_used": "2026-12-04"
   },
   "referendum": {
     "explanation": "a public vote on a single question",
@@ -166,8 +166,8 @@
   },
   "sovereign wealth fund": {
     "explanation": "a government's investment fund",
-    "count": 1,
-    "last_used": "2026-10-08"
+    "count": 2,
+    "last_used": "2026-12-04"
   },
   "old masters": {
     "explanation": "major European painters from before about 1800",
@@ -421,8 +421,8 @@
   },
   "CENTCOM": {
     "explanation": "US military command for the Middle East",
-    "count": 4,
-    "last_used": "2026-12-01"
+    "count": 5,
+    "last_used": "2026-12-04"
   },
   "naval blockade": {
     "explanation": "warships stopping ships going in or out of a country",
@@ -586,8 +586,8 @@
   },
   "CISO": {
     "explanation": "chief information security officer, head of a company's security",
-    "count": 4,
-    "last_used": "2026-11-28"
+    "count": 5,
+    "last_used": "2026-12-04"
   },
   "CIRM": {
     "explanation": "cyber incident response management",
@@ -646,8 +646,8 @@
   },
   "Brent crude": {
     "explanation": "the global oil price benchmark",
-    "count": 5,
-    "last_used": "2026-12-03"
+    "count": 6,
+    "last_used": "2026-12-04"
   },
   "Revolutionary Guard": {
     "explanation": "Iran's elite military force",
@@ -746,8 +746,8 @@
   },
   "post-quantum cryptography": {
     "explanation": "encryption quantum computers can't break",
-    "count": 3,
-    "last_used": "2026-11-24"
+    "count": 4,
+    "last_used": "2026-12-04"
   },
   "Q-Day": {
     "explanation": "day quantum computers can crack today's encryption",
@@ -1236,8 +1236,8 @@
   },
   "ultra-processed food": {
     "explanation": "industrial foods like chips and sweetened cereals",
-    "count": 3,
-    "last_used": "2026-12-03"
+    "count": 4,
+    "last_used": "2026-12-04"
   },
   "silent stroke": {
     "explanation": "a stroke with no symptoms, seen only on a scan",
@@ -1726,8 +1726,8 @@
   },
   "prediction markets": {
     "explanation": "sites where people bet money on outcomes",
-    "count": 4,
-    "last_used": "2026-11-04"
+    "count": 5,
+    "last_used": "2026-12-04"
   },
   "manslaughter": {
     "explanation": "a killing without proof of a plan to kill",
@@ -2331,8 +2331,8 @@
   },
   "defense tech": {
     "explanation": "technology built for militaries",
-    "count": 1,
-    "last_used": "2026-10-31"
+    "count": 2,
+    "last_used": "2026-12-04"
   },
   "exit (startup)": {
     "explanation": "a startup being sold or going public",
@@ -2696,8 +2696,8 @@
   },
   "chief growth officer": {
     "explanation": "executive owning marketing and other growth levers",
-    "count": 1,
-    "last_used": "2026-11-04"
+    "count": 2,
+    "last_used": "2026-12-04"
   },
   "CFO": {
     "explanation": "chief financial officer, in charge of money, planning and investors",
@@ -4686,8 +4686,8 @@
   },
   "product-led growth": {
     "explanation": "the product itself brings in customers",
-    "count": 1,
-    "last_used": "2026-11-27"
+    "count": 2,
+    "last_used": "2026-12-04"
   },
   "Rust": {
     "explanation": "a fast, safe programming language",
@@ -5046,8 +5046,8 @@
   },
   "B'Yachad": {
     "explanation": "Bennett and Lapid's joint party",
-    "count": 1,
-    "last_used": "2026-12-03"
+    "count": 2,
+    "last_used": "2026-12-04"
   },
   "Arrow 4": {
     "explanation": "Israel's next-generation ballistic missile interceptor",
@@ -5118,5 +5118,80 @@
     "explanation": "making websites usable by AI agents",
     "count": 1,
     "last_used": "2026-12-03"
+  },
+  "Kremlin": {
+    "explanation": "Russia's government",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "court-martial": {
+    "explanation": "a military court",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "Jewish Federations of North America": {
+    "explanation": "umbrella group for local Jewish charities",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "delisted": {
+    "explanation": "removed from the stock exchange",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "Competition Commissioner": {
+    "explanation": "Israel's antitrust regulator",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "social media embargo": {
+    "explanation": "ban on critics posting before release",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "Asscher cut": {
+    "explanation": "square diamond cut with clipped corners",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "seven-figure sale": {
+    "explanation": "a sale over a million dollars",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "RSNA": {
+    "explanation": "big annual radiology meeting",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "trade secrets": {
+    "explanation": "confidential business information",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "forward-deployed teams": {
+    "explanation": "engineers working inside the customer's environment",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "remediation": {
+    "explanation": "fixing security problems",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "high-touch": {
+    "explanation": "selling with lots of personal attention",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "hedge fund": {
+    "explanation": "investment pool that bets on stocks rising or falling",
+    "count": 1,
+    "last_used": "2026-12-04"
+  },
+  "special envoy": {
+    "explanation": "a president's personal negotiator",
+    "count": 1,
+    "last_used": "2026-12-04"
   }
 }
