@@ -606,8 +606,8 @@
   },
   "threat intelligence": {
     "explanation": "research on who's attacking and how",
-    "count": 1,
-    "last_used": "2026-10-12"
+    "count": 2,
+    "last_used": "2026-12-06"
   },
   "Unit 8200": {
     "explanation": "Israeli army's elite intelligence tech unit",
@@ -826,8 +826,8 @@
   },
   "subpoena": {
     "explanation": "legal order to testify",
-    "count": 1,
-    "last_used": "2026-10-14"
+    "count": 2,
+    "last_used": "2026-12-06"
   },
   "AIPAC": {
     "explanation": "main pro-Israel lobbying group in Washington",
@@ -2301,8 +2301,8 @@
   },
   "Pentagon": {
     "explanation": "US Defense Department headquarters",
-    "count": 1,
-    "last_used": "2026-10-30"
+    "count": 2,
+    "last_used": "2026-12-06"
   },
   "Controlled Unclassified Information": {
     "explanation": "sensitive but not secret government data",
@@ -3791,8 +3791,8 @@
   },
   "newsjacking": {
     "explanation": "jumping on a big headline to promote yourself",
-    "count": 1,
-    "last_used": "2026-11-15"
+    "count": 2,
+    "last_used": "2026-12-06"
   },
   "wiretap": {
     "explanation": "secretly listening in on someone's phone calls",
@@ -3821,8 +3821,8 @@
   },
   "earnings report": {
     "explanation": "results public companies release every three months",
-    "count": 1,
-    "last_used": "2026-11-16"
+    "count": 2,
+    "last_used": "2026-12-06"
   },
   "primary care": {
     "explanation": "everyday doctor visits, not specialists",
@@ -4011,8 +4011,8 @@
   },
   "stock buyback": {
     "explanation": "company buys its own shares to return cash",
-    "count": 1,
-    "last_used": "2026-11-18"
+    "count": 2,
+    "last_used": "2026-12-06"
   },
   "dividend": {
     "explanation": "cash payout to shareholders",
@@ -4171,8 +4171,8 @@
   },
   "harvest now, decrypt later": {
     "explanation": "steal encrypted data now, crack it with quantum later",
-    "count": 1,
-    "last_used": "2026-11-20"
+    "count": 2,
+    "last_used": "2026-12-06"
   },
   "post-quantum": {
     "explanation": "security built to survive quantum computers",
@@ -4231,8 +4231,8 @@
   },
   "draft evader": {
     "explanation": "someone who ignores a military call-up",
-    "count": 1,
-    "last_used": "2026-11-21"
+    "count": 2,
+    "last_used": "2026-12-06"
   },
   "stun grenade": {
     "explanation": "device with a loud bang and flash to scatter crowds",
@@ -4536,8 +4536,8 @@
   },
   "export controls": {
     "explanation": "rules on which countries can buy advanced tech",
-    "count": 1,
-    "last_used": "2026-11-25"
+    "count": 2,
+    "last_used": "2026-12-06"
   },
   "chief compliance officer": {
     "explanation": "executive who makes sure a company follows the law",
@@ -4981,8 +4981,8 @@
   },
   "government shutdown": {
     "explanation": "Congress refusing to pass funding, closing agencies",
-    "count": 1,
-    "last_used": "2026-12-02"
+    "count": 2,
+    "last_used": "2026-12-06"
   },
   "state visit": {
     "explanation": "highest level of official visit, with full ceremony",
@@ -5233,5 +5233,75 @@
     "explanation": "historic Jewish quarter in Moroccan cities",
     "count": 1,
     "last_used": "2026-12-05"
+  },
+  "confidence vote": {
+    "explanation": "Knesset vote approving a new government",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "Agudat Yisrael": {
+    "explanation": "Hasidic faction of United Torah Judaism",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "friendly fire": {
+    "explanation": "being hit by your own side by mistake",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "security guarantees": {
+    "explanation": "allies' promises to protect a country after a war",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "hanukkiah": {
+    "explanation": "the nine-branched Hanukkah menorah",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "key man risk": {
+    "explanation": "danger when a company depends on one person",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "heir apparent": {
+    "explanation": "an official successor",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "generative AI": {
+    "explanation": "AI that writes text, code and images",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "NSA": {
+    "explanation": "America's signals intelligence agency",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "Met Gala": {
+    "explanation": "fashion's biggest night, at New York's Met museum",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "cummerbund": {
+    "explanation": "wide fabric sash worn around the waist",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "guerrilla marketing": {
+    "explanation": "low-cost, surprise tactics to grab attention",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "AI-native": {
+    "explanation": "built around AI from the start",
+    "count": 1,
+    "last_used": "2026-12-06"
+  },
+  "cryptanalysis": {
+    "explanation": "breaking codes",
+    "count": 1,
+    "last_used": "2026-12-06"
   }
 }
