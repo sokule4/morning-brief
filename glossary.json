@@ -491,8 +491,8 @@
   },
   "SASE": {
     "explanation": "networking and security delivered together from the cloud",
-    "count": 2,
-    "last_used": "2026-11-22"
+    "count": 3,
+    "last_used": "2026-12-07"
   },
   "MDR": {
     "explanation": "managed detection and response, round-the-clock attack monitoring",
@@ -2161,8 +2161,8 @@
   },
   "ad-tech": {
     "explanation": "software that buys and places online ads",
-    "count": 2,
-    "last_used": "2026-11-03"
+    "count": 3,
+    "last_used": "2026-12-07"
   },
   "real-time bidding": {
     "explanation": "instant auction deciding which ad you see",
@@ -2726,8 +2726,8 @@
   },
   "method dressing": {
     "explanation": "outfits that reference a character or story",
-    "count": 1,
-    "last_used": "2026-11-04"
+    "count": 2,
+    "last_used": "2026-12-07"
   },
   "Horizon Europe": {
     "explanation": "the EU's huge research funding program",
@@ -3416,13 +3416,13 @@
   },
   "kibbutz": {
     "explanation": "one of Israel's collective farming communities",
-    "count": 1,
-    "last_used": "2026-11-12"
+    "count": 2,
+    "last_used": "2026-12-07"
   },
   "drip irrigation": {
     "explanation": "feeding water drop by drop to a plant's roots",
-    "count": 1,
-    "last_used": "2026-11-12"
+    "count": 2,
+    "last_used": "2026-12-07"
   },
   "residency": {
     "explanation": "a run of shows in one venue",
@@ -3581,8 +3581,8 @@
   },
   "severance": {
     "explanation": "pay given to laid-off workers",
-    "count": 1,
-    "last_used": "2026-11-13"
+    "count": 2,
+    "last_used": "2026-12-07"
   },
   "fiscal year": {
     "explanation": "a company's twelve-month accounting year",
@@ -3791,8 +3791,8 @@
   },
   "newsjacking": {
     "explanation": "jumping on a big headline to promote yourself",
-    "count": 2,
-    "last_used": "2026-12-06"
+    "count": 3,
+    "last_used": "2026-12-07"
   },
   "wiretap": {
     "explanation": "secretly listening in on someone's phone calls",
@@ -4171,8 +4171,8 @@
   },
   "harvest now, decrypt later": {
     "explanation": "steal encrypted data now, crack it with quantum later",
-    "count": 2,
-    "last_used": "2026-12-06"
+    "count": 3,
+    "last_used": "2026-12-07"
   },
   "post-quantum": {
     "explanation": "security built to survive quantum computers",
@@ -4761,8 +4761,8 @@
   },
   "security cabinet": {
     "explanation": "small group of ministers making war decisions",
-    "count": 1,
-    "last_used": "2026-11-29"
+    "count": 2,
+    "last_used": "2026-12-07"
   },
   "MSF": {
     "explanation": "Doctors Without Borders, international medical charity",
@@ -5121,8 +5121,8 @@
   },
   "Kremlin": {
     "explanation": "Russia's government",
-    "count": 1,
-    "last_used": "2026-12-04"
+    "count": 2,
+    "last_used": "2026-12-07"
   },
   "court-martial": {
     "explanation": "a military court",
@@ -5236,8 +5236,8 @@
   },
   "confidence vote": {
     "explanation": "Knesset vote approving a new government",
-    "count": 1,
-    "last_used": "2026-12-06"
+    "count": 2,
+    "last_used": "2026-12-07"
   },
   "Agudat Yisrael": {
     "explanation": "Hasidic faction of United Torah Judaism",
@@ -5246,8 +5246,8 @@
   },
   "friendly fire": {
     "explanation": "being hit by your own side by mistake",
-    "count": 1,
-    "last_used": "2026-12-06"
+    "count": 2,
+    "last_used": "2026-12-07"
   },
   "security guarantees": {
     "explanation": "allies' promises to protect a country after a war",
@@ -5303,5 +5303,65 @@
     "explanation": "breaking codes",
     "count": 1,
     "last_used": "2026-12-06"
+  },
+  "Mizrahi": {
+    "explanation": "Jews with Middle Eastern or North African roots",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "Central Command": {
+    "explanation": "US military's Middle East headquarters",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "MI6": {
+    "explanation": "Britain's foreign intelligence service",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "primary": {
+    "explanation": "party's own election to pick its candidate",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "ASIO": {
+    "explanation": "Australia's domestic intelligence agency",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "Royal Commission": {
+    "explanation": "powerful official inquiry in Australia or Britain",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "behavioral biometrics": {
+    "explanation": "recognizing people by how they type and swipe",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "SD-WAN": {
+    "explanation": "software managing a company's network across offices",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "earn-out": {
+    "explanation": "extra sale money paid if targets are hit",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "cryptographic inventory": {
+    "explanation": "list of everywhere a company uses encryption",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "National Cyber Directorate": {
+    "explanation": "Israel's government body for national cyber defense",
+    "count": 1,
+    "last_used": "2026-12-07"
+  },
+  "false positives": {
+    "explanation": "alerts that turn out to be nothing",
+    "count": 1,
+    "last_used": "2026-12-07"
   }
 }
