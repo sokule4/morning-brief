@@ -386,8 +386,8 @@
   },
   "roll-up": {
     "explanation": "buying many companies and running them together",
-    "count": 1,
-    "last_used": "2026-10-10"
+    "count": 2,
+    "last_used": "2026-12-08"
   },
   "SaaS": {
     "explanation": "software sold as a subscription",
@@ -1026,8 +1026,8 @@
   },
   "normalization": {
     "explanation": "formal diplomatic ties between countries",
-    "count": 1,
-    "last_used": "2026-10-18"
+    "count": 2,
+    "last_used": "2026-12-08"
   },
   "Angelus": {
     "explanation": "Catholic Sunday noon prayer led by the Pope",
@@ -2836,8 +2836,8 @@
   },
   "Talpiot": {
     "explanation": "the army's elite science program",
-    "count": 2,
-    "last_used": "2026-11-15"
+    "count": 3,
+    "last_used": "2026-12-08"
   },
   "SOC": {
     "explanation": "security operations center, the team watching for attacks",
@@ -3416,8 +3416,8 @@
   },
   "kibbutz": {
     "explanation": "one of Israel's collective farming communities",
-    "count": 2,
-    "last_used": "2026-12-07"
+    "count": 3,
+    "last_used": "2026-12-08"
   },
   "drip irrigation": {
     "explanation": "feeding water drop by drop to a plant's roots",
@@ -4016,8 +4016,8 @@
   },
   "dividend": {
     "explanation": "cash payout to shareholders",
-    "count": 1,
-    "last_used": "2026-11-18"
+    "count": 2,
+    "last_used": "2026-12-08"
   },
   "CMA Awards": {
     "explanation": "Country Music Association's yearly awards show",
@@ -4981,8 +4981,8 @@
   },
   "government shutdown": {
     "explanation": "Congress refusing to pass funding, closing agencies",
-    "count": 2,
-    "last_used": "2026-12-06"
+    "count": 3,
+    "last_used": "2026-12-08"
   },
   "state visit": {
     "explanation": "highest level of official visit, with full ceremony",
@@ -5026,8 +5026,8 @@
   },
   "angel investors": {
     "explanation": "individuals investing their own money",
-    "count": 1,
-    "last_used": "2026-12-02"
+    "count": 2,
+    "last_used": "2026-12-08"
   },
   "billable hours": {
     "explanation": "paid hours a firm's experts work",
@@ -5121,8 +5121,8 @@
   },
   "Kremlin": {
     "explanation": "Russia's government",
-    "count": 2,
-    "last_used": "2026-12-07"
+    "count": 3,
+    "last_used": "2026-12-08"
   },
   "court-martial": {
     "explanation": "a military court",
@@ -5171,8 +5171,8 @@
   },
   "forward-deployed teams": {
     "explanation": "engineers working inside the customer's environment",
-    "count": 1,
-    "last_used": "2026-12-04"
+    "count": 2,
+    "last_used": "2026-12-08"
   },
   "remediation": {
     "explanation": "fixing security problems",
@@ -5236,8 +5236,8 @@
   },
   "confidence vote": {
     "explanation": "Knesset vote approving a new government",
-    "count": 2,
-    "last_used": "2026-12-07"
+    "count": 3,
+    "last_used": "2026-12-08"
   },
   "Agudat Yisrael": {
     "explanation": "Hasidic faction of United Torah Judaism",
@@ -5363,5 +5363,130 @@
     "explanation": "alerts that turn out to be nothing",
     "count": 1,
     "last_used": "2026-12-07"
+  },
+  "national security adviser": {
+    "explanation": "the prime minister's top security aide",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "religion and state status quo": {
+    "explanation": "old arrangement on Shabbat, marriage and religion",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Treasury Secretary": {
+    "explanation": "US official in charge of the nation's finances",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Federal Reserve": {
+    "explanation": "the US central bank, the Fed",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "inflation": {
+    "explanation": "rising prices",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "interest rates": {
+    "explanation": "the cost of borrowing money",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "nuclear umbrella": {
+    "explanation": "a promise to defend an ally with nuclear weapons",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "fiscal": {
+    "explanation": "about the government's budget",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Doha Forum": {
+    "explanation": "Qatar's yearly international policy conference",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Claims Conference": {
+    "explanation": "group negotiating compensation for Holocaust survivors",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Lean (proof language)": {
+    "explanation": "computer language that checks math proofs",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "pre-IPO investor": {
+    "explanation": "buys shares before a company lists on the stock market",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Tel Aviv Stock Exchange": {
+    "explanation": "Israel's stock market",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "awards season": {
+    "explanation": "stretch from December to the Oscars of film and TV prizes",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Golden Globes": {
+    "explanation": "Hollywood's first big awards night of the season",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Cecil B. DeMille Award": {
+    "explanation": "the Golden Globes' lifetime achievement prize",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Crown corporation": {
+    "explanation": "a company owned by the Canadian government",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Nakba": {
+    "explanation": "Arabic for catastrophe; Palestinian displacement in 1948",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "rebrand": {
+    "explanation": "a new name and look for a company",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "progressive overload": {
+    "explanation": "slowly asking your muscles to do more",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "Team8": {
+    "explanation": "Tel Aviv cyber venture fund and startup factory",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "contrarian positioning": {
+    "explanation": "saying the opposite of what the category says",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "FedRAMP": {
+    "explanation": "US government security approval for cloud software",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "crypto agility": {
+    "explanation": "ability to swap encryption quickly when standards change",
+    "count": 1,
+    "last_used": "2026-12-08"
+  },
+  "data residency": {
+    "explanation": "rules that data stay inside a country",
+    "count": 1,
+    "last_used": "2026-12-08"
   }
 }
