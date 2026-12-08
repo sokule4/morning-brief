@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.08.26 · Eisenkot&#x27;s vote countdown, a Fed hike, Securonix&#x27;s $800M buy</title>
+      <description>Gadi Eisenkot races to win a Knesset confidence vote as the Haredi rabbis weigh joining; the Federal Reserve is expected to raise interest rates on Wednesday; Securonix agrees to buy OpenText&#x27;s Webroot and Carbonite business for 800 million dollars</description>
+      <pubDate>Tue, 08 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-08</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-08.mp3" length="7831820" type="audio/mpeg"/>
+      <itunes:duration>1305</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.07.26 · Eisenkot forms a government, Schumer bows out, Visa-BioCatch</title>
       <description>Gadi Eisenkot tells President Herzog he has formed Israel&#x27;s thirty-eighth government, with a swearing-in eyed for Wednesday; Chuck Schumer says he won&#x27;t run again in twenty twenty-eight; Visa completes its 2.4 billion dollar purchase of Israel&#x27;s BioCatch.</description>
       <pubDate>Mon, 07 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-10-12</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-12.mp3" length="9575949" type="audio/mpeg"/>
       <itunes:duration>1595</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10.11.26 · An American killed in Riyadh, and a race to the threshold</title>
-      <description>The Riyadh airport death toll climbs to twelve including an American as Trump weighs strikes; Gantz and Winter refuse to quit Israel&#x27;s election race; Florence Pugh&#x27;s East of Eden tops Netflix.</description>
-      <pubDate>Sun, 11 Oct 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-11</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-11.mp3" length="10448013" type="audio/mpeg"/>
-      <itunes:duration>1741</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
