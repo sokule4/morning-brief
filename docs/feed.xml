@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.09.26 · Eisenkot&#x27;s vote day set, AfD&#x27;s first state, a $150M seed</title>
+      <description>Gadi Eisenkot&#x27;s government heads to a Knesset confidence vote on Thursday as a key lawmaker quits and the Haredi deal stays unsigned; Germany&#x27;s far-right AfD wins control of a state government for the first time; Israeli founder Ofer Ben-Noon is reportedly raising a record 150 million dollar cyber seed round.</description>
+      <pubDate>Wed, 09 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-09</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-09.mp3" length="7980572" type="audio/mpeg"/>
+      <itunes:duration>1330</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.08.26 · Eisenkot&#x27;s vote countdown, a Fed hike, Securonix&#x27;s $800M buy</title>
       <description>Gadi Eisenkot races to win a Knesset confidence vote as the Haredi rabbis weigh joining; the Federal Reserve is expected to raise interest rates on Wednesday; Securonix agrees to buy OpenText&#x27;s Webroot and Carbonite business for 800 million dollars</description>
       <pubDate>Tue, 08 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-10-13</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-13.mp3" length="9600717" type="audio/mpeg"/>
       <itunes:duration>1600</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10.12.26 · Riyadh hit again, Bennett&#x27;s phone line and a $7B Decart deal</title>
-      <description>Riyadh&#x27;s airport is hit a fourth time as the FAA tells US airlines to use caution; Bennett tells Netanyahu he&#x27;s &quot;welcome to give me a call&quot;; Amazon is in talks to buy Israeli-founded AI startup Decart for about seven billion dollars.</description>
-      <pubDate>Mon, 12 Oct 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-12</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-12.mp3" length="9575949" type="audio/mpeg"/>
-      <itunes:duration>1595</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
