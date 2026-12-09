@@ -166,8 +166,8 @@
   },
   "sovereign wealth fund": {
     "explanation": "a government's investment fund",
-    "count": 2,
-    "last_used": "2026-12-04"
+    "count": 3,
+    "last_used": "2026-12-09"
   },
   "old masters": {
     "explanation": "major European painters from before about 1800",
@@ -1146,8 +1146,8 @@
   },
   "bootstrapped": {
     "explanation": "built with no outside investors",
-    "count": 2,
-    "last_used": "2026-11-09"
+    "count": 3,
+    "last_used": "2026-12-09"
   },
   "reverse engineering": {
     "explanation": "taking finished software apart to see how it works",
@@ -2066,8 +2066,8 @@
   },
   "CPO": {
     "explanation": "chief product officer",
-    "count": 1,
-    "last_used": "2026-10-27"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "CTO": {
     "explanation": "chief technology officer",
@@ -3116,8 +3116,8 @@
   },
   "chief strategy officer": {
     "explanation": "executive who sets long-term direction",
-    "count": 1,
-    "last_used": "2026-11-08"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "corporate development": {
     "explanation": "team handling acquisitions and partnerships",
@@ -3406,8 +3406,8 @@
   },
   "NDAA": {
     "explanation": "the yearly US defense budget law",
-    "count": 1,
-    "last_used": "2026-11-12"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "lidar": {
     "explanation": "laser sensors that help cars see",
@@ -3696,8 +3696,8 @@
   },
   "LNG": {
     "explanation": "liquefied natural gas",
-    "count": 1,
-    "last_used": "2026-11-14"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "hypnic jerks": {
     "explanation": "sudden jolts while falling asleep, also called sleep starts",
@@ -3881,8 +3881,8 @@
   },
   "Finance Committee": {
     "explanation": "Knesset committee that oversees the state budget",
-    "count": 1,
-    "last_used": "2026-11-17"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "Beqaa Valley": {
     "explanation": "eastern Lebanese farming region near the Syrian border",
@@ -4456,8 +4456,8 @@
   },
   "Black Hat Europe": {
     "explanation": "big hacker and security conference in London",
-    "count": 2,
-    "last_used": "2026-11-29"
+    "count": 3,
+    "last_used": "2026-12-09"
   },
   "integration": {
     "explanation": "combining a bought company into the bigger one",
@@ -4741,8 +4741,8 @@
   },
   "privileged access management": {
     "explanation": "protecting the most powerful accounts, like admins",
-    "count": 1,
-    "last_used": "2026-11-28"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "alternate prime minister": {
     "explanation": "partner waiting his turn in a rotation, keeping senior power",
@@ -5321,8 +5321,8 @@
   },
   "primary": {
     "explanation": "party's own election to pick its candidate",
-    "count": 1,
-    "last_used": "2026-12-07"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "ASIO": {
     "explanation": "Australia's domestic intelligence agency",
@@ -5381,8 +5381,8 @@
   },
   "Federal Reserve": {
     "explanation": "the US central bank, the Fed",
-    "count": 1,
-    "last_used": "2026-12-08"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "inflation": {
     "explanation": "rising prices",
@@ -5436,8 +5436,8 @@
   },
   "Golden Globes": {
     "explanation": "Hollywood's first big awards night of the season",
-    "count": 1,
-    "last_used": "2026-12-08"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "Cecil B. DeMille Award": {
     "explanation": "the Golden Globes' lifetime achievement prize",
@@ -5466,8 +5466,8 @@
   },
   "Team8": {
     "explanation": "Tel Aviv cyber venture fund and startup factory",
-    "count": 1,
-    "last_used": "2026-12-08"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "contrarian positioning": {
     "explanation": "saying the opposite of what the category says",
@@ -5476,8 +5476,8 @@
   },
   "FedRAMP": {
     "explanation": "US government security approval for cloud software",
-    "count": 1,
-    "last_used": "2026-12-08"
+    "count": 2,
+    "last_used": "2026-12-09"
   },
   "crypto agility": {
     "explanation": "ability to swap encryption quickly when standards change",
@@ -5488,5 +5488,70 @@
     "explanation": "rules that data stay inside a country",
     "count": 1,
     "last_used": "2026-12-08"
+  },
+  "AfD": {
+    "explanation": "Alternative for Germany, far-right anti-immigration party",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "premier (German state)": {
+    "explanation": "head of a German state government, like a governor",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "continuing resolution": {
+    "explanation": "short-term bill keeping government funded at current levels",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "incitement": {
+    "explanation": "speech that pushes people toward violence",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "Albany": {
+    "explanation": "New York's state capital, where state laws are passed",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "hyperscaler": {
+    "explanation": "giant company running cloud data centers",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "serial entrepreneur": {
+    "explanation": "founder who has built companies before",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "a16z": {
+    "explanation": "nickname for VC firm Andreessen Horowitz",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "fortified": {
+    "explanation": "with added vitamins or minerals",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "AI answer ads": {
+    "explanation": "ads shown inside chatbot and AI search answers",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "Icon of the Year": {
+    "explanation": "TIME magazine's yearly culture honor",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "Album of the Year": {
+    "explanation": "the Grammys' top prize",
+    "count": 1,
+    "last_used": "2026-12-09"
+  },
+  "iodine": {
+    "explanation": "mineral the thyroid needs, important in pregnancy",
+    "count": 1,
+    "last_used": "2026-12-09"
   }
 }
