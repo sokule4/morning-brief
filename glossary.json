@@ -1651,8 +1651,8 @@
   },
   "Taylor's Version": {
     "explanation": "re-recorded Taylor Swift albums she fully owns",
-    "count": 1,
-    "last_used": "2026-10-24"
+    "count": 2,
+    "last_used": "2026-12-12"
   },
   "stop-motion": {
     "explanation": "puppets moved and filmed frame by frame",
@@ -4761,8 +4761,8 @@
   },
   "security cabinet": {
     "explanation": "small group of ministers making war decisions",
-    "count": 2,
-    "last_used": "2026-12-07"
+    "count": 3,
+    "last_used": "2026-12-12"
   },
   "MSF": {
     "explanation": "Doctors Without Borders, international medical charity",
@@ -5251,8 +5251,8 @@
   },
   "security guarantees": {
     "explanation": "allies' promises to protect a country after a war",
-    "count": 1,
-    "last_used": "2026-12-06"
+    "count": 2,
+    "last_used": "2026-12-12"
   },
   "hanukkiah": {
     "explanation": "the nine-branched Hanukkah menorah",
@@ -5556,8 +5556,8 @@
   },
   "stopgap": {
     "explanation": "short-term bill that keeps the government open",
-    "count": 2,
-    "last_used": "2026-12-11"
+    "count": 3,
+    "last_used": "2026-12-12"
   },
   "critical infrastructure": {
     "explanation": "systems running power grids, pipelines and utilities",
@@ -5646,8 +5646,8 @@
   },
   "opposition leader": {
     "explanation": "head of the parties outside government",
-    "count": 1,
-    "last_used": "2026-12-11"
+    "count": 2,
+    "last_used": "2026-12-12"
   },
   "Nation-State Law": {
     "explanation": "2018 law defining Israel as Jewish nation-state",
@@ -5673,5 +5673,75 @@
     "explanation": "outsourced security monitoring run for clients",
     "count": 1,
     "last_used": "2026-12-11"
+  },
+  "war powers resolution": {
+    "explanation": "vote demanding the president stop fighting without Congress's approval",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "prisoner exchange": {
+    "explanation": "a swap of captured soldiers",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "Kaplan junction": {
+    "explanation": "Tel Aviv corner of the 2023 anti-overhaul protests",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "same-store sales": {
+    "explanation": "sales at stores open at least a year",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "Concentration Law": {
+    "explanation": "limits layers of public companies one group controls",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "Color of the Year": {
+    "explanation": "Pantone's yearly pick of the shade shaping design",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "low-residency": {
+    "explanation": "study mostly from home, short in-person sessions",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "board of directors": {
+    "explanation": "group that oversees a company's management",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "partner-led sales": {
+    "explanation": "selling through partners like MSPs",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "national security memorandum": {
+    "explanation": "a presidential directive to government agencies",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "International Crisis Group": {
+    "explanation": "a conflict research group",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "ISC2": {
+    "explanation": "largest professional association for cybersecurity workers",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "second-degree murder": {
+    "explanation": "a killing that wasn't planned in advance",
+    "count": 1,
+    "last_used": "2026-12-12"
+  },
+  "selloff": {
+    "explanation": "a wave of selling",
+    "count": 1,
+    "last_used": "2026-12-12"
   }
 }
