@@ -361,8 +361,8 @@
   },
   "H-1B": {
     "explanation": "main US work visa for skilled foreigners",
-    "count": 1,
-    "last_used": "2026-10-10"
+    "count": 2,
+    "last_used": "2026-12-13"
   },
   "non-compete clause": {
     "explanation": "contract rule stopping you joining a competitor",
@@ -781,8 +781,8 @@
   },
   "GLP-1": {
     "explanation": "gut hormone the weight loss drugs mimic",
-    "count": 2,
-    "last_used": "2026-12-01"
+    "count": 3,
+    "last_used": "2026-12-13"
   },
   "caretaker prime minister": {
     "explanation": "PM who runs the government temporarily until a new one forms",
@@ -2076,8 +2076,8 @@
   },
   "quantum computing": {
     "explanation": "computing using particle physics to solve some problems faster",
-    "count": 2,
-    "last_used": "2026-11-07"
+    "count": 3,
+    "last_used": "2026-12-13"
   },
   "guaranteed (auction)": {
     "explanation": "a buyer has already promised a set minimum",
@@ -2401,8 +2401,8 @@
   },
   "G20": {
     "explanation": "club of the world's biggest economies",
-    "count": 2,
-    "last_used": "2026-11-20"
+    "count": 3,
+    "last_used": "2026-12-13"
   },
   "communiqué": {
     "explanation": "joint statement issued after a summit",
@@ -2776,8 +2776,8 @@
   },
   "pivot": {
     "explanation": "a big change of direction for a company",
-    "count": 1,
-    "last_used": "2026-11-05"
+    "count": 2,
+    "last_used": "2026-12-13"
   },
   "bug bounty": {
     "explanation": "a paid hunt for security flaws",
@@ -4176,8 +4176,8 @@
   },
   "post-quantum": {
     "explanation": "security built to survive quantum computers",
-    "count": 1,
-    "last_used": "2026-11-20"
+    "count": 2,
+    "last_used": "2026-12-13"
   },
   "software supply chain": {
     "explanation": "outside code and tools used to build software",
@@ -4211,18 +4211,18 @@
   },
   "MSSP": {
     "explanation": "managed security service provider, runs security for others",
-    "count": 2,
-    "last_used": "2026-12-05"
+    "count": 3,
+    "last_used": "2026-12-13"
   },
   "deal registration": {
     "explanation": "protects a partner's deal from rival sellers",
-    "count": 2,
-    "last_used": "2026-12-11"
+    "count": 3,
+    "last_used": "2026-12-13"
   },
   "market development funds": {
     "explanation": "money a vendor gives partners for marketing",
-    "count": 1,
-    "last_used": "2026-11-20"
+    "count": 2,
+    "last_used": "2026-12-13"
   },
   "ultra-Orthodox": {
     "explanation": "strictly religious Jews; the Haredi community",
@@ -5211,8 +5211,8 @@
   },
   "channels and alliances": {
     "explanation": "the team that sells through partners",
-    "count": 1,
-    "last_used": "2026-12-05"
+    "count": 2,
+    "last_used": "2026-12-13"
   },
   "security operations center": {
     "explanation": "team watching company systems around the clock",
@@ -5281,8 +5281,8 @@
   },
   "Met Gala": {
     "explanation": "fashion's biggest night, at New York's Met museum",
-    "count": 1,
-    "last_used": "2026-12-06"
+    "count": 2,
+    "last_used": "2026-12-13"
   },
   "cummerbund": {
     "explanation": "wide fabric sash worn around the waist",
@@ -5321,8 +5321,8 @@
   },
   "primary": {
     "explanation": "party's own election to pick its candidate",
-    "count": 2,
-    "last_used": "2026-12-09"
+    "count": 3,
+    "last_used": "2026-12-13"
   },
   "ASIO": {
     "explanation": "Australia's domestic intelligence agency",
@@ -5506,8 +5506,8 @@
   },
   "incitement": {
     "explanation": "speech that pushes people toward violence",
-    "count": 1,
-    "last_used": "2026-12-09"
+    "count": 2,
+    "last_used": "2026-12-13"
   },
   "Albany": {
     "explanation": "New York's state capital, where state laws are passed",
@@ -5646,8 +5646,8 @@
   },
   "opposition leader": {
     "explanation": "head of the parties outside government",
-    "count": 2,
-    "last_used": "2026-12-12"
+    "count": 3,
+    "last_used": "2026-12-13"
   },
   "Nation-State Law": {
     "explanation": "2018 law defining Israel as Jewish nation-state",
@@ -5743,5 +5743,80 @@
     "explanation": "a wave of selling",
     "count": 1,
     "last_used": "2026-12-12"
+  },
+  "national security minister": {
+    "explanation": "Israeli minister in charge of the police",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "truce": {
+    "explanation": "a pause in the fighting",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "prisoner swap": {
+    "explanation": "exchange of captured soldiers and civilians",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "misalignment": {
+    "explanation": "an AI acting against what humans want",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "tracking (box office)": {
+    "explanation": "forecast from surveys and ticket presales",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "K-shaped recovery": {
+    "explanation": "the top keeps rising while the rest falls",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "ultra-contemporary art": {
+    "explanation": "work by the youngest generation of artists",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "hiddur mitzvah": {
+    "explanation": "making a commandment beautiful",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "price target": {
+    "explanation": "share price analysts think a stock will reach",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "strategic investment": {
+    "explanation": "money from a partner with business ties",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "chief product and technology officer": {
+    "explanation": "executive in charge of what a company builds and how",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "bookings": {
+    "explanation": "signed deals for future sales",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "Ayalon Highway": {
+    "explanation": "Tel Aviv's main highway",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "Im Tirtzu": {
+    "explanation": "Israeli right-wing activist group",
+    "count": 1,
+    "last_used": "2026-12-13"
+  },
+  "Judaica": {
+    "explanation": "Jewish ritual objects",
+    "count": 1,
+    "last_used": "2026-12-13"
   }
 }
