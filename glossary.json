@@ -171,8 +171,8 @@
   },
   "old masters": {
     "explanation": "major European painters from before about 1800",
-    "count": 2,
-    "last_used": "2026-12-14"
+    "count": 3,
+    "last_used": "2026-12-15"
   },
   "McCarthyism": {
     "explanation": "1950s American anti-communist blacklists",
@@ -1026,8 +1026,8 @@
   },
   "normalization": {
     "explanation": "formal diplomatic ties between countries",
-    "count": 2,
-    "last_used": "2026-12-08"
+    "count": 3,
+    "last_used": "2026-12-15"
   },
   "Angelus": {
     "explanation": "Catholic Sunday noon prayer led by the Pope",
@@ -1671,8 +1671,8 @@
   },
   "intifada": {
     "explanation": "Palestinian uprising",
-    "count": 2,
-    "last_used": "2026-11-12"
+    "count": 3,
+    "last_used": "2026-12-15"
   },
   "Oslo Accords": {
     "explanation": "1990s Israeli-Palestinian peace deals",
@@ -4731,8 +4731,8 @@
   },
   "IMAX": {
     "explanation": "extra-large movie screens",
-    "count": 1,
-    "last_used": "2026-11-28"
+    "count": 2,
+    "last_used": "2026-12-15"
   },
   "attributed to (art)": {
     "explanation": "experts aren't sure the artist painted it",
@@ -4806,13 +4806,13 @@
   },
   "pipeline": {
     "explanation": "the deals currently in progress",
-    "count": 2,
-    "last_used": "2026-12-01"
+    "count": 3,
+    "last_used": "2026-12-15"
   },
   "pre-sales": {
     "explanation": "team helping customers before a deal is signed",
-    "count": 1,
-    "last_used": "2026-11-29"
+    "count": 2,
+    "last_used": "2026-12-15"
   },
   "customer success": {
     "explanation": "team keeping customers happy after a sale",
@@ -5756,8 +5756,8 @@
   },
   "prisoner swap": {
     "explanation": "exchange of captured soldiers and civilians",
-    "count": 1,
-    "last_used": "2026-12-13"
+    "count": 2,
+    "last_used": "2026-12-15"
   },
   "misalignment": {
     "explanation": "an AI acting against what humans want",
@@ -5881,8 +5881,8 @@
   },
   "Mar-a-Lago": {
     "explanation": "Trump's Florida home and club",
-    "count": 1,
-    "last_used": "2026-12-14"
+    "count": 2,
+    "last_used": "2026-12-15"
   },
   "signal severance": {
     "explanation": "traveling to go offline on purpose",
@@ -5903,5 +5903,90 @@
     "explanation": "auditors doubt a company can keep operating",
     "count": 1,
     "last_used": "2026-12-14"
+  },
+  "whitewash": {
+    "explanation": "a cover-up",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "liaison office": {
+    "explanation": "a lower-level diplomatic mission",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "urgent care": {
+    "explanation": "walk-in clinics for non-emergencies",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "venture debt": {
+    "explanation": "borrowed money for a startup, not equity",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "trade truce": {
+    "explanation": "a pause in a tariff war",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "F-35": {
+    "explanation": "America's most advanced fighter jet",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "S-400": {
+    "explanation": "a Russian air defense system",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "frontier lab": {
+    "explanation": "company building AI's most advanced core technology",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "superintelligence": {
+    "explanation": "AI smarter than humans",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "parchment": {
+    "explanation": "prepared animal skin used for painting or writing",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "Barbenheimer": {
+    "explanation": "2023 weekend when Barbie and Oppenheimer opened together",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "slopaganda": {
+    "explanation": "propaganda made with cheap AI images and videos",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "mogging": {
+    "explanation": "slang for outshining someone",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "maxxing": {
+    "explanation": "slang for maximizing, as in proteinmaxxing",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "business logic flaw": {
+    "explanation": "a mistake in how an app's rules work",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "RSAC Innovation Sandbox": {
+    "explanation": "startup contest at the biggest security conference",
+    "count": 1,
+    "last_used": "2026-12-15"
+  },
+  "agency (word of the year)": {
+    "explanation": "AI acting on its own, and your power over your own life",
+    "count": 1,
+    "last_used": "2026-12-15"
   }
 }
