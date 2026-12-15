@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.15.26 · Oct 7 probe approved, a Christmas truce, CrowdStrike eyes Novee</title>
+      <description>Israel&#x27;s cabinet unanimously approves a state inquiry into October seventh as Netanyahu weighs a boycott; Trump announces a Christmas ceasefire between Russia and Ukraine at the G20; and CrowdStrike is close to buying the Israeli startup Novee for up to four hundred million dollars.</description>
+      <pubDate>Tue, 15 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-15</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-15.mp3" length="9251516" type="audio/mpeg"/>
+      <itunes:duration>1541</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.14.26 · Oct 7 inquiry vote, G20 opens, Zafran nears unicorn status</title>
       <description>Eisenkot&#x27;s cabinet is set to approve a state inquiry into October seventh after a weekend of right-wing riots; the G20 opens at Trump&#x27;s Doral resort; and Israel&#x27;s Zafran Security is raising at a billion-dollar valuation.</description>
       <pubDate>Mon, 14 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-10-21</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-21.mp3" length="10595757" type="audio/mpeg"/>
       <itunes:duration>1765</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10.20.26 · Gantz bows out, Egypt waits, Shashua&#x27;s $200M AI bet</title>
-      <description>Benny Gantz pulls out of Israel&#x27;s election a week before the vote; Egypt&#x27;s parliament delays its vote on defending Saudi Arabia as Russia&#x27;s Lavrov lands in Tehran; Amnon Shashua&#x27;s new startup doubleAI launches with two hundred million dollars.</description>
-      <pubDate>Tue, 20 Oct 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-20</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-20.mp3" length="10653501" type="audio/mpeg"/>
-      <itunes:duration>1775</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
