@@ -261,8 +261,8 @@
   },
   "social engineering": {
     "explanation": "tricking a person instead of hacking a computer",
-    "count": 2,
-    "last_used": "2026-10-12"
+    "count": 3,
+    "last_used": "2026-12-16"
   },
   "CRO": {
     "explanation": "chief revenue officer, the executive over all sales",
@@ -1456,8 +1456,8 @@
   },
   "secondaries": {
     "explanation": "buying existing stakes from earlier investors or employees",
-    "count": 1,
-    "last_used": "2026-10-22"
+    "count": 2,
+    "last_used": "2026-12-16"
   },
   "payment clearing": {
     "explanation": "processing card payments for merchants",
@@ -1911,8 +1911,8 @@
   },
   "Series D": {
     "explanation": "late-stage funding round",
-    "count": 1,
-    "last_used": "2026-10-26"
+    "count": 2,
+    "last_used": "2026-12-16"
   },
   "post-money valuation": {
     "explanation": "company's value including the new cash",
@@ -2041,8 +2041,8 @@
   },
   "phishing": {
     "explanation": "fake page or message built to steal your details",
-    "count": 2,
-    "last_used": "2026-12-10"
+    "count": 3,
+    "last_used": "2026-12-16"
   },
   "dark web": {
     "explanation": "hidden part of the internet used for illegal trade",
@@ -2156,8 +2156,8 @@
   },
   "computer use (AI)": {
     "explanation": "AI operating software like a person",
-    "count": 1,
-    "last_used": "2026-10-28"
+    "count": 2,
+    "last_used": "2026-12-16"
   },
   "ad-tech": {
     "explanation": "software that buys and places online ads",
@@ -2731,8 +2731,8 @@
   },
   "Horizon Europe": {
     "explanation": "the EU's huge research funding program",
-    "count": 1,
-    "last_used": "2026-11-04"
+    "count": 2,
+    "last_used": "2026-12-16"
   },
   "Shas": {
     "explanation": "Sephardi ultra-Orthodox party",
@@ -3131,8 +3131,8 @@
   },
   "Fortune 500": {
     "explanation": "America's largest corporations",
-    "count": 1,
-    "last_used": "2026-11-08"
+    "count": 2,
+    "last_used": "2026-12-16"
   },
   "analyst relations": {
     "explanation": "working with research firms like Forrester",
@@ -3286,8 +3286,8 @@
   },
   "VAT": {
     "explanation": "value added tax",
-    "count": 1,
-    "last_used": "2026-11-10"
+    "count": 2,
+    "last_used": "2026-12-16"
   },
   "Lithuanian (Haredi) wing": {
     "explanation": "non-Hasidic yeshiva world",
@@ -3726,8 +3726,8 @@
   },
   "GDP": {
     "explanation": "total value of everything an economy produces",
-    "count": 1,
-    "last_used": "2026-11-15"
+    "count": 2,
+    "last_used": "2026-12-16"
   },
   "APEC": {
     "explanation": "yearly summit of Pacific Rim economies",
@@ -4536,8 +4536,8 @@
   },
   "export controls": {
     "explanation": "rules on which countries can buy advanced tech",
-    "count": 2,
-    "last_used": "2026-12-06"
+    "count": 3,
+    "last_used": "2026-12-16"
   },
   "chief compliance officer": {
     "explanation": "executive who makes sure a company follows the law",
@@ -5386,8 +5386,8 @@
   },
   "inflation": {
     "explanation": "rising prices",
-    "count": 2,
-    "last_used": "2026-12-10"
+    "count": 3,
+    "last_used": "2026-12-16"
   },
   "interest rates": {
     "explanation": "the cost of borrowing money",
@@ -5756,8 +5756,8 @@
   },
   "prisoner swap": {
     "explanation": "exchange of captured soldiers and civilians",
-    "count": 2,
-    "last_used": "2026-12-15"
+    "count": 3,
+    "last_used": "2026-12-16"
   },
   "misalignment": {
     "explanation": "an AI acting against what humans want",
@@ -5926,8 +5926,8 @@
   },
   "trade truce": {
     "explanation": "a pause in a tariff war",
-    "count": 1,
-    "last_used": "2026-12-15"
+    "count": 2,
+    "last_used": "2026-12-16"
   },
   "F-35": {
     "explanation": "America's most advanced fighter jet",
@@ -5941,8 +5941,8 @@
   },
   "frontier lab": {
     "explanation": "company building AI's most advanced core technology",
-    "count": 1,
-    "last_used": "2026-12-15"
+    "count": 2,
+    "last_used": "2026-12-16"
   },
   "superintelligence": {
     "explanation": "AI smarter than humans",
@@ -5988,5 +5988,85 @@
     "explanation": "AI acting on its own, and your power over your own life",
     "count": 1,
     "last_used": "2026-12-15"
+  },
+  "separation of powers": {
+    "explanation": "balance between government, parliament and courts",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "settlers": {
+    "explanation": "Israelis living in West Bank settlements",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "martial law": {
+    "explanation": "emergency military rule during war",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "National Guard": {
+    "explanation": "US military reserve force",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "rare earths": {
+    "explanation": "minerals needed for electronics and weapons",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "Big Law": {
+    "explanation": "elite firms handling the biggest corporate deals and lawsuits",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "partner (law firm)": {
+    "explanation": "senior lawyer who co-owns the firm",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "Oscar shortlist": {
+    "explanation": "first round of cuts before Oscar nominations",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "Genesis Prize": {
+    "explanation": "award often called the \"Jewish Nobel\"",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "National Rally": {
+    "explanation": "Marine Le Pen's far-right French party",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "deepfake": {
+    "explanation": "fake audio or video of a real person",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "insurtech": {
+    "explanation": "tech-driven insurance company",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "identity and access management": {
+    "explanation": "deciding who can log into what",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "Unit 81": {
+    "explanation": "elite Israeli army technology unit",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "social proof": {
+    "explanation": "showing that others already trust you",
+    "count": 1,
+    "last_used": "2026-12-16"
+  },
+  "Customer Zero": {
+    "explanation": "a company being the first user of its own product",
+    "count": 1,
+    "last_used": "2026-12-16"
   }
 }
