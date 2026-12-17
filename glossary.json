@@ -526,8 +526,8 @@
   },
   "FAA": {
     "explanation": "US government's aviation regulator",
-    "count": 2,
-    "last_used": "2026-10-13"
+    "count": 3,
+    "last_used": "2026-12-17"
   },
   "Kirya": {
     "explanation": "the army's headquarters in Tel Aviv",
@@ -1456,8 +1456,8 @@
   },
   "secondaries": {
     "explanation": "buying existing stakes from earlier investors or employees",
-    "count": 2,
-    "last_used": "2026-12-16"
+    "count": 3,
+    "last_used": "2026-12-17"
   },
   "payment clearing": {
     "explanation": "processing card payments for merchants",
@@ -1736,8 +1736,8 @@
   },
   "grand jury": {
     "explanation": "citizen panel deciding if a case goes to trial",
-    "count": 2,
-    "last_used": "2026-10-28"
+    "count": 3,
+    "last_used": "2026-12-17"
   },
   "Mossad": {
     "explanation": "Israel's foreign spy agency",
@@ -1891,8 +1891,8 @@
   },
   "Reform Judaism": {
     "explanation": "largest liberal Jewish movement in America",
-    "count": 2,
-    "last_used": "2026-11-17"
+    "count": 3,
+    "last_used": "2026-12-17"
   },
   "S-1": {
     "explanation": "company's detailed financial disclosure before an IPO",
@@ -3131,8 +3131,8 @@
   },
   "Fortune 500": {
     "explanation": "America's largest corporations",
-    "count": 2,
-    "last_used": "2026-12-16"
+    "count": 3,
+    "last_used": "2026-12-17"
   },
   "analyst relations": {
     "explanation": "working with research firms like Forrester",
@@ -3781,8 +3781,8 @@
   },
   "control plane": {
     "explanation": "central layer that controls everything from one place",
-    "count": 1,
-    "last_used": "2026-11-15"
+    "count": 2,
+    "last_used": "2026-12-17"
   },
   "co-selling": {
     "explanation": "two companies selling together",
@@ -4386,8 +4386,8 @@
   },
   "cross-selling": {
     "explanation": "selling a second product to existing customers",
-    "count": 1,
-    "last_used": "2026-11-22"
+    "count": 2,
+    "last_used": "2026-12-17"
   },
   "preliminary reading": {
     "explanation": "first of several Knesset votes a bill needs",
@@ -5506,8 +5506,8 @@
   },
   "incitement": {
     "explanation": "speech that pushes people toward violence",
-    "count": 2,
-    "last_used": "2026-12-13"
+    "count": 3,
+    "last_used": "2026-12-17"
   },
   "Albany": {
     "explanation": "New York's state capital, where state laws are passed",
@@ -5736,8 +5736,8 @@
   },
   "second-degree murder": {
     "explanation": "a killing that wasn't planned in advance",
-    "count": 1,
-    "last_used": "2026-12-12"
+    "count": 2,
+    "last_used": "2026-12-17"
   },
   "selloff": {
     "explanation": "a wave of selling",
@@ -5881,8 +5881,8 @@
   },
   "Mar-a-Lago": {
     "explanation": "Trump's Florida home and club",
-    "count": 2,
-    "last_used": "2026-12-15"
+    "count": 3,
+    "last_used": "2026-12-17"
   },
   "signal severance": {
     "explanation": "traveling to go offline on purpose",
@@ -5926,8 +5926,8 @@
   },
   "trade truce": {
     "explanation": "a pause in a tariff war",
-    "count": 2,
-    "last_used": "2026-12-16"
+    "count": 3,
+    "last_used": "2026-12-17"
   },
   "F-35": {
     "explanation": "America's most advanced fighter jet",
@@ -6068,5 +6068,75 @@
     "explanation": "a company being the first user of its own product",
     "count": 1,
     "last_used": "2026-12-16"
+  },
+  "second and third readings": {
+    "explanation": "final Knesset votes that make a bill law",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "tariff": {
+    "explanation": "tax on imported goods",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "injunction": {
+    "explanation": "court order to stop or do something",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "attorneys general": {
+    "explanation": "states' top lawyers",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "Biennial": {
+    "explanation": "convention held every two years",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "engineered stone": {
+    "explanation": "man-made quartz surface for countertops",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "silicosis": {
+    "explanation": "incurable lung disease from breathing silica dust",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "fabricators": {
+    "explanation": "workers who cut and install countertops",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "MCU": {
+    "explanation": "Marvel Cinematic Universe, all the connected Marvel films",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "supersonic": {
+    "explanation": "faster than the speed of sound",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "sonic boom": {
+    "explanation": "loud bang when a plane breaks the sound barrier",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "Fortune 50": {
+    "explanation": "the fifty largest American companies",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "web intelligence": {
+    "explanation": "scanning the open web for early signs of threats",
+    "count": 1,
+    "last_used": "2026-12-17"
+  },
+  "secondary sale": {
+    "explanation": "existing shareholders, often employees, selling shares",
+    "count": 1,
+    "last_used": "2026-12-17"
   }
 }
