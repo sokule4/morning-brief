@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.17.26 · Cyera hits $20B, states sue AI labs, violence at protests</title>
+      <description>Israeli data security company Cyera raises one billion dollars at a twenty billion dollar valuation; four US states sue OpenAI, Anthropic, Google and others to pause the most advanced AI; Eisenkot vows a crackdown after protesters attack Arab drivers.</description>
+      <pubDate>Thu, 17 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-17</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-17.mp3" length="9634844" type="audio/mpeg"/>
+      <itunes:duration>1605</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.16.26 · EU reset in Jerusalem, Zelensky&#x27;s offer, Irregular&#x27;s $1.5B</title>
       <description>The EU&#x27;s top diplomat visits Israel and the first sanctions talk is dropped; Zelensky says he will step down if Russia ends the war as the G20 closes without a word on Ukraine; Israeli AI security startup Irregular raises 200 million dollars at a 1.5 billion dollar valuation.</description>
       <pubDate>Wed, 16 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-10-23</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-23.mp3" length="10454781" type="audio/mpeg"/>
       <itunes:duration>1742</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10.22.26 · Iran strike plans, Eisenkot&#x27;s red line, Lander detained</title>
-      <description>The US and Israel reportedly plan new strikes on Iran after the US midterms as Netanyahu orders the regime&#x27;s overthrow; Eisenkot rules out serving under Netanyahu five days before the vote; New York&#x27;s Brad Lander is detained by Israeli troops at a West Bank olive harvest.</description>
-      <pubDate>Thu, 22 Oct 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-22</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-22.mp3" length="10631901" type="audio/mpeg"/>
-      <itunes:duration>1771</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
