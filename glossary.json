@@ -346,8 +346,8 @@
   },
   "defamation": {
     "explanation": "damaging someone's reputation with false claims",
-    "count": 2,
-    "last_used": "2026-10-15"
+    "count": 3,
+    "last_used": "2026-12-19"
   },
   "Old Bailey": {
     "explanation": "London's main criminal court",
@@ -1121,8 +1121,8 @@
   },
   "UNIFIL": {
     "explanation": "UN peacekeeping force in south Lebanon",
-    "count": 2,
-    "last_used": "2026-11-11"
+    "count": 3,
+    "last_used": "2026-12-19"
   },
   "early voting": {
     "explanation": "in-person voting before Election Day",
@@ -3551,8 +3551,8 @@
   },
   "peer-reviewed": {
     "explanation": "checked by independent scientists",
-    "count": 2,
-    "last_used": "2026-11-16"
+    "count": 3,
+    "last_used": "2026-12-19"
   },
   "cardiac arrest": {
     "explanation": "when the heart suddenly stops",
@@ -4121,8 +4121,8 @@
   },
   "Kerch Bridge": {
     "explanation": "bridge linking Russia to occupied Crimea",
-    "count": 3,
-    "last_used": "2026-11-22"
+    "count": 4,
+    "last_used": "2026-12-19"
   },
   "Public Investment Fund": {
     "explanation": "Saudi Arabia's giant state investment fund",
@@ -4291,8 +4291,8 @@
   },
   "previews": {
     "explanation": "early screenings before a film officially opens",
-    "count": 2,
-    "last_used": "2026-12-18"
+    "count": 3,
+    "last_used": "2026-12-19"
   },
   "biopic": {
     "explanation": "a film about a real person's life",
@@ -5006,8 +5006,8 @@
   },
   "ETIAS": {
     "explanation": "EU's new online travel authorization",
-    "count": 1,
-    "last_used": "2026-12-02"
+    "count": 2,
+    "last_used": "2026-12-19"
   },
   "Series E": {
     "explanation": "late-stage round for a mature startup",
@@ -5021,8 +5021,8 @@
   },
   "incident response": {
     "explanation": "teams companies call after being hacked",
-    "count": 2,
-    "last_used": "2026-12-18"
+    "count": 3,
+    "last_used": "2026-12-19"
   },
   "angel investors": {
     "explanation": "individuals investing their own money",
@@ -6188,5 +6188,100 @@
     "explanation": "startups built on hard science and engineering",
     "count": 1,
     "last_used": "2026-12-18"
+  },
+  "hilltop youth": {
+    "explanation": "young radical settlers known for attacks on Palestinians",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "bunker buster": {
+    "explanation": "warhead built to hit targets deep underground",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "informal review": {
+    "explanation": "Congress's pre-notification check on big arms sales",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "hold (Congress)": {
+    "explanation": "lawmaker's request to pause an arms sale",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "sentencing guidelines": {
+    "explanation": "recommended prison range judges start from",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "stalking (federal charge)": {
+    "explanation": "following someone across state lines to harm them",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "double jeopardy": {
+    "explanation": "being tried twice for the same crime",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "conjecture": {
+    "explanation": "claim with strong evidence but no confirming experiment",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "genome": {
+    "explanation": "the full DNA code of a living thing",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "Israel Innovation Authority": {
+    "explanation": "government agency that funds and supports tech",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "brain drain": {
+    "explanation": "when talented people leave a country",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "Actor Awards": {
+    "explanation": "awards voted by actors, formerly the SAG Awards",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "Live Aid": {
+    "explanation": "giant 1985 charity concert for Ethiopian famine relief",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "capital campaign": {
+    "explanation": "big long-term fundraising push",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "Entry/Exit System": {
+    "explanation": "Europe's digital border check replacing passport stamps",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "reinstated coverage": {
+    "explanation": "bank resumes publishing research and ratings on a stock",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "contra-AI trade": {
+    "explanation": "bet that wins whatever happens to AI",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "token sale": {
+    "explanation": "selling digital coins to investors",
+    "count": 1,
+    "last_used": "2026-12-19"
+  },
+  "white hat hacker": {
+    "explanation": "ethical hacker who finds holes to fix them",
+    "count": 1,
+    "last_used": "2026-12-19"
   }
 }
