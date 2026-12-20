@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.20.26 · Riot on the Ayalon, Trump&#x27;s Korea threat, Avengers&#x27; record</title>
+      <description>Netanyahu vows to keep fighting Eisenkot&#x27;s government as his Tel Aviv rally ends in a riot on the Ayalon; Trump threatens to pull US troops from South Korea over trade; and Avengers: Doomsday sets the biggest single day in box office history.</description>
+      <pubDate>Sun, 20 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-20</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-20.mp3" length="8228684" type="audio/mpeg"/>
+      <itunes:duration>1371</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.19.26 · Hamas gets a deadline, $7B in US arms, Mangione sentenced</title>
       <description>Eisenkot reportedly gives Hamas four months to disarm as Netanyahu rallies tonight; the Trump administration pushes nearly seven billion dollars in arms sales to Israel past Democratic holds; and Luigi Mangione gets thirty-five years in federal prison.</description>
       <pubDate>Sat, 19 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-10-26</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-26.mp3" length="10577181" type="audio/mpeg"/>
       <itunes:duration>1762</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10.25.26 · Trump&#x27;s &quot;maybe tomorrow&quot;, a huge rally, Brazil decides</title>
-      <description>Trump says a strike on Iran could come &quot;maybe tomorrow&quot; as an Iranian lawmaker raises nuclear weapons; tens of thousands rally in Tel Aviv for an October seventh inquiry two days before Israel votes; Brazil chooses between Lula and Flávio Bolsonaro today with the final polls at fifty-one to forty-nine.</description>
-      <pubDate>Sun, 25 Oct 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-25</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-25.mp3" length="10661709" type="audio/mpeg"/>
-      <itunes:duration>1776</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
