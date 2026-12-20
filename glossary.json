@@ -7,12 +7,12 @@
   "Shin Bet": {
     "explanation": "Israel's internal security service",
     "count": 6,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-20"
   },
   "Knesset": {
     "explanation": "Israel's parliament",
     "count": 11,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-20"
   },
   "Central Elections Committee": {
     "explanation": "body that approves who can run in elections",
@@ -47,12 +47,12 @@
   "NATO": {
     "explanation": "Western military alliance; attack on one is attack on all",
     "count": 4,
-    "last_used": "2026-12-03"
+    "last_used": "2026-12-20"
   },
   "minority government": {
     "explanation": "most seats but no majority on its own",
     "count": 8,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-20"
   },
   "referendum": {
     "explanation": "a public vote on a single question",
@@ -72,7 +72,7 @@
   "AI agents": {
     "explanation": "AI tools that take actions on their own",
     "count": 9,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-20"
   },
   "Series C": {
     "explanation": "a company's third big funding round",
@@ -112,7 +112,7 @@
   "coalition": {
     "explanation": "group of parties that together form a government",
     "count": 7,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-20"
   },
   "Visa Waiver Program": {
     "explanation": "lets Israelis visit the US without a visa",
@@ -127,7 +127,7 @@
   "Strait of Hormuz": {
     "explanation": "narrow Gulf waterway a fifth of world oil passes",
     "count": 10,
-    "last_used": "2026-12-03"
+    "last_used": "2026-12-20"
   },
   "midterms": {
     "explanation": "US congressional elections halfway through a president's term",
@@ -277,7 +277,7 @@
   "unicorn": {
     "explanation": "startup worth over a billion dollars",
     "count": 7,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-20"
   },
   "showrunner": {
     "explanation": "the person who runs a TV series",
@@ -376,8 +376,8 @@
   },
   "zero-day": {
     "explanation": "a flaw the maker doesn't know about yet",
-    "count": 3,
-    "last_used": "2026-10-18"
+    "count": 4,
+    "last_used": "2026-12-20"
   },
   "CMO": {
     "explanation": "chief marketing officer",
@@ -652,7 +652,7 @@
   "Revolutionary Guard": {
     "explanation": "Iran's elite military force",
     "count": 8,
-    "last_used": "2026-12-10"
+    "last_used": "2026-12-20"
   },
   "submunition": {
     "explanation": "small bomblet scattered by a cluster rocket",
@@ -707,7 +707,7 @@
   "open-weight model": {
     "explanation": "AI model anyone can download and run",
     "count": 3,
-    "last_used": "2026-11-02"
+    "last_used": "2026-12-20"
   },
   "acqui-hire": {
     "explanation": "buying a company mainly to hire its team",
@@ -1027,7 +1027,7 @@
   "normalization": {
     "explanation": "formal diplomatic ties between countries",
     "count": 3,
-    "last_used": "2026-12-15"
+    "last_used": "2026-12-20"
   },
   "Angelus": {
     "explanation": "Catholic Sunday noon prayer led by the Pope",
@@ -1231,8 +1231,8 @@
   },
   "low estimate": {
     "explanation": "bottom of an auction house's predicted price range",
-    "count": 2,
-    "last_used": "2026-11-22"
+    "count": 3,
+    "last_used": "2026-12-20"
   },
   "ultra-processed food": {
     "explanation": "industrial foods like chips and sweetened cereals",
@@ -1526,8 +1526,8 @@
   },
   "ship-to-ship transfer": {
     "explanation": "moving oil between tankers at sea",
-    "count": 3,
-    "last_used": "2026-12-18"
+    "count": 4,
+    "last_used": "2026-12-20"
   },
   "polling ban": {
     "explanation": "law barring new polls in final days before a vote",
@@ -2097,7 +2097,7 @@
   "Ra'am": {
     "explanation": "Islamist Arab party led by Mansour Abbas",
     "count": 7,
-    "last_used": "2026-12-10"
+    "last_used": "2026-12-20"
   },
   "double-envelope ballots": {
     "explanation": "votes cast away from your home polling station",
@@ -2357,7 +2357,7 @@
   "Knesset speaker": {
     "explanation": "lawmaker who controls what comes to a vote",
     "count": 4,
-    "last_used": "2026-11-10"
+    "last_used": "2026-12-20"
   },
   "Constitutional Tribunal": {
     "explanation": "Poland's top court for constitutional questions",
@@ -2867,7 +2867,7 @@
   "product marketing": {
     "explanation": "shapes how a product is positioned and pitched",
     "count": 4,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-20"
   },
   "impeachment": {
     "explanation": "a formal trial to remove a leader",
@@ -2886,8 +2886,8 @@
   },
   "Codex": {
     "explanation": "OpenAI's AI coding agent",
-    "count": 1,
-    "last_used": "2026-11-06"
+    "count": 2,
+    "last_used": "2026-12-20"
   },
   "data center": {
     "explanation": "giant warehouses full of computers that power AI",
@@ -3126,8 +3126,8 @@
   },
   "M&A": {
     "explanation": "mergers and acquisitions",
-    "count": 2,
-    "last_used": "2026-11-18"
+    "count": 3,
+    "last_used": "2026-12-20"
   },
   "Fortune 500": {
     "explanation": "America's largest corporations",
@@ -3201,8 +3201,8 @@
   },
   "employer branding": {
     "explanation": "a company marketing itself to people it wants to hire",
-    "count": 1,
-    "last_used": "2026-11-09"
+    "count": 2,
+    "last_used": "2026-12-20"
   },
   "attack surface": {
     "explanation": "all the places a hacker could get in",
@@ -3326,8 +3326,8 @@
   },
   "Hot 100": {
     "explanation": "Billboard's main US singles chart",
-    "count": 1,
-    "last_used": "2026-11-11"
+    "count": 2,
+    "last_used": "2026-12-20"
   },
   "right of first refusal": {
     "explanation": "the right to match another buyer's offer",
@@ -3686,8 +3686,8 @@
   },
   "identity security": {
     "explanation": "watching who and what uses a company's logins",
-    "count": 2,
-    "last_used": "2026-12-10"
+    "count": 3,
+    "last_used": "2026-12-20"
   },
   "shadow agents": {
     "explanation": "AI bots working outside a company's rules",
@@ -3726,8 +3726,8 @@
   },
   "GDP": {
     "explanation": "total value of everything an economy produces",
-    "count": 2,
-    "last_used": "2026-12-16"
+    "count": 3,
+    "last_used": "2026-12-20"
   },
   "APEC": {
     "explanation": "yearly summit of Pacific Rim economies",
@@ -4292,7 +4292,7 @@
   "previews": {
     "explanation": "early screenings before a film officially opens",
     "count": 3,
-    "last_used": "2026-12-19"
+    "last_used": "2026-12-20"
   },
   "biopic": {
     "explanation": "a film about a real person's life",
@@ -4461,8 +4461,8 @@
   },
   "integration": {
     "explanation": "combining a bought company into the bigger one",
-    "count": 2,
-    "last_used": "2026-12-05"
+    "count": 3,
+    "last_used": "2026-12-20"
   },
   "risk premium": {
     "explanation": "extra return investors demand for holding something risky",
@@ -4581,8 +4581,8 @@
   },
   "veto": {
     "explanation": "a president's power to block a bill",
-    "count": 2,
-    "last_used": "2026-12-18"
+    "count": 3,
+    "last_used": "2026-12-20"
   },
   "high wind warning": {
     "explanation": "weather alert for dangerous winds",
@@ -5816,8 +5816,8 @@
   },
   "Judaica": {
     "explanation": "Jewish ritual objects",
-    "count": 1,
-    "last_used": "2026-12-13"
+    "count": 2,
+    "last_used": "2026-12-20"
   },
   "cardinal": {
     "explanation": "senior Catholic churchman who advises and elects the pope",
@@ -6076,8 +6076,8 @@
   },
   "tariff": {
     "explanation": "tax on imported goods",
-    "count": 1,
-    "last_used": "2026-12-17"
+    "count": 2,
+    "last_used": "2026-12-20"
   },
   "injunction": {
     "explanation": "court order to stop or do something",
@@ -6283,5 +6283,100 @@
     "explanation": "ethical hacker who finds holes to fix them",
     "count": 1,
     "last_used": "2026-12-19"
+  },
+  "Kach": {
+    "explanation": "banned racist movement of Rabbi Meir Kahane",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "Basij": {
+    "explanation": "Iran's volunteer militia that crushes protests",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "trade deficit": {
+    "explanation": "a country buys more from another than it sells",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "Crimea": {
+    "explanation": "Ukrainian peninsula Russia seized in 2014",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "surveillance pricing": {
+    "explanation": "different prices based on your personal data",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "protected bike lane": {
+    "explanation": "bike lane separated from car traffic",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "mahzor": {
+    "explanation": "Jewish holiday prayer book",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "memory chip": {
+    "explanation": "chip that holds data while a device works",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "cellular modem": {
+    "explanation": "part that connects a phone to the network",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "sell-through rate": {
+    "explanation": "share of auction lots that sell",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "manga": {
+    "explanation": "Japanese comics",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "anime": {
+    "explanation": "Japanese animation",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "omega-3": {
+    "explanation": "healthy fat in fish that supports the brain",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "cost-of-living protests": {
+    "explanation": "demonstrations against rising prices",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "yellow vests": {
+    "explanation": "France's 2018 movement against social injustice",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "enablement": {
+    "explanation": "training and content that help salespeople sell",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "capture the flag": {
+    "explanation": "hacking puzzle competition",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "CDC": {
+    "explanation": "US public health agency",
+    "count": 1,
+    "last_used": "2026-12-20"
+  },
+  "supply chain": {
+    "explanation": "every step of making a product",
+    "count": 1,
+    "last_used": "2026-12-20"
   }
 }
