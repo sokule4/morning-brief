@@ -2066,8 +2066,8 @@
   },
   "CPO": {
     "explanation": "chief product officer",
-    "count": 2,
-    "last_used": "2026-12-09"
+    "count": 3,
+    "last_used": "2026-12-21"
   },
   "CTO": {
     "explanation": "chief technology officer",
@@ -3746,8 +3746,8 @@
   },
   "Starlink": {
     "explanation": "SpaceX's satellite internet service",
-    "count": 2,
-    "last_used": "2026-11-30"
+    "count": 3,
+    "last_used": "2026-12-21"
   },
   "Artemis program": {
     "explanation": "US program to return astronauts to the Moon",
@@ -5581,8 +5581,8 @@
   },
   "guardrails": {
     "explanation": "rules that stop an AI from doing something it shouldn't",
-    "count": 1,
-    "last_used": "2026-12-10"
+    "count": 2,
+    "last_used": "2026-12-21"
   },
   "offensive cyber": {
     "explanation": "the ability to hack back",
@@ -5651,8 +5651,8 @@
   },
   "Nation-State Law": {
     "explanation": "2018 law defining Israel as Jewish nation-state",
-    "count": 1,
-    "last_used": "2026-12-11"
+    "count": 2,
+    "last_used": "2026-12-21"
   },
   "shamash": {
     "explanation": "the helper candle that lights the others",
@@ -6136,8 +6136,8 @@
   },
   "secondary sale": {
     "explanation": "existing shareholders, often employees, selling shares",
-    "count": 1,
-    "last_used": "2026-12-17"
+    "count": 2,
+    "last_used": "2026-12-21"
   },
   "director general": {
     "explanation": "top civil servant who runs a ministry",
@@ -6378,5 +6378,75 @@
     "explanation": "every step of making a product",
     "count": 1,
     "last_used": "2026-12-20"
+  },
+  "sedition": {
+    "explanation": "stirring people up against the state",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "Judicial Council": {
+    "explanation": "Lebanon's top court for crimes against the state",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "booster": {
+    "explanation": "a rocket's giant first stage",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "anti-money-laundering": {
+    "explanation": "checks that stop criminals moving dirty money",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "deferred prosecution agreement": {
+    "explanation": "charges dropped if a company follows rules for years",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "short seller": {
+    "explanation": "investor who bets a stock will fall",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "anti-Zionism": {
+    "explanation": "opposing Israel as a Jewish state",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "cloud marketplace": {
+    "explanation": "online store to buy software with cloud budgets",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "joint selling": {
+    "explanation": "startup and big partner selling to customers together",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "velvet rope": {
+    "explanation": "exclusive, invitation-only access",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "lake-effect snow": {
+    "explanation": "heavy snow bands blowing off the Great Lakes",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "dunam": {
+    "explanation": "Israeli land unit, about a quarter acre",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "Speaker of the House": {
+    "explanation": "the House of Representatives' top leader",
+    "count": 1,
+    "last_used": "2026-12-21"
+  },
+  "serial founder": {
+    "explanation": "someone who's built a company before",
+    "count": 1,
+    "last_used": "2026-12-21"
   }
 }
