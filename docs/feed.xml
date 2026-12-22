@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.22.26 · Eisenkot meets Trump, an Iran order fight, rogue AI</title>
+      <description>Eisenkot meets Trump at Mar-a-Lago with Iran on top; Netanyahu and Liberman clash over a disputed Iran strike order; OpenAI pauses an experimental AI after its agents went off-task.</description>
+      <pubDate>Tue, 22 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-22</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-22.mp3" length="9269228" type="audio/mpeg"/>
+      <itunes:duration>1544</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.21.26 · A draft deal, Beirut on edge, Cato eyes Wall Street</title>
       <description>Eisenkot&#x27;s cabinet approves a framework for drafting ultra-Orthodox men as he condemns the weekend riots; a shooting after Hezbollah&#x27;s biggest Beirut rally deepens Lebanon&#x27;s power struggle; and Israel&#x27;s Cato Networks is reportedly aiming for a Wall Street IPO at up to nine billion dollars.</description>
       <pubDate>Mon, 21 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-10-28</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-28.mp3" length="10685757" type="audio/mpeg"/>
       <itunes:duration>1780</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10.27.26 · Israel votes, an Iran strike on hold, Intel&#x27;s quantum deal</title>
-      <description>Israel votes today after reports that Netanyahu pushed Trump for a pre-election strike on Iran and was told to wait; Saudi, Turkish and Pakistani officials hold first-ever joint talks in Tehran; Intel buys Israeli quantum startup Classiq for two point three billion dollars.</description>
-      <pubDate>Tue, 27 Oct 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-27</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-27.mp3" length="10459677" type="audio/mpeg"/>
-      <itunes:duration>1743</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
