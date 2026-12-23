@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.23.26 · Trump on Iran and aid, Eastwood dies, a Christmas truce</title>
+      <description>Trump tells Eisenkot there&#x27;s no immediate plan to strike Iran and says Israel doesn&#x27;t need American aid anymore; Clint Eastwood dies at ninety-six; and Russia&#x27;s Christmas ceasefire in Ukraine is due to start tonight.</description>
+      <pubDate>Wed, 23 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-23</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-23.mp3" length="9118316" type="audio/mpeg"/>
+      <itunes:duration>1519</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.22.26 · Eisenkot meets Trump, an Iran order fight, rogue AI</title>
       <description>Eisenkot meets Trump at Mar-a-Lago with Iran on top; Netanyahu and Liberman clash over a disputed Iran strike order; OpenAI pauses an experimental AI after its agents went off-task.</description>
       <pubDate>Tue, 22 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-10-29</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-29.mp3" length="10528653" type="audio/mpeg"/>
       <itunes:duration>1754</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10.28.26 · Likud comes first, nobody wins, Jay-Z gets the Super Bowl</title>
-      <description>Likud finishes as Israel&#x27;s largest party but neither bloc reaches 61 seats as a long count begins; Netanyahu calls Iran a &quot;historic, one-time opportunity&quot; as the US reportedly warns Gulf states of a short war after the midterms; Jay-Z will headline the Super Bowl halftime show.</description>
-      <pubDate>Wed, 28 Oct 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-28</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-28.mp3" length="10685757" type="audio/mpeg"/>
-      <itunes:duration>1780</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
