@@ -1191,8 +1191,8 @@
   },
   "family office": {
     "explanation": "private firm managing one family's fortune",
-    "count": 1,
-    "last_used": "2026-10-19"
+    "count": 2,
+    "last_used": "2026-12-23"
   },
   "royalties": {
     "explanation": "a cut of sales paid to the brand owner",
@@ -1906,8 +1906,8 @@
   },
   "compute": {
     "explanation": "computing power to train and run AI",
-    "count": 2,
-    "last_used": "2026-12-10"
+    "count": 3,
+    "last_used": "2026-12-23"
   },
   "Series D": {
     "explanation": "late-stage funding round",
@@ -2046,8 +2046,8 @@
   },
   "dark web": {
     "explanation": "hidden part of the internet used for illegal trade",
-    "count": 1,
-    "last_used": "2026-10-27"
+    "count": 2,
+    "last_used": "2026-12-23"
   },
   "generative engine optimization": {
     "explanation": "GEO: shaping what AI chatbots say about you",
@@ -3491,8 +3491,8 @@
   },
   "executive order": {
     "explanation": "direct order from the mayor or president",
-    "count": 1,
-    "last_used": "2026-11-13"
+    "count": 2,
+    "last_used": "2026-12-23"
   },
   "reboot": {
     "explanation": "a new version of an old film",
@@ -4146,8 +4146,8 @@
   },
   "incubator": {
     "explanation": "company that builds and launches startups",
-    "count": 1,
-    "last_used": "2026-11-20"
+    "count": 2,
+    "last_used": "2026-12-23"
   },
   "tech transfer office": {
     "explanation": "university team turning research into products",
@@ -5266,8 +5266,8 @@
   },
   "heir apparent": {
     "explanation": "an official successor",
-    "count": 1,
-    "last_used": "2026-12-06"
+    "count": 2,
+    "last_used": "2026-12-23"
   },
   "generative AI": {
     "explanation": "AI that writes text, code and images",
@@ -6411,8 +6411,8 @@
   },
   "anti-Zionism": {
     "explanation": "opposing Israel as a Jewish state",
-    "count": 1,
-    "last_used": "2026-12-21"
+    "count": 2,
+    "last_used": "2026-12-23"
   },
   "cloud marketplace": {
     "explanation": "online store to buy software with cloud budgets",
@@ -6553,5 +6553,80 @@
     "explanation": "a country controlling its own critical technology",
     "count": 1,
     "last_used": "2026-12-22"
+  },
+  "caretaker": {
+    "explanation": "a temporary leader who keeps things running",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "permanent members": {
+    "explanation": "the five Security Council countries with a veto",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "General Assembly": {
+    "explanation": "the UN body where all 193 countries vote",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "Security Council": {
+    "explanation": "the UN's 15-member body for peace and security",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "ammonium nitrate": {
+    "explanation": "a chemical used in fertilizer and explosives",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "Kataib Hezbollah": {
+    "explanation": "an Iran-backed militia in Iraq",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "spaghetti Western": {
+    "explanation": "cowboy films made in Italy and Spain",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "guarantee": {
+    "explanation": "a promise to pay a seller a minimum price",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "billionaire brand artists": {
+    "explanation": "the few big-name artists billionaires compete for",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "succession plan": {
+    "explanation": "the playbook for who takes over",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "sarcopenia": {
+    "explanation": "age-related loss of muscle mass and strength",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "threat exposure management": {
+    "explanation": "scanning for a company's leaked data and weak spots",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "HR": {
+    "explanation": "human resources, the people and hiring team",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "thought leadership": {
+    "explanation": "earning trust by sharing ideas instead of ads",
+    "count": 1,
+    "last_used": "2026-12-23"
+  },
+  "LSEG": {
+    "explanation": "the London Stock Exchange Group",
+    "count": 1,
+    "last_used": "2026-12-23"
   }
 }
