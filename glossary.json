@@ -3286,8 +3286,8 @@
   },
   "VAT": {
     "explanation": "value added tax",
-    "count": 2,
-    "last_used": "2026-12-16"
+    "count": 3,
+    "last_used": "2026-12-24"
   },
   "Lithuanian (Haredi) wing": {
     "explanation": "non-Hasidic yeshiva world",
@@ -3711,8 +3711,8 @@
   },
   "Gartner": {
     "explanation": "big tech research and advisory firm",
-    "count": 2,
-    "last_used": "2026-12-22"
+    "count": 3,
+    "last_used": "2026-12-24"
   },
   "Real-Time Rail": {
     "explanation": "Canada's new instant-payments system",
@@ -3886,8 +3886,8 @@
   },
   "Beqaa Valley": {
     "explanation": "eastern Lebanese farming region near the Syrian border",
-    "count": 1,
-    "last_used": "2026-11-17"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "measles elimination status": {
     "explanation": "label meaning measles no longer spreads continuously in a country",
@@ -4231,8 +4231,8 @@
   },
   "draft evader": {
     "explanation": "someone who ignores a military call-up",
-    "count": 2,
-    "last_used": "2026-12-06"
+    "count": 3,
+    "last_used": "2026-12-24"
   },
   "stun grenade": {
     "explanation": "device with a loud bang and flash to scatter crowds",
@@ -5516,8 +5516,8 @@
   },
   "hyperscaler": {
     "explanation": "giant company running cloud data centers",
-    "count": 1,
-    "last_used": "2026-12-09"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "serial entrepreneur": {
     "explanation": "founder who has built companies before",
@@ -5771,8 +5771,8 @@
   },
   "K-shaped recovery": {
     "explanation": "the top keeps rising while the rest falls",
-    "count": 1,
-    "last_used": "2026-12-13"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "ultra-contemporary art": {
     "explanation": "work by the youngest generation of artists",
@@ -6361,8 +6361,8 @@
   },
   "enablement": {
     "explanation": "training and content that help salespeople sell",
-    "count": 1,
-    "last_used": "2026-12-20"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "capture the flag": {
     "explanation": "hacking puzzle competition",
@@ -6391,8 +6391,8 @@
   },
   "booster": {
     "explanation": "a rocket's giant first stage",
-    "count": 1,
-    "last_used": "2026-12-21"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "anti-money-laundering": {
     "explanation": "checks that stop criminals moving dirty money",
@@ -6556,8 +6556,8 @@
   },
   "caretaker": {
     "explanation": "a temporary leader who keeps things running",
-    "count": 1,
-    "last_used": "2026-12-23"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "permanent members": {
     "explanation": "the five Security Council countries with a veto",
@@ -6566,8 +6566,8 @@
   },
   "General Assembly": {
     "explanation": "the UN body where all 193 countries vote",
-    "count": 1,
-    "last_used": "2026-12-23"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "Security Council": {
     "explanation": "the UN's 15-member body for peace and security",
@@ -6628,5 +6628,95 @@
     "explanation": "the London Stock Exchange Group",
     "count": 1,
     "last_used": "2026-12-23"
+  },
+  "fiscal council": {
+    "explanation": "independent experts who check the government budget",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "covert": {
+    "explanation": "secret operations a government does not openly claim",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Guantanamo Bay": {
+    "explanation": "US naval base on the tip of Cuba",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "blockade": {
+    "explanation": "cutting off shipments to a country",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Eurovision": {
+    "explanation": "the giant Europe-wide song contest",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "SLAPP": {
+    "explanation": "a lawsuit meant to silence critics",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Starship": {
+    "explanation": "SpaceX's giant rocket meant for the Moon and Mars",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Super Heavy": {
+    "explanation": "Starship's huge first stage",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "ultra-contemporary": {
+    "explanation": "art by the youngest generation of artists",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "totality": {
+    "explanation": "the moment the Moon fully covers the Sun",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "white matter": {
+    "explanation": "brain wiring that connects different areas",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Make-A-Wish": {
+    "explanation": "charity granting wishes to seriously ill children",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "penetration testing": {
+    "explanation": "hacking a company on purpose, with permission",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "attack path": {
+    "explanation": "a route an attacker could actually take",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "virtual patch": {
+    "explanation": "a temporary shield in front of a security hole",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Unit 42": {
+    "explanation": "Palo Alto's consulting arm",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "security operations": {
+    "explanation": "teams that watch for and respond to attacks",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "fiscal quarter": {
+    "explanation": "a quarter of a company's own accounting year",
+    "count": 1,
+    "last_used": "2026-12-24"
   }
 }
