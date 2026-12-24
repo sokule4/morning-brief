@@ -1,0 +1,669 @@
+{
+ "days": [
+  {
+   "date": "2026-12-24",
+   "hash": "58b4d17d035f",
+   "title": "The aid bill arrives, Cuba on edge, Palo Alto buys Terra",
+   "clips": {
+    "bridge": {
+     "sec": 4.54
+    },
+    "close": {
+     "sec": 5.69
+    },
+    "headlines": {
+     "sec": 19.94
+    },
+    "lead-art": {
+     "sec": 2.88
+    },
+    "lead-business": {
+     "sec": 2.45
+    },
+    "lead-cyber": {
+     "sec": 2.28
+    },
+    "lead-entertainment": {
+     "sec": 2.18
+    },
+    "lead-fashion": {
+     "sec": 2.18
+    },
+    "lead-israel": {
+     "sec": 2.18
+    },
+    "lead-jewish": {
+     "sec": 2.18
+    },
+    "lead-newyork": {
+     "sec": 2.4
+    },
+    "lead-tech": {
+     "sec": 2.81
+    },
+    "lead-travel": {
+     "sec": 2.18
+    },
+    "lead-wellness": {
+     "sec": 2.18
+    },
+    "lead-world": {
+     "sec": 2.21
+    },
+    "open": {
+     "sec": 7.18
+    },
+    "s01m": {
+     "sec": 86.71
+    },
+    "s01q": {
+     "sec": 39.79
+    },
+    "s02m": {
+     "sec": 67.68
+    },
+    "s02q": {
+     "sec": 40.08
+    },
+    "s03m": {
+     "sec": 72.98
+    },
+    "s03q": {
+     "sec": 39.38
+    },
+    "s04m": {
+     "sec": 55.78
+    },
+    "s04q": {
+     "sec": 42.77
+    },
+    "s05m": {
+     "sec": 49.7
+    },
+    "s05q": {
+     "sec": 33.6
+    },
+    "s06q": {
+     "sec": 41.28
+    },
+    "s07m": {
+     "sec": 76.49
+    },
+    "s07q": {
+     "sec": 37.22
+    },
+    "s08m": {
+     "sec": 78.02
+    },
+    "s08q": {
+     "sec": 38.52
+    },
+    "s09m": {
+     "sec": 58.58
+    },
+    "s09q": {
+     "sec": 34.01
+    },
+    "s10m": {
+     "sec": 65.47
+    },
+    "s10q": {
+     "sec": 36.46
+    },
+    "s11q": {
+     "sec": 33.07
+    },
+    "s12m": {
+     "sec": 54.89
+    },
+    "s12q": {
+     "sec": 34.94
+    },
+    "s13m": {
+     "sec": 32.21
+    },
+    "s13q": {
+     "sec": 31.68
+    },
+    "s14q": {
+     "sec": 31.9
+    },
+    "s15m": {
+     "sec": 49.9
+    },
+    "s15q": {
+     "sec": 31.27
+    },
+    "s16m": {
+     "sec": 61.2
+    },
+    "s16q": {
+     "sec": 36.6
+    },
+    "s17q": {
+     "sec": 30.58
+    },
+    "s18m": {
+     "sec": 49.58
+    },
+    "s18q": {
+     "sec": 38.57
+    },
+    "s19m": {
+     "sec": 46.61
+    },
+    "s19q": {
+     "sec": 38.78
+    },
+    "s20m": {
+     "sec": 44.33
+    },
+    "s20q": {
+     "sec": 33.72
+    },
+    "s21m": {
+     "sec": 43.37
+    },
+    "s21q": {
+     "sec": 38.11
+    },
+    "s22m": {
+     "sec": 47.47
+    },
+    "s22q": {
+     "sec": 33.67
+    },
+    "s23m": {
+     "sec": 53.64
+    },
+    "s23q": {
+     "sec": 36.36
+    },
+    "s24m": {
+     "sec": 47.83
+    },
+    "s24q": {
+     "sec": 37.1
+    },
+    "s25m": {
+     "sec": 55.18
+    },
+    "s25q": {
+     "sec": 32.21
+    },
+    "s26m": {
+     "sec": 44.62
+    },
+    "s26q": {
+     "sec": 32.02
+    },
+    "s27q": {
+     "sec": 34.2
+    },
+    "s28q": {
+     "sec": 36.98
+    },
+    "s29q": {
+     "sec": 36.77
+    },
+    "s30m": {
+     "sec": 58.87
+    },
+    "s30q": {
+     "sec": 37.58
+    },
+    "s31m": {
+     "sec": 58.42
+    },
+    "s31q": {
+     "sec": 34.63
+    },
+    "s32m": {
+     "sec": 38.18
+    },
+    "s32q": {
+     "sec": 34.85
+    },
+    "s33q": {
+     "sec": 38.35
+    },
+    "s34m": {
+     "sec": 45.07
+    },
+    "s34q": {
+     "sec": 32.35
+    },
+    "s35q": {
+     "sec": 40.97
+    },
+    "s36m": {
+     "sec": 38.04
+    },
+    "s36q": {
+     "sec": 44.71
+    },
+    "s37m": {
+     "sec": 33.46
+    },
+    "s37q": {
+     "sec": 33.7
+    },
+    "s38m": {
+     "sec": 30.34
+    },
+    "s38q": {
+     "sec": 36.53
+    },
+    "s39m": {
+     "sec": 98.06
+    },
+    "s39q": {
+     "sec": 35.74
+    },
+    "s40m": {
+     "sec": 66.82
+    },
+    "s40q": {
+     "sec": 40.44
+    },
+    "s41m": {
+     "sec": 69.94
+    },
+    "s41q": {
+     "sec": 36.96
+    },
+    "s42m": {
+     "sec": 36.22
+    },
+    "s42q": {
+     "sec": 33.02
+    },
+    "s43q": {
+     "sec": 43.27
+    },
+    "s44m": {
+     "sec": 32.78
+    },
+    "s44q": {
+     "sec": 38.11
+    },
+    "s45q": {
+     "sec": 40.37
+    },
+    "s46q": {
+     "sec": 41.06
+    }
+   },
+   "stories": [
+    {
+     "id": "s01",
+     "topic": "israel",
+     "rank": 1,
+     "title": "Eisenkot warns an abrupt end to US aid would be \"a serious problem\"",
+     "q": "s01q",
+     "m": "s01m"
+    },
+    {
+     "id": "s02",
+     "topic": "israel",
+     "rank": 4,
+     "title": "Bank of Israel: shorter school weeks, higher taxes, \"no free lunches\"",
+     "q": "s02q",
+     "m": "s02m"
+    },
+    {
+     "id": "s03",
+     "topic": "israel",
+     "rank": 7,
+     "title": "West Bank army commander: \"I am ashamed\" of settler violence",
+     "q": "s03q",
+     "m": "s03m"
+    },
+    {
+     "id": "s04",
+     "topic": "israel",
+     "rank": 11,
+     "title": "Minister asks TV regulator to investigate on-air incitement",
+     "q": "s04q",
+     "m": "s04m"
+    },
+    {
+     "id": "s05",
+     "topic": "israel",
+     "rank": 16,
+     "title": "Ahmad Tibi becomes the first Arab lawmaker to chair the Knesset Health Committee",
+     "q": "s05q",
+     "m": "s05m"
+    },
+    {
+     "id": "s06",
+     "topic": "israel",
+     "rank": 28,
+     "title": "Anti-government protests: fourteen arrests and a ban on face masks",
+     "q": "s06q",
+     "m": null
+    },
+    {
+     "id": "s07",
+     "topic": "world",
+     "rank": 2,
+     "title": "Pentagon steps up planning for possible strikes on Cuba",
+     "q": "s07q",
+     "m": "s07m"
+    },
+    {
+     "id": "s08",
+     "topic": "world",
+     "rank": 5,
+     "title": "Lebanon: Hezbollah pauses its protests for Christmas after a burned tree",
+     "q": "s08q",
+     "m": "s08m"
+    },
+    {
+     "id": "s09",
+     "topic": "world",
+     "rank": 6,
+     "title": "Ukraine's Christmas truce begins after a day of deadly strikes",
+     "q": "s09q",
+     "m": "s09m"
+    },
+    {
+     "id": "s10",
+     "topic": "world",
+     "rank": 10,
+     "title": "Attacks on Gulf shipping push traffic through Hormuz down sharply",
+     "q": "s10q",
+     "m": "s10m"
+    },
+    {
+     "id": "s11",
+     "topic": "world",
+     "rank": 22,
+     "title": "Trump's library foundation moves to buy the Red Cross headquarters",
+     "q": "s11q",
+     "m": null
+    },
+    {
+     "id": "s12",
+     "topic": "newyork",
+     "rank": 12,
+     "title": "Mamdani and Grace Meng ask Washington to help make the subway safer",
+     "q": "s12q",
+     "m": "s12m"
+    },
+    {
+     "id": "s13",
+     "topic": "newyork",
+     "rank": 20,
+     "title": "Christmas Eve storm brings heavy rain and strong winds to New York",
+     "q": "s13q",
+     "m": "s13m"
+    },
+    {
+     "id": "s14",
+     "topic": "newyork",
+     "rank": 31,
+     "title": "New York Liberty general manager arrested over a stolen phone",
+     "q": "s14q",
+     "m": null
+    },
+    {
+     "id": "s15",
+     "topic": "jewish",
+     "rank": 13,
+     "title": "Spain will boycott Eurovision again over Israel's participation",
+     "q": "s15q",
+     "m": "s15m"
+    },
+    {
+     "id": "s16",
+     "topic": "jewish",
+     "rank": 25,
+     "title": "University of Michigan faculty back protesters charged over threats to Jewish targets",
+     "q": "s16q",
+     "m": "s16m"
+    },
+    {
+     "id": "s17",
+     "topic": "jewish",
+     "rank": 32,
+     "title": "Park Slope Food Coop asks court to throw out lawsuit over Israel boycott",
+     "q": "s17q",
+     "m": null
+    },
+    {
+     "id": "s18",
+     "topic": "tech",
+     "rank": 9,
+     "title": "SpaceX catches both halves of Starship for the first time",
+     "q": "s18q",
+     "m": "s18m"
+    },
+    {
+     "id": "s19",
+     "topic": "tech",
+     "rank": 18,
+     "title": "Jerusalem wins Israel's national quantum computing center",
+     "q": "s19q",
+     "m": "s19m"
+    },
+    {
+     "id": "s20",
+     "topic": "tech",
+     "rank": 23,
+     "title": "Nvidia weighs its first big Israel conference in a decade",
+     "q": "s20q",
+     "m": "s20m"
+    },
+    {
+     "id": "s21",
+     "topic": "tech",
+     "rank": 46,
+     "title": "The AI friend pendant now runs errands, for 999 dollars a month",
+     "q": "s21q",
+     "m": "s21m"
+    },
+    {
+     "id": "s22",
+     "topic": "business",
+     "rank": 24,
+     "title": "The ten people who got richest in 2026, and what they have in common",
+     "q": "s22q",
+     "m": "s22m"
+    },
+    {
+     "id": "s23",
+     "topic": "business",
+     "rank": 29,
+     "title": "SAP in talks to buy French AI planning startup Pigment for about three billion dollars",
+     "q": "s23q",
+     "m": "s23m"
+    },
+    {
+     "id": "s24",
+     "topic": "business",
+     "rank": 37,
+     "title": "Israel's big chip stocks have lost almost half their value since June",
+     "q": "s24q",
+     "m": "s24m"
+    },
+    {
+     "id": "s25",
+     "topic": "entertainment",
+     "rank": 15,
+     "title": "\"Avengers: Doomsday\" crosses a billion dollars in six days",
+     "q": "s25q",
+     "m": "s25m"
+    },
+    {
+     "id": "s26",
+     "topic": "entertainment",
+     "rank": 21,
+     "title": "Frankie Valli, voice of the Four Seasons, dies at ninety-two",
+     "q": "s26q",
+     "m": "s26m"
+    },
+    {
+     "id": "s27",
+     "topic": "entertainment",
+     "rank": 27,
+     "title": "Emmy Rossum remembers Clint Eastwood: \"so much grace\"",
+     "q": "s27q",
+     "m": null
+    },
+    {
+     "id": "s28",
+     "topic": "entertainment",
+     "rank": 33,
+     "title": "New York's governor pardons 50 Cent for decades-old drug convictions",
+     "q": "s28q",
+     "m": null
+    },
+    {
+     "id": "s29",
+     "topic": "entertainment",
+     "rank": 38,
+     "title": "First trailer for the live-action \"Legend of Zelda\" movie",
+     "q": "s29q",
+     "m": null
+    },
+    {
+     "id": "s30",
+     "topic": "fashion",
+     "rank": 19,
+     "title": "Asos is using AI-generated models, and modeling agencies want labels",
+     "q": "s30q",
+     "m": "s30m"
+    },
+    {
+     "id": "s31",
+     "topic": "fashion",
+     "rank": 30,
+     "title": "How Von Dutch went from twenty-five million to three hundred fifty million dollars",
+     "q": "s31q",
+     "m": "s31m"
+    },
+    {
+     "id": "s32",
+     "topic": "fashion",
+     "rank": 36,
+     "title": "Jury orders Khloé Kardashian's Good American to pay nine million dollars",
+     "q": "s32q",
+     "m": "s32m"
+    },
+    {
+     "id": "s33",
+     "topic": "fashion",
+     "rank": 41,
+     "title": "London Fashion Week's February schedule is out",
+     "q": "s33q",
+     "m": null
+    },
+    {
+     "id": "s34",
+     "topic": "art",
+     "rank": 35,
+     "title": "Yves Saint Laurent's personal collection heads to auction in Paris",
+     "q": "s34q",
+     "m": "s34m"
+    },
+    {
+     "id": "s35",
+     "topic": "art",
+     "rank": 43,
+     "title": "An art critic grades her own predictions for 2026",
+     "q": "s35q",
+     "m": null
+    },
+    {
+     "id": "s36",
+     "topic": "travel",
+     "rank": 42,
+     "title": "Eclipse tourism: the August 2027 trips are already selling out",
+     "q": "s36q",
+     "m": "s36m"
+    },
+    {
+     "id": "s37",
+     "topic": "wellness",
+     "rank": 44,
+     "title": "Too little sleep, or too much, linked to brain changes years later",
+     "q": "s37q",
+     "m": "s37m"
+    },
+    {
+     "id": "s38",
+     "topic": "wellness",
+     "rank": 45,
+     "title": "Losing weight too fast may cost more muscle",
+     "q": "s38q",
+     "m": "s38m"
+    },
+    {
+     "id": "s39",
+     "topic": "cyber",
+     "rank": 3,
+     "title": "Palo Alto Networks buys Israel's Terra Security, reportedly for about half a billion dollars",
+     "q": "s39q",
+     "m": "s39m"
+    },
+    {
+     "id": "s40",
+     "topic": "cyber",
+     "rank": 8,
+     "title": "Tel Aviv's Irregular raises two hundred million dollars to test how dangerous AI models are",
+     "q": "s40q",
+     "m": "s40m"
+    },
+    {
+     "id": "s41",
+     "topic": "cyber",
+     "rank": 14,
+     "title": "CrowdStrike and Zscaler pitch their merger to customers with a one billion dollar cross-sell goal",
+     "q": "s41q",
+     "m": "s41m"
+    },
+    {
+     "id": "s42",
+     "topic": "cyber",
+     "rank": 17,
+     "title": "Microsoft's Nadella: AI defense should be sold \"at the cost of compute\"",
+     "q": "s42q",
+     "m": "s42m"
+    },
+    {
+     "id": "s43",
+     "topic": "cyber",
+     "rank": 26,
+     "title": "Doppel raises one hundred fifty million dollars to fight impersonation scams",
+     "q": "s43q",
+     "m": null
+    },
+    {
+     "id": "s44",
+     "topic": "cyber",
+     "rank": 34,
+     "title": "Onyx makes AI agent security easier to buy through the big cloud marketplaces",
+     "q": "s44q",
+     "m": "s44m"
+    },
+    {
+     "id": "s45",
+     "topic": "cyber",
+     "rank": 39,
+     "title": "Yext hires a security chief and turns it into a selling point",
+     "q": "s45q",
+     "m": null
+    },
+    {
+     "id": "s46",
+     "topic": "cyber",
+     "rank": 40,
+     "title": "Companies to watch: Tenzai, Irregular and Onyx",
+     "q": "s46q",
+     "m": null
+    }
+   ]
+  }
+ ]
+}
