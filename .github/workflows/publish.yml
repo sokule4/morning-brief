@@ -3,7 +3,7 @@ name: Publish episode
 on:
   push:
     branches: [main]
-    paths: ["episodes/*.md", ".github/workflows/publish.yml", "scripts/**"]
+    paths: ["episodes/*.md", ".github/workflows/publish.yml", "scripts/**", "docs/index.html", "docs/plan.js"]
   workflow_dispatch:
     inputs:
       date:
@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -42,13 +42,20 @@ jobs:
           # episode YYYY-MM-DD.md; older days may also have a -cyber.md part).
           # With a date input, rebuild that day's episodes instead.
           files=$(DATE_IN="${{ github.event.inputs.date }}" python3 -c "
-          import json,glob,os
+          import json,glob,os,sys
+          sys.path.insert(0,'scripts')
+          import blocks
           d=os.environ.get('DATE_IN','').strip()
           if d:
               todo=[p for p in (f'episodes/{d}.md', f'episodes/{d}-cyber.md') if os.path.exists(p)]
           else:
               done={e['date'] for e in json.load(open('docs/episodes.json'))}
               todo=sorted(p for p in glob.glob('episodes/*.md') if os.path.basename(p)[:-3] not in done)
+              # a story-block script that was rewritten after it was voiced
+              newest=max(glob.glob('episodes/????-??-??.md'))
+              if blocks.is_blocks(newest) and newest not in todo:
+                  days=json.load(open('docs/days.json'))['days'] if os.path.exists('docs/days.json') else []
+                  if blocks.script_hash(newest) not in [d['hash'] for d in days]: todo.append(newest)
               newest=max((os.path.basename(p)[:10] for p in todo), default='')
               todo=[p for p in todo if os.path.basename(p).startswith(newest)]
           print(' '.join(todo))
@@ -73,10 +80,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for d in ${{ steps.find.outputs.ids }}; do
-            gh release delete "ep-$d" --yes --cleanup-tag 2>/dev/null || true
-            gh release create "ep-$d" "out/$d.mp3" --title "Morning Brief $d" --notes "Daily episode"
-          done
+          retry() { for w in 10 30 60 120; do "$@" && return 0; echo "retrying in ${w}s"; sleep $w; done; "$@"; }
+          store() {
+            gh release delete "ep-$1" --yes --cleanup-tag 2>/dev/null || true
+            files="out/$1.mp3"
+            if [ -d "out/blocks/$1" ]; then tar -cf "out/$1-blocks.tar" -C out/blocks "$1"; files="$files out/$1-blocks.tar"; fi
+            gh release create "ep-$1" $files --title "Morning Brief $1" --notes "Daily episode"
+          }
+          for d in ${{ steps.find.outputs.ids }}; do retry store "$d"; done
           for old in $(cat out/dropped.txt); do
             gh release delete "ep-$old" --yes --cleanup-tag 2>/dev/null || true
           done
@@ -95,20 +106,55 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p site/audio
-          cp docs/* site/
+          retry() { for w in 10 30 60 120; do "$@" && return 0; echo "retrying in ${w}s"; sleep $w; done; "$@"; }
+          mkdir -p site/audio site/blocks
+          cp -r docs/* site/
           for d in $(python3 -c "import json;print(' '.join(e['date'] for e in json.load(open('docs/episodes.json'))))"); do
             if [ -f "out/$d.mp3" ]; then cp "out/$d.mp3" site/audio/;
-            else gh release download "ep-$d" -p "*.mp3" -D site/audio --clobber; fi
+            else retry gh release download "ep-$d" -p "*.mp3" -D site/audio --clobber; fi
           done
-          ls -la site site/audio
+          # story pieces for the phone page (last few days)
+          for d in $(python3 -c "import json,os;print(' '.join(x['date'] for x in json.load(open('docs/days.json'))['days']) if os.path.exists('docs/days.json') else '')"); do
+            if [ ! -f "out/$d-blocks.tar" ]; then retry gh release download "ep-$d" -p "$d-blocks.tar" -D out --clobber; fi
+            tar -xf "out/$d-blocks.tar" -C site/blocks
+          done
+          du -sh site site/audio site/blocks
 
+      # GitHub's publishing step sometimes hiccups, so try up to three times.
       - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
-      - id: deploy
+        id: up1
+        continue-on-error: true
+        with: { path: site, name: github-pages }
+      - id: deploy1
+        if: steps.up1.outcome == 'success'
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+        with: { artifact_name: github-pages }
+
+      - name: Wait before second try
+        if: steps.deploy1.outcome != 'success'
+        run: sleep 60
+      - uses: actions/upload-pages-artifact@v3
+        id: up2
+        if: steps.deploy1.outcome != 'success'
+        continue-on-error: true
+        with: { path: site, name: github-pages-2 }
+      - id: deploy2
+        if: steps.deploy1.outcome != 'success' && steps.up2.outcome == 'success'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with: { artifact_name: github-pages-2 }
+
+      - name: Wait before last try
+        if: steps.deploy1.outcome != 'success' && steps.deploy2.outcome != 'success'
+        run: sleep 240
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.deploy1.outcome != 'success' && steps.deploy2.outcome != 'success'
+        with: { path: site, name: github-pages-3 }
+      - id: deploy3
+        if: steps.deploy1.outcome != 'success' && steps.deploy2.outcome != 'success'
+        uses: actions/deploy-pages@v4
+        with: { artifact_name: github-pages-3 }
 
       - name: Save error log
         if: failure()

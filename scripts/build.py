@@ -3,6 +3,7 @@
 Usage: python scripts/build.py episodes/2026-10-07.md [episodes/2026-10-07-cyber.md ...]
 Each file is one feed item. Its id is the file name without .md ("2026-10-07" for the
 Morning Brief, "2026-10-07-cyber" for the Cyber Brief); the first 10 characters are the day.
+Scripts made of story blocks (see SHOW.md) are voiced piece by piece by scripts/blocks.py.
 Env:   GITHUB_REPOSITORY (owner/repo), TTS_VOICE (optional)
 """
 import asyncio, json, os, re, sys, datetime, html, time
@@ -188,7 +189,10 @@ def build_one(md_path, episodes, repo, audio=True):
     meta, chunks = parse(md_path)
     OUT.mkdir(exist_ok=True)
     mp3 = OUT / f"{ep_id}.mp3"
-    if audio:
+    import blocks
+    if blocks.is_blocks(md_path):
+        blocks.build_day(md_path, meta, mp3, audio)
+    elif audio:
         make_audio(chunks, mp3)
     default_title = f"Cyber Brief {day_of(ep_id)}" if is_cyber(ep_id) else f"Morning Brief {ep_id}"
     episodes = [e for e in episodes if e["date"] != ep_id]
