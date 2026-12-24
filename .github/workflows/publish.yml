@@ -51,6 +51,9 @@ jobs:
           else:
               done={e['date'] for e in json.load(open('docs/episodes.json'))}
               todo=sorted(p for p in glob.glob('episodes/*.md') if os.path.basename(p)[:-3] not in done)
+              # episodes that aged out of the feed are not new
+              latest=max((x[:10] for x in done), default='')
+              todo=[p for p in todo if os.path.basename(p)[:10] >= latest]
               # a story-block script that was rewritten after it was voiced
               newest=max(glob.glob('episodes/????-??-??.md'))
               if blocks.is_blocks(newest) and newest not in todo:
