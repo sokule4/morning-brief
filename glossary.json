@@ -876,8 +876,8 @@
   },
   "tokens": {
     "explanation": "small chunks of text AI reads and writes",
-    "count": 3,
-    "last_used": "2026-11-10"
+    "count": 4,
+    "last_used": "2026-12-24"
   },
   "stealth": {
     "explanation": "startup operating secretly before announcing itself",
@@ -1256,8 +1256,8 @@
   },
   "outpost": {
     "explanation": "small unauthorized West Bank settlement",
-    "count": 2,
-    "last_used": "2026-12-18"
+    "count": 3,
+    "last_used": "2026-12-24"
   },
   "two-thirds majority": {
     "explanation": "two out of every three lawmakers",
@@ -1911,8 +1911,8 @@
   },
   "Series D": {
     "explanation": "late-stage funding round",
-    "count": 2,
-    "last_used": "2026-12-16"
+    "count": 3,
+    "last_used": "2026-12-24"
   },
   "post-money valuation": {
     "explanation": "company's value including the new cash",
@@ -2806,8 +2806,8 @@
   },
   "wholesale": {
     "explanation": "selling collections to other stores",
-    "count": 1,
-    "last_used": "2026-11-05"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "marquee sales": {
     "explanation": "auction houses' top evening auctions",
@@ -4516,8 +4516,8 @@
   },
   "revenue synergies": {
     "explanation": "extra sales a merged company expects to make together",
-    "count": 1,
-    "last_used": "2026-11-24"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "change government": {
     "explanation": "a government without Netanyahu's bloc",
@@ -4901,8 +4901,8 @@
   },
   "procurement": {
     "explanation": "process and software for approving company purchases",
-    "count": 2,
-    "last_used": "2026-12-01"
+    "count": 3,
+    "last_used": "2026-12-24"
   },
   "expansion revenue": {
     "explanation": "existing customers buying more",
@@ -6366,8 +6366,8 @@
   },
   "capture the flag": {
     "explanation": "hacking puzzle competition",
-    "count": 1,
-    "last_used": "2026-12-20"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "CDC": {
     "explanation": "US public health agency",
@@ -6416,8 +6416,8 @@
   },
   "cloud marketplace": {
     "explanation": "online store to buy software with cloud budgets",
-    "count": 1,
-    "last_used": "2026-12-21"
+    "count": 2,
+    "last_used": "2026-12-24"
   },
   "joint selling": {
     "explanation": "startup and big partner selling to customers together",
@@ -6716,6 +6716,101 @@
   },
   "fiscal quarter": {
     "explanation": "a quarter of a company's own accounting year",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Guantánamo Bay": {
+    "explanation": "American naval base on Cuba's southeastern tip",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "RTVE": {
+    "explanation": "Spain's public broadcaster",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "quantum computer": {
+    "explanation": "computer using particle physics to solve some problems far faster",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "tender": {
+    "explanation": "a government's official competition for a contract",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "K-shaped": {
+    "explanation": "top keeps rising while the rest falls",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "cross-sell": {
+    "explanation": "selling one company's products to another's customers",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Second Authority for Television and Radio": {
+    "explanation": "body that licenses and supervises Israel's commercial channels",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "fifth column": {
+    "explanation": "traitors working from inside",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "falsetto": {
+    "explanation": "very high singing voice",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "pardon": {
+    "explanation": "official forgiveness wiping away a conviction's penalties",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "live-action": {
+    "explanation": "with real actors instead of animation",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "compensatory damages": {
+    "explanation": "money paying for the harm suffered",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "punitive damages": {
+    "explanation": "money meant to punish a company",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "AI Act": {
+    "explanation": "the EU's big law on artificial intelligence",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Couture Week": {
+    "explanation": "week top fashion houses show handmade collections",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Y2K": {
+    "explanation": "nostalgia for the year 2000 era",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "licensing": {
+    "explanation": "other companies making products under a brand's name",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "clemency": {
+    "explanation": "a governor's or president's mercy, like a pardon",
+    "count": 1,
+    "last_used": "2026-12-24"
+  },
+  "Fashion Month": {
+    "explanation": "the New York, London, Milan and Paris shows",
     "count": 1,
     "last_used": "2026-12-24"
   }
