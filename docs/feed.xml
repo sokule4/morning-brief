@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.25.26 · Mines in Hormuz, a threat to Eisenkot, a chip crackdown</title>
+      <description>Iran claims fourteen ships hit mines near the Strait of Hormuz while Washington calls it false; a Kiryat Ata man is charged with threatening to kill Prime Minister Eisenkot; and President Trump says he&#x27;ll sign new limits on AI chip exports to China.</description>
+      <pubDate>Fri, 25 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-25</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-25.mp3" length="10800576" type="audio/mpeg"/>
+      <itunes:duration>1800</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.24.26 · The aid bill arrives, Cuba on edge, Palo Alto buys Terra</title>
       <description>Eisenkot warns an abrupt end to US military aid would be a &quot;serious problem&quot; as Israel faces about six billion dollars in signed US contracts; the Pentagon steps up planning for possible strikes on Cuba; and Palo Alto Networks buys Israel&#x27;s Terra Security, reportedly for about half a billion dollars.</description>
       <pubDate>Thu, 24 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-10-31</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-31.mp3" length="10185357" type="audio/mpeg"/>
       <itunes:duration>1697</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10.30.26 · The final count, a foreign-money probe, Kalshi&#x27;s $40B day</title>
-      <description>Israel finishes counting with Likud at 27 seats and the deadlock unchanged as the elections chief asks the Shin Bet to probe suspected foreign funding; Iran says four tankers hit mines in Hormuz as the US tells allies to prepare for strikes after the midterms; Kalshi hits a 40 billion dollar valuation the same week Utah files criminal charges.</description>
-      <pubDate>Fri, 30 Oct 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-30</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-30.mp3" length="10600077" type="audio/mpeg"/>
-      <itunes:duration>1766</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

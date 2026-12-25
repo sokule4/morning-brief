@@ -1,6 +1,721 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "hash": "e63fdb7859cc",
+   "title": "Mines in Hormuz, a threat to Eisenkot, a chip crackdown",
+   "clips": {
+    "bridge": {
+     "sec": 4.54
+    },
+    "close": {
+     "sec": 6.41
+    },
+    "headlines": {
+     "sec": 18.74
+    },
+    "lead-art": {
+     "sec": 2.18
+    },
+    "lead-business": {
+     "sec": 2.18
+    },
+    "lead-cyber": {
+     "sec": 2.18
+    },
+    "lead-entertainment": {
+     "sec": 2.59
+    },
+    "lead-fashion": {
+     "sec": 2.18
+    },
+    "lead-israel": {
+     "sec": 2.18
+    },
+    "lead-jewish": {
+     "sec": 2.23
+    },
+    "lead-newyork": {
+     "sec": 2.4
+    },
+    "lead-tech": {
+     "sec": 2.18
+    },
+    "lead-travel": {
+     "sec": 2.18
+    },
+    "lead-wellness": {
+     "sec": 2.38
+    },
+    "lead-world": {
+     "sec": 2.21
+    },
+    "open": {
+     "sec": 5.74
+    },
+    "s01m": {
+     "sec": 72.48
+    },
+    "s01q": {
+     "sec": 35.04
+    },
+    "s02m": {
+     "sec": 52.03
+    },
+    "s02q": {
+     "sec": 35.74
+    },
+    "s03m": {
+     "sec": 56.69
+    },
+    "s03q": {
+     "sec": 25.94
+    },
+    "s04m": {
+     "sec": 47.59
+    },
+    "s04q": {
+     "sec": 27.19
+    },
+    "s05q": {
+     "sec": 33.17
+    },
+    "s06q": {
+     "sec": 27.91
+    },
+    "s07m": {
+     "sec": 76.8
+    },
+    "s07q": {
+     "sec": 33.94
+    },
+    "s08m": {
+     "sec": 51.62
+    },
+    "s08q": {
+     "sec": 26.47
+    },
+    "s09m": {
+     "sec": 47.59
+    },
+    "s09q": {
+     "sec": 33.22
+    },
+    "s10m": {
+     "sec": 38.18
+    },
+    "s10q": {
+     "sec": 31.44
+    },
+    "s11q": {
+     "sec": 25.94
+    },
+    "s12q": {
+     "sec": 38.81
+    },
+    "s13m": {
+     "sec": 36.58
+    },
+    "s13q": {
+     "sec": 30.62
+    },
+    "s14m": {
+     "sec": 46.92
+    },
+    "s14q": {
+     "sec": 32.06
+    },
+    "s15q": {
+     "sec": 29.88
+    },
+    "s16q": {
+     "sec": 21.0
+    },
+    "s17q": {
+     "sec": 28.63
+    },
+    "s18q": {
+     "sec": 26.62
+    },
+    "s19m": {
+     "sec": 57.1
+    },
+    "s19q": {
+     "sec": 28.7
+    },
+    "s20m": {
+     "sec": 61.9
+    },
+    "s20q": {
+     "sec": 30.98
+    },
+    "s21m": {
+     "sec": 43.56
+    },
+    "s21q": {
+     "sec": 34.3
+    },
+    "s22q": {
+     "sec": 39.05
+    },
+    "s23q": {
+     "sec": 31.92
+    },
+    "s24q": {
+     "sec": 26.62
+    },
+    "s25q": {
+     "sec": 30.94
+    },
+    "s26m": {
+     "sec": 54.31
+    },
+    "s26q": {
+     "sec": 29.33
+    },
+    "s27q": {
+     "sec": 28.39
+    },
+    "s28q": {
+     "sec": 27.89
+    },
+    "s29m": {
+     "sec": 47.52
+    },
+    "s29q": {
+     "sec": 32.16
+    },
+    "s30q": {
+     "sec": 36.31
+    },
+    "s31m": {
+     "sec": 45.79
+    },
+    "s31q": {
+     "sec": 31.39
+    },
+    "s32q": {
+     "sec": 32.38
+    },
+    "s33q": {
+     "sec": 29.98
+    },
+    "s34q": {
+     "sec": 29.81
+    },
+    "s35q": {
+     "sec": 29.57
+    },
+    "s36q": {
+     "sec": 26.35
+    },
+    "s37m": {
+     "sec": 34.34
+    },
+    "s37q": {
+     "sec": 30.72
+    },
+    "s38m": {
+     "sec": 55.9
+    },
+    "s38q": {
+     "sec": 36.74
+    },
+    "s39q": {
+     "sec": 38.06
+    },
+    "s40q": {
+     "sec": 23.16
+    },
+    "s41q": {
+     "sec": 31.61
+    },
+    "s42m": {
+     "sec": 34.18
+    },
+    "s42q": {
+     "sec": 31.18
+    },
+    "s43m": {
+     "sec": 36.22
+    },
+    "s43q": {
+     "sec": 27.72
+    },
+    "s44m": {
+     "sec": 33.86
+    },
+    "s44q": {
+     "sec": 32.33
+    },
+    "s45q": {
+     "sec": 23.28
+    },
+    "s46m": {
+     "sec": 55.7
+    },
+    "s46q": {
+     "sec": 31.15
+    },
+    "s47m": {
+     "sec": 37.94
+    },
+    "s47q": {
+     "sec": 33.38
+    },
+    "s48q": {
+     "sec": 36.65
+    },
+    "s49q": {
+     "sec": 33.31
+    },
+    "s50q": {
+     "sec": 29.78
+    },
+    "s51m": {
+     "sec": 46.13
+    },
+    "s51q": {
+     "sec": 29.11
+    },
+    "s52m": {
+     "sec": 33.5
+    },
+    "s52q": {
+     "sec": 35.38
+    },
+    "s53q": {
+     "sec": 34.85
+    }
+   },
+   "stories": [
+    {
+     "id": "s01",
+     "topic": "israel",
+     "rank": 2,
+     "title": "Kiryat Ata man charged with threatening to kill Eisenkot",
+     "q": "s01q",
+     "m": "s01m"
+    },
+    {
+     "id": "s02",
+     "topic": "israel",
+     "rank": 4,
+     "title": "Lod couple admits to spying for Iran; prosecutors seek a record sentence",
+     "q": "s02q",
+     "m": "s02m"
+    },
+    {
+     "id": "s03",
+     "topic": "israel",
+     "rank": 7,
+     "title": "Government restores half a billion shekels for Arab towns",
+     "q": "s03q",
+     "m": "s03m"
+    },
+    {
+     "id": "s04",
+     "topic": "israel",
+     "rank": 11,
+     "title": "Government split over cutting the eight percent home purchase tax",
+     "q": "s04q",
+     "m": "s04m"
+    },
+    {
+     "id": "s05",
+     "topic": "israel",
+     "rank": 17,
+     "title": "Israeli passengers helped stop an attack on a flydubai plane",
+     "q": "s05q",
+     "m": null
+    },
+    {
+     "id": "s06",
+     "topic": "israel",
+     "rank": 30,
+     "title": "Syrian man charged with smuggling guns into Israel through an Israeli soldier",
+     "q": "s06q",
+     "m": null
+    },
+    {
+     "id": "s07",
+     "topic": "world",
+     "rank": 1,
+     "title": "Iran says fourteen ships hit mines near Hormuz; the US says it's false",
+     "q": "s07q",
+     "m": "s07m"
+    },
+    {
+     "id": "s08",
+     "topic": "world",
+     "rank": 5,
+     "title": "The US and China extend their trade truce by six months",
+     "q": "s08q",
+     "m": "s08m"
+    },
+    {
+     "id": "s09",
+     "topic": "world",
+     "rank": 8,
+     "title": "Malaysia's government is shaken as a key ally quits",
+     "q": "s09q",
+     "m": "s09m"
+    },
+    {
+     "id": "s10",
+     "topic": "world",
+     "rank": 10,
+     "title": "SpaceX says it slowed Starlink in Ukraine over drone use",
+     "q": "s10q",
+     "m": "s10m"
+    },
+    {
+     "id": "s11",
+     "topic": "world",
+     "rank": 20,
+     "title": "Finland shoots down a flying object",
+     "q": "s11q",
+     "m": null
+    },
+    {
+     "id": "s12",
+     "topic": "world",
+     "rank": 28,
+     "title": "US judge halts a bid to expel Somali refugees",
+     "q": "s12q",
+     "m": null
+    },
+    {
+     "id": "s13",
+     "topic": "newyork",
+     "rank": 12,
+     "title": "Hochul orders a criminal probe of a Queens hospital's care for pregnant patients",
+     "q": "s13q",
+     "m": "s13m"
+    },
+    {
+     "id": "s14",
+     "topic": "newyork",
+     "rank": 26,
+     "title": "Judge blocks New York's job protections for app delivery drivers",
+     "q": "s14q",
+     "m": "s14m"
+    },
+    {
+     "id": "s15",
+     "topic": "newyork",
+     "rank": 32,
+     "title": "Poll: Mamdani heads into his second year still popular",
+     "q": "s15q",
+     "m": null
+    },
+    {
+     "id": "s16",
+     "topic": "newyork",
+     "rank": 36,
+     "title": "Every subway car now has brighter LED lights",
+     "q": "s16q",
+     "m": null
+    },
+    {
+     "id": "s17",
+     "topic": "newyork",
+     "rank": 39,
+     "title": "New York's top court upholds the right to appeal old cannabis convictions",
+     "q": "s17q",
+     "m": null
+    },
+    {
+     "id": "s18",
+     "topic": "newyork",
+     "rank": 42,
+     "title": "Bomb squad called to the home of Congresswoman-elect Claire Valdez",
+     "q": "s18q",
+     "m": null
+    },
+    {
+     "id": "s19",
+     "topic": "jewish",
+     "rank": 15,
+     "title": "Slovenia skips Eurovision again, this time over money",
+     "q": "s19q",
+     "m": "s19m"
+    },
+    {
+     "id": "s20",
+     "topic": "tech",
+     "rank": 3,
+     "title": "Trump says he'll sign a crackdown on AI chip exports to China",
+     "q": "s20q",
+     "m": "s20m"
+    },
+    {
+     "id": "s21",
+     "topic": "tech",
+     "rank": 13,
+     "title": "A Dutch court orders Meta to stop selling its camera glasses",
+     "q": "s21q",
+     "m": "s21m"
+    },
+    {
+     "id": "s22",
+     "topic": "tech",
+     "rank": 19,
+     "title": "Sam Altman calls for a new US government agency for AI",
+     "q": "s22q",
+     "m": null
+    },
+    {
+     "id": "s23",
+     "topic": "tech",
+     "rank": 25,
+     "title": "Tesla delivers its first self-driving Cybercab to a private owner",
+     "q": "s23q",
+     "m": null
+    },
+    {
+     "id": "s24",
+     "topic": "tech",
+     "rank": 45,
+     "title": "OpenAI restarts its experimental model after its odd behavior",
+     "q": "s24q",
+     "m": null
+    },
+    {
+     "id": "s25",
+     "topic": "tech",
+     "rank": 49,
+     "title": "AI startup Fenix Health is being bought by Bioforum",
+     "q": "s25q",
+     "m": null
+    },
+    {
+     "id": "s26",
+     "topic": "business",
+     "rank": 16,
+     "title": "Altria and Japan Tobacco raise their bid for Imperial Brands to forty billion dollars",
+     "q": "s26q",
+     "m": "s26m"
+    },
+    {
+     "id": "s27",
+     "topic": "business",
+     "rank": 27,
+     "title": "Nissan restarts merger talks with Honda, and talks to Toyota too",
+     "q": "s27q",
+     "m": null
+    },
+    {
+     "id": "s28",
+     "topic": "business",
+     "rank": 37,
+     "title": "SpaceX shares jump on its AI plans",
+     "q": "s28q",
+     "m": null
+    },
+    {
+     "id": "s29",
+     "topic": "business",
+     "rank": 44,
+     "title": "Israeli tech raised about twenty billion dollars this year, but fewer companies shared it",
+     "q": "s29q",
+     "m": "s29m"
+    },
+    {
+     "id": "s30",
+     "topic": "business",
+     "rank": 48,
+     "title": "Zim's buyers push back against Israel's shipping regulator",
+     "q": "s30q",
+     "m": null
+    },
+    {
+     "id": "s31",
+     "topic": "entertainment",
+     "rank": 9,
+     "title": "Christmas Day could be a record at the box office",
+     "q": "s31q",
+     "m": "s31m"
+    },
+    {
+     "id": "s32",
+     "topic": "entertainment",
+     "rank": 24,
+     "title": "Katy Perry and Justin Trudeau take her daughter ice skating",
+     "q": "s32q",
+     "m": null
+    },
+    {
+     "id": "s33",
+     "topic": "entertainment",
+     "rank": 35,
+     "title": "Ryan Lochte marries Molly Gillihan in a Christmas wedding",
+     "q": "s33q",
+     "m": null
+    },
+    {
+     "id": "s34",
+     "topic": "entertainment",
+     "rank": 21,
+     "title": "Olivia Rodrigo's album is the longest-running number one of the year",
+     "q": "s34q",
+     "m": null
+    },
+    {
+     "id": "s35",
+     "topic": "entertainment",
+     "rank": 40,
+     "title": "Elon Musk and Ashley St. Clair settle their custody fight",
+     "q": "s35q",
+     "m": null
+    },
+    {
+     "id": "s36",
+     "topic": "entertainment",
+     "rank": 43,
+     "title": "Jonathan Majors says he'll still see \"Avengers: Doomsday\"",
+     "q": "s36q",
+     "m": null
+    },
+    {
+     "id": "s37",
+     "topic": "fashion",
+     "rank": 33,
+     "title": "Bianca Censori's wedding corset looks a lot like Kim's Met Gala look",
+     "q": "s37q",
+     "m": "s37m"
+    },
+    {
+     "id": "s38",
+     "topic": "fashion",
+     "rank": 51,
+     "title": "An Israeli startup raises fifteen million dollars for a serum to delay gray hair",
+     "q": "s38q",
+     "m": "s38m"
+    },
+    {
+     "id": "s39",
+     "topic": "fashion",
+     "rank": 47,
+     "title": "WWD's verdict on twenty twenty-six: maximalism for women, classic for men",
+     "q": "s39q",
+     "m": null
+    },
+    {
+     "id": "s40",
+     "topic": "art",
+     "rank": 38,
+     "title": "Bianca Censori answers questions through a robot version of herself",
+     "q": "s40q",
+     "m": null
+    },
+    {
+     "id": "s41",
+     "topic": "art",
+     "rank": 46,
+     "title": "An unrealized Lichtenstein comes to life outside Moynihan Train Hall",
+     "q": "s41q",
+     "m": null
+    },
+    {
+     "id": "s42",
+     "topic": "travel",
+     "rank": 31,
+     "title": "Bethlehem celebrates Christmas after years of war",
+     "q": "s42q",
+     "m": "s42m"
+    },
+    {
+     "id": "s43",
+     "topic": "travel",
+     "rank": 50,
+     "title": "A Tel Aviv startup will pay someone to fly to twelve countries and review airports",
+     "q": "s43q",
+     "m": "s43m"
+    },
+    {
+     "id": "s44",
+     "topic": "wellness",
+     "rank": 52,
+     "title": "A Mediterranean diet plus exercise cut diabetes risk by almost a third",
+     "q": "s44q",
+     "m": "s44m"
+    },
+    {
+     "id": "s45",
+     "topic": "wellness",
+     "rank": 53,
+     "title": "Fiber may lower blood pressure by calming inflammation",
+     "q": "s45q",
+     "m": null
+    },
+    {
+     "id": "s46",
+     "topic": "cyber",
+     "rank": 6,
+     "title": "Aurascape raises fifty-five million dollars to grow its sales and channel teams",
+     "q": "s46q",
+     "m": "s46m"
+    },
+    {
+     "id": "s47",
+     "topic": "cyber",
+     "rank": 14,
+     "title": "Xage Security raises sixty-five million dollars to protect power grids and AI agents",
+     "q": "s47q",
+     "m": "s47m"
+    },
+    {
+     "id": "s48",
+     "topic": "cyber",
+     "rank": 18,
+     "title": "Kiteworks hires Netwrix's revenue chief as its new CRO",
+     "q": "s48q",
+     "m": null
+    },
+    {
+     "id": "s49",
+     "topic": "cyber",
+     "rank": 23,
+     "title": "Cellebrite names a Commvault executive to run product and technology",
+     "q": "s49q",
+     "m": null
+    },
+    {
+     "id": "s50",
+     "topic": "cyber",
+     "rank": 29,
+     "title": "Check Point adds Meta's first security chief to its board",
+     "q": "s50q",
+     "m": null
+    },
+    {
+     "id": "s51",
+     "topic": "cyber",
+     "rank": 22,
+     "title": "Rival Security sells AI security on a pay-for-results model",
+     "q": "s51q",
+     "m": "s51m"
+    },
+    {
+     "id": "s52",
+     "topic": "cyber",
+     "rank": 34,
+     "title": "F5's AI security shopping spree shows how big companies buy their way into a market",
+     "q": "s52q",
+     "m": "s52m"
+    },
+    {
+     "id": "s53",
+     "topic": "cyber",
+     "rank": 41,
+     "title": "Cyber companies to watch: Aurascape, Kiteworks and Cellebrite",
+     "q": "s53q",
+     "m": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "hash": "58b4d17d035f",
    "title": "The aid bill arrives, Cuba on edge, Palo Alto buys Terra",
