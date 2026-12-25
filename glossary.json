@@ -6,13 +6,13 @@
   },
   "Shin Bet": {
     "explanation": "Israel's internal security service",
-    "count": 6,
-    "last_used": "2026-12-20"
+    "count": 7,
+    "last_used": "2026-12-25"
   },
   "Knesset": {
     "explanation": "Israel's parliament",
-    "count": 11,
-    "last_used": "2026-12-20"
+    "count": 12,
+    "last_used": "2026-12-25"
   },
   "Central Elections Committee": {
     "explanation": "body that approves who can run in elections",
@@ -46,13 +46,13 @@
   },
   "NATO": {
     "explanation": "Western military alliance; attack on one is attack on all",
-    "count": 4,
-    "last_used": "2026-12-20"
+    "count": 5,
+    "last_used": "2026-12-25"
   },
   "minority government": {
     "explanation": "most seats but no majority on its own",
-    "count": 8,
-    "last_used": "2026-12-20"
+    "count": 9,
+    "last_used": "2026-12-25"
   },
   "referendum": {
     "explanation": "a public vote on a single question",
@@ -71,8 +71,8 @@
   },
   "AI agents": {
     "explanation": "AI tools that take actions on their own",
-    "count": 9,
-    "last_used": "2026-12-20"
+    "count": 10,
+    "last_used": "2026-12-25"
   },
   "Series C": {
     "explanation": "a company's third big funding round",
@@ -126,8 +126,8 @@
   },
   "Strait of Hormuz": {
     "explanation": "narrow Gulf waterway a fifth of world oil passes",
-    "count": 10,
-    "last_used": "2026-12-20"
+    "count": 11,
+    "last_used": "2026-12-25"
   },
   "midterms": {
     "explanation": "US congressional elections halfway through a president's term",
@@ -141,8 +141,8 @@
   },
   "mega-round": {
     "explanation": "a funding round of 100 million dollars or more",
-    "count": 1,
-    "last_used": "2026-10-08"
+    "count": 2,
+    "last_used": "2026-12-25"
   },
   "cold start": {
     "explanation": "time an AI chip sits idle while a model loads",
@@ -191,8 +191,8 @@
   },
   "attorney general": {
     "explanation": "the government's top legal officer",
-    "count": 5,
-    "last_used": "2026-12-01"
+    "count": 6,
+    "last_used": "2026-12-25"
   },
   "state commission of inquiry": {
     "explanation": "independent investigation led by a judge",
@@ -236,8 +236,8 @@
   },
   "Series B": {
     "explanation": "a startup's second big funding round",
-    "count": 4,
-    "last_used": "2026-12-03"
+    "count": 5,
+    "last_used": "2026-12-25"
   },
   "runtime security": {
     "explanation": "protecting software while it's actually running",
@@ -266,8 +266,8 @@
   },
   "CRO": {
     "explanation": "chief revenue officer, the executive over all sales",
-    "count": 5,
-    "last_used": "2026-12-01"
+    "count": 6,
+    "last_used": "2026-12-25"
   },
   "run rate": {
     "explanation": "yearly earnings at your current pace",
@@ -586,8 +586,8 @@
   },
   "CISO": {
     "explanation": "chief information security officer, head of a company's security",
-    "count": 5,
-    "last_used": "2026-12-04"
+    "count": 6,
+    "last_used": "2026-12-25"
   },
   "CIRM": {
     "explanation": "cyber incident response management",
@@ -726,13 +726,13 @@
   },
   "seed round": {
     "explanation": "a startup's very first funding",
-    "count": 7,
-    "last_used": "2026-12-03"
+    "count": 8,
+    "last_used": "2026-12-25"
   },
   "zero trust": {
     "explanation": "nobody gets more network access than needed",
-    "count": 4,
-    "last_used": "2026-11-24"
+    "count": 5,
+    "last_used": "2026-12-25"
   },
   "all-stock deal": {
     "explanation": "buyer pays in its own shares",
@@ -1311,8 +1311,8 @@
   },
   "Billboard 200": {
     "explanation": "main US album chart",
-    "count": 3,
-    "last_used": "2026-11-10"
+    "count": 4,
+    "last_used": "2026-12-25"
   },
   "album units": {
     "explanation": "measure combining album sales and streams",
@@ -2711,8 +2711,8 @@
   },
   "channel partners": {
     "explanation": "resellers and integrators who sell a vendor's products",
-    "count": 4,
-    "last_used": "2026-11-26"
+    "count": 5,
+    "last_used": "2026-12-25"
   },
   "partner marketing": {
     "explanation": "training, incentives and campaigns for resellers",
@@ -2721,8 +2721,8 @@
   },
   "demand generation": {
     "explanation": "marketers who fill the sales pipeline",
-    "count": 4,
-    "last_used": "2026-11-17"
+    "count": 5,
+    "last_used": "2026-12-25"
   },
   "method dressing": {
     "explanation": "outfits that reference a character or story",
@@ -2956,8 +2956,8 @@
   },
   "go-to-market": {
     "explanation": "how a company brings its product to customers",
-    "count": 6,
-    "last_used": "2026-12-10"
+    "count": 7,
+    "last_used": "2026-12-25"
   },
   "White House chief of staff": {
     "explanation": "president's top aide who runs the White House",
@@ -3161,8 +3161,8 @@
   },
   "Cybercab": {
     "explanation": "Tesla's planned driverless taxi",
-    "count": 1,
-    "last_used": "2026-11-09"
+    "count": 2,
+    "last_used": "2026-12-25"
   },
   "digital creator": {
     "explanation": "internet-born star who makes their own videos",
@@ -4286,8 +4286,8 @@
   },
   "exit": {
     "explanation": "when investors get paid because a company is sold or goes public",
-    "count": 4,
-    "last_used": "2026-12-14"
+    "count": 5,
+    "last_used": "2026-12-25"
   },
   "previews": {
     "explanation": "early screenings before a film officially opens",
@@ -4536,8 +4536,8 @@
   },
   "export controls": {
     "explanation": "rules on which countries can buy advanced tech",
-    "count": 3,
-    "last_used": "2026-12-16"
+    "count": 4,
+    "last_used": "2026-12-25"
   },
   "chief compliance officer": {
     "explanation": "executive who makes sure a company follows the law",
@@ -4806,8 +4806,8 @@
   },
   "pipeline": {
     "explanation": "the deals currently in progress",
-    "count": 3,
-    "last_used": "2026-12-15"
+    "count": 4,
+    "last_used": "2026-12-25"
   },
   "pre-sales": {
     "explanation": "team helping customers before a deal is signed",
@@ -4816,8 +4816,8 @@
   },
   "customer success": {
     "explanation": "team keeping customers happy after a sale",
-    "count": 1,
-    "last_used": "2026-11-29"
+    "count": 2,
+    "last_used": "2026-12-25"
   },
   "attribution (marketing)": {
     "explanation": "measuring which campaigns actually produced deals",
@@ -5281,8 +5281,8 @@
   },
   "Met Gala": {
     "explanation": "fashion's biggest night, at New York's Met museum",
-    "count": 2,
-    "last_used": "2026-12-13"
+    "count": 3,
+    "last_used": "2026-12-25"
   },
   "cummerbund": {
     "explanation": "wide fabric sash worn around the waist",
@@ -5521,8 +5521,8 @@
   },
   "serial entrepreneur": {
     "explanation": "founder who has built companies before",
-    "count": 1,
-    "last_used": "2026-12-09"
+    "count": 2,
+    "last_used": "2026-12-25"
   },
   "a16z": {
     "explanation": "nickname for VC firm Andreessen Horowitz",
@@ -5561,8 +5561,8 @@
   },
   "critical infrastructure": {
     "explanation": "systems running power grids, pipelines and utilities",
-    "count": 1,
-    "last_used": "2026-12-10"
+    "count": 2,
+    "last_used": "2026-12-25"
   },
   "takedown": {
     "explanation": "getting a scam site or page removed",
@@ -5711,8 +5711,8 @@
   },
   "board of directors": {
     "explanation": "group that oversees a company's management",
-    "count": 1,
-    "last_used": "2026-12-12"
+    "count": 2,
+    "last_used": "2026-12-25"
   },
   "partner-led sales": {
     "explanation": "selling through partners like MSPs",
@@ -5796,8 +5796,8 @@
   },
   "chief product and technology officer": {
     "explanation": "executive in charge of what a company builds and how",
-    "count": 2,
-    "last_used": "2026-12-18"
+    "count": 3,
+    "last_used": "2026-12-25"
   },
   "bookings": {
     "explanation": "signed deals for future sales",
@@ -5836,8 +5836,8 @@
   },
   "smart glasses": {
     "explanation": "glasses with built-in cameras and AI",
-    "count": 1,
-    "last_used": "2026-12-14"
+    "count": 2,
+    "last_used": "2026-12-25"
   },
   "general counsel": {
     "explanation": "a company's top lawyer",
@@ -5926,8 +5926,8 @@
   },
   "trade truce": {
     "explanation": "a pause in a tariff war",
-    "count": 3,
-    "last_used": "2026-12-17"
+    "count": 4,
+    "last_used": "2026-12-25"
   },
   "F-35": {
     "explanation": "America's most advanced fighter jet",
@@ -6076,8 +6076,8 @@
   },
   "tariff": {
     "explanation": "tax on imported goods",
-    "count": 2,
-    "last_used": "2026-12-20"
+    "count": 3,
+    "last_used": "2026-12-25"
   },
   "injunction": {
     "explanation": "court order to stop or do something",
@@ -6651,8 +6651,8 @@
   },
   "Eurovision": {
     "explanation": "the giant Europe-wide song contest",
-    "count": 1,
-    "last_used": "2026-12-24"
+    "count": 2,
+    "last_used": "2026-12-25"
   },
   "SLAPP": {
     "explanation": "a lawsuit meant to silence critics",
@@ -6813,5 +6813,75 @@
     "explanation": "the New York, London, Milan and Paris shows",
     "count": 1,
     "last_used": "2026-12-24"
+  },
+  "indictment": {
+    "explanation": "formal criminal charge sheet",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "purchase tax": {
+    "explanation": "tax paid when buying a home",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "interim judgment": {
+    "explanation": "temporary ruling while a case continues",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "stay": {
+    "explanation": "court order pausing a government action",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "Court of Appeals": {
+    "explanation": "New York State's highest court",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "pay-for-results pricing": {
+    "explanation": "customers pay for work actually done",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "maximalism": {
+    "explanation": "bold, layered, more-is-more style",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "just cause": {
+    "explanation": "a good reason required before firing",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "deactivation": {
+    "explanation": "kicking a gig worker off an app",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "control group": {
+    "explanation": "comparison group using a fake product",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "Nasdaq-100": {
+    "explanation": "index of the biggest Nasdaq companies",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "hair longevity": {
+    "explanation": "keeping hair young like skincare for skin",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "refugee": {
+    "explanation": "person who fled war or persecution",
+    "count": 1,
+    "last_used": "2026-12-25"
+  },
+  "clinical trial": {
+    "explanation": "study comparing people assigned to a program",
+    "count": 1,
+    "last_used": "2026-12-25"
   }
 }
