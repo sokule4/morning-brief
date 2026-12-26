@@ -1,8 +1,8 @@
 {
   "National Security Council": {
     "explanation": "Israeli body advising the PM on security",
-    "count": 2,
-    "last_used": "2026-12-03"
+    "count": 3,
+    "last_used": "2026-12-26"
   },
   "Shin Bet": {
     "explanation": "Israel's internal security service",
@@ -186,8 +186,8 @@
   },
   "state comptroller": {
     "explanation": "official watchdog who audits the government",
-    "count": 2,
-    "last_used": "2026-11-20"
+    "count": 3,
+    "last_used": "2026-12-26"
   },
   "attorney general": {
     "explanation": "the government's top legal officer",
@@ -4166,8 +4166,8 @@
   },
   "photonics": {
     "explanation": "technology that works with light itself",
-    "count": 1,
-    "last_used": "2026-11-20"
+    "count": 2,
+    "last_used": "2026-12-26"
   },
   "harvest now, decrypt later": {
     "explanation": "steal encrypted data now, crack it with quantum later",
@@ -5751,8 +5751,8 @@
   },
   "truce": {
     "explanation": "a pause in the fighting",
-    "count": 1,
-    "last_used": "2026-12-13"
+    "count": 2,
+    "last_used": "2026-12-26"
   },
   "prisoner swap": {
     "explanation": "exchange of captured soldiers and civilians",
@@ -6046,8 +6046,8 @@
   },
   "insurtech": {
     "explanation": "tech-driven insurance company",
-    "count": 1,
-    "last_used": "2026-12-16"
+    "count": 2,
+    "last_used": "2026-12-26"
   },
   "identity and access management": {
     "explanation": "deciding who can log into what",
@@ -6156,8 +6156,8 @@
   },
   "minyan": {
     "explanation": "the ten adults needed for Jewish group prayer",
-    "count": 1,
-    "last_used": "2026-12-18"
+    "count": 2,
+    "last_used": "2026-12-26"
   },
   "FTC": {
     "explanation": "America's consumer protection agency",
@@ -6521,8 +6521,8 @@
   },
   "Yashar": {
     "explanation": "Eisenkot's party",
-    "count": 1,
-    "last_used": "2026-12-22"
+    "count": 2,
+    "last_used": "2026-12-26"
   },
   "Likud": {
     "explanation": "Netanyahu's party",
@@ -6691,8 +6691,8 @@
   },
   "penetration testing": {
     "explanation": "hacking a company on purpose, with permission",
-    "count": 1,
-    "last_used": "2026-12-24"
+    "count": 2,
+    "last_used": "2026-12-26"
   },
   "attack path": {
     "explanation": "a route an attacker could actually take",
@@ -6883,5 +6883,110 @@
     "explanation": "study comparing people assigned to a program",
     "count": 1,
     "last_used": "2026-12-25"
+  },
+  "COGAT": {
+    "explanation": "Israeli body that coordinates with the Palestinians",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "Kataeb Hezbollah": {
+    "explanation": "powerful Iran-backed militia in Iraq",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "IRGC": {
+    "explanation": "Iran's Revolutionary Guard, its elite military force",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "Urbi et Orbi": {
+    "explanation": "pope's Christmas and Easter address, 'to the city and the world'",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "GRU": {
+    "explanation": "Russia's military spy agency",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "secularism law": {
+    "explanation": "rule keeping religious symbols out of public institutions",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "Conservative Judaism": {
+    "explanation": "middle stream between Reform and Orthodox",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "tzitzit": {
+    "explanation": "knotted fringes worn under clothes",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "Community Note": {
+    "explanation": "X's crowd-written fact-check",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "silicon photonics": {
+    "explanation": "chips that move data using light",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "microfilm": {
+    "explanation": "tiny photographs of documents stored for centuries",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "hard discount": {
+    "explanation": "small range of mostly store-brand products, very cheap",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "secondary funds": {
+    "explanation": "investors that buy existing shares from earlier backers",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "fast fashion": {
+    "explanation": "cheap, trend-driven clothes made and sold very quickly",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "lock-up": {
+    "explanation": "period when early investors can't sell shares",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "net asset value": {
+    "explanation": "what a company's holdings are worth on paper",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "textile recycling": {
+    "explanation": "turning old clothes back into fiber",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "ultra-processed foods": {
+    "explanation": "factory-made foods with added ingredients",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "vendor lock-in": {
+    "explanation": "so dependent on one supplier that switching is hard",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "underwriting": {
+    "explanation": "deciding whom to insure and at what price",
+    "count": 1,
+    "last_used": "2026-12-26"
+  },
+  "ESTA": {
+    "explanation": "US visa waiver program for short visits",
+    "count": 1,
+    "last_used": "2026-12-26"
   }
 }
