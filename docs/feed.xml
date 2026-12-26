@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.26.26 · Eisenkot vs. the riots, strikes in Iraq, a Liberman probe</title>
+      <description>Eisenkot orders a national security review of protest violence; a strike in Iraq hits an Iran-backed militia as tanker damage tops 700 million dollars; Liberman asks for a criminal probe of Netanyahu.</description>
+      <pubDate>Sat, 26 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-26</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-26.mp3" length="10815120" type="audio/mpeg"/>
+      <itunes:duration>1802</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.25.26 · Mines in Hormuz, a threat to Eisenkot, a chip crackdown</title>
       <description>Iran claims fourteen ships hit mines near the Strait of Hormuz while Washington calls it false; a Kiryat Ata man is charged with threatening to kill Prime Minister Eisenkot; and President Trump says he&#x27;ll sign new limits on AI chip exports to China.</description>
       <pubDate>Fri, 25 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-11-01</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-01.mp3" length="10518717" type="audio/mpeg"/>
       <itunes:duration>1753</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10.31.26 · Kingmakers in black hats, a $6.3B heist, DoorDash&#x27;s big buy</title>
-      <description>Israel&#x27;s coalition maze gets stranger as an ultra-Orthodox faction reportedly weighs talking to the opposition and Yair Golan rejects a unity government; North Korean hackers are blamed for stealing 6.3 billion dollars from Binance in the biggest crypto heist ever; DoorDash agrees to buy Instacart for 17 billion dollars.</description>
-      <pubDate>Sat, 31 Oct 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-31</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-10-31.mp3" length="10185357" type="audio/mpeg"/>
-      <itunes:duration>1697</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

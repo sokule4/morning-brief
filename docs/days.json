@@ -1,6 +1,689 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "hash": "0395ff117d45",
+   "title": "Eisenkot vs. the riots, strikes in Iraq, a Liberman probe",
+   "clips": {
+    "bridge": {
+     "sec": 4.54
+    },
+    "close": {
+     "sec": 3.94
+    },
+    "headlines": {
+     "sec": 20.88
+    },
+    "lead-art": {
+     "sec": 2.18
+    },
+    "lead-business": {
+     "sec": 2.18
+    },
+    "lead-cyber": {
+     "sec": 2.18
+    },
+    "lead-entertainment": {
+     "sec": 2.18
+    },
+    "lead-fashion": {
+     "sec": 2.28
+    },
+    "lead-israel": {
+     "sec": 2.18
+    },
+    "lead-jewish": {
+     "sec": 2.18
+    },
+    "lead-newyork": {
+     "sec": 2.4
+    },
+    "lead-tech": {
+     "sec": 2.18
+    },
+    "lead-travel": {
+     "sec": 2.18
+    },
+    "lead-wellness": {
+     "sec": 2.18
+    },
+    "lead-world": {
+     "sec": 2.21
+    },
+    "open": {
+     "sec": 6.19
+    },
+    "s01m": {
+     "sec": 85.22
+    },
+    "s01q": {
+     "sec": 41.76
+    },
+    "s02m": {
+     "sec": 62.74
+    },
+    "s02q": {
+     "sec": 37.03
+    },
+    "s03m": {
+     "sec": 52.63
+    },
+    "s03q": {
+     "sec": 33.5
+    },
+    "s04m": {
+     "sec": 50.33
+    },
+    "s04q": {
+     "sec": 25.68
+    },
+    "s05m": {
+     "sec": 53.42
+    },
+    "s05q": {
+     "sec": 34.15
+    },
+    "s06q": {
+     "sec": 27.02
+    },
+    "s07q": {
+     "sec": 25.1
+    },
+    "s08q": {
+     "sec": 27.36
+    },
+    "s09q": {
+     "sec": 29.23
+    },
+    "s10m": {
+     "sec": 69.29
+    },
+    "s10q": {
+     "sec": 36.05
+    },
+    "s11m": {
+     "sec": 48.48
+    },
+    "s11q": {
+     "sec": 24.46
+    },
+    "s12m": {
+     "sec": 53.74
+    },
+    "s12q": {
+     "sec": 24.74
+    },
+    "s13m": {
+     "sec": 43.85
+    },
+    "s13q": {
+     "sec": 29.54
+    },
+    "s14q": {
+     "sec": 24.72
+    },
+    "s15q": {
+     "sec": 29.86
+    },
+    "s16m": {
+     "sec": 42.7
+    },
+    "s16q": {
+     "sec": 20.54
+    },
+    "s17q": {
+     "sec": 24.02
+    },
+    "s18q": {
+     "sec": 24.41
+    },
+    "s19m": {
+     "sec": 57.89
+    },
+    "s19q": {
+     "sec": 26.28
+    },
+    "s20m": {
+     "sec": 49.87
+    },
+    "s20q": {
+     "sec": 30.14
+    },
+    "s21q": {
+     "sec": 25.46
+    },
+    "s22m": {
+     "sec": 55.7
+    },
+    "s22q": {
+     "sec": 31.22
+    },
+    "s23m": {
+     "sec": 55.03
+    },
+    "s23q": {
+     "sec": 24.31
+    },
+    "s24m": {
+     "sec": 52.22
+    },
+    "s24q": {
+     "sec": 25.51
+    },
+    "s25q": {
+     "sec": 30.12
+    },
+    "s26m": {
+     "sec": 56.4
+    },
+    "s26q": {
+     "sec": 22.8
+    },
+    "s27q": {
+     "sec": 40.7
+    },
+    "s28m": {
+     "sec": 45.96
+    },
+    "s28q": {
+     "sec": 25.97
+    },
+    "s29q": {
+     "sec": 31.37
+    },
+    "s30m": {
+     "sec": 41.5
+    },
+    "s30q": {
+     "sec": 27.96
+    },
+    "s31m": {
+     "sec": 43.22
+    },
+    "s31q": {
+     "sec": 27.53
+    },
+    "s32q": {
+     "sec": 31.54
+    },
+    "s33q": {
+     "sec": 22.54
+    },
+    "s34q": {
+     "sec": 27.65
+    },
+    "s35q": {
+     "sec": 29.93
+    },
+    "s36m": {
+     "sec": 56.04
+    },
+    "s36q": {
+     "sec": 29.04
+    },
+    "s37m": {
+     "sec": 41.62
+    },
+    "s37q": {
+     "sec": 26.52
+    },
+    "s38m": {
+     "sec": 34.58
+    },
+    "s38q": {
+     "sec": 28.78
+    },
+    "s39m": {
+     "sec": 42.24
+    },
+    "s39q": {
+     "sec": 28.42
+    },
+    "s40m": {
+     "sec": 36.0
+    },
+    "s40q": {
+     "sec": 30.77
+    },
+    "s41q": {
+     "sec": 36.94
+    },
+    "s42q": {
+     "sec": 23.18
+    },
+    "s43m": {
+     "sec": 38.81
+    },
+    "s43q": {
+     "sec": 23.69
+    },
+    "s44q": {
+     "sec": 26.38
+    },
+    "s45m": {
+     "sec": 70.2
+    },
+    "s45q": {
+     "sec": 33.96
+    },
+    "s46m": {
+     "sec": 56.69
+    },
+    "s46q": {
+     "sec": 35.06
+    },
+    "s47m": {
+     "sec": 62.5
+    },
+    "s47q": {
+     "sec": 32.9
+    },
+    "s48m": {
+     "sec": 45.02
+    },
+    "s48q": {
+     "sec": 29.42
+    },
+    "s49q": {
+     "sec": 29.45
+    }
+   },
+   "stories": [
+    {
+     "id": "s01",
+     "topic": "israel",
+     "rank": 1,
+     "title": "Eisenkot calls protest violence a national problem and orders a review",
+     "q": "s01q",
+     "m": "s01m"
+    },
+    {
+     "id": "s02",
+     "topic": "israel",
+     "rank": 3,
+     "title": "Liberman asks prosecutors to investigate Netanyahu over an Iran strike order",
+     "q": "s02q",
+     "m": "s02m"
+    },
+    {
+     "id": "s03",
+     "topic": "israel",
+     "rank": 4,
+     "title": "Police send two thousand officers to tonight's right-wing protest in Tel Aviv",
+     "q": "s03q",
+     "m": "s03m"
+    },
+    {
+     "id": "s04",
+     "topic": "israel",
+     "rank": 8,
+     "title": "Army probe: soldier Tamir Nimrodi was taken alive and killed by an Israeli strike",
+     "q": "s04q",
+     "m": "s04m"
+    },
+    {
+     "id": "s05",
+     "topic": "israel",
+     "rank": 12,
+     "title": "Over a hundred thirty former lawmakers and two ex-prime ministers condemn attacks on Arabs",
+     "q": "s05q",
+     "m": "s05m"
+    },
+    {
+     "id": "s06",
+     "topic": "israel",
+     "rank": 19,
+     "title": "Army says it destroyed five Hezbollah tunnels deep in south Lebanon",
+     "q": "s06q",
+     "m": null
+    },
+    {
+     "id": "s07",
+     "topic": "israel",
+     "rank": 40,
+     "title": "Two Israeli women rescued from Bethlehem after going to see Christmas",
+     "q": "s07q",
+     "m": null
+    },
+    {
+     "id": "s08",
+     "topic": "israel",
+     "rank": 43,
+     "title": "Young lawmaker Yonatan Shalev reports threats and an attempt to open his car",
+     "q": "s08q",
+     "m": null
+    },
+    {
+     "id": "s09",
+     "topic": "israel",
+     "rank": 45,
+     "title": "Poll: most Israelis fear clashes between government supporters and opponents",
+     "q": "s09q",
+     "m": null
+    },
+    {
+     "id": "s10",
+     "topic": "world",
+     "rank": 2,
+     "title": "Strike in Iraq hits an Iran-backed militia as tanker attacks cost Iraq millions",
+     "q": "s10q",
+     "m": "s10m"
+    },
+    {
+     "id": "s11",
+     "topic": "world",
+     "rank": 6,
+     "title": "Pope Leo's Christmas message focuses on children in war",
+     "q": "s11q",
+     "m": "s11m"
+    },
+    {
+     "id": "s12",
+     "topic": "world",
+     "rank": 7,
+     "title": "Trump questions whether Russia was behind the deadly Serbia explosions",
+     "q": "s12q",
+     "m": "s12m"
+    },
+    {
+     "id": "s13",
+     "topic": "world",
+     "rank": 31,
+     "title": "Ukraine's Christmas truce is mostly holding",
+     "q": "s13q",
+     "m": "s13m"
+    },
+    {
+     "id": "s14",
+     "topic": "world",
+     "rank": 48,
+     "title": "Trump says he'll decide on Cuba in the next couple of weeks",
+     "q": "s14q",
+     "m": null
+    },
+    {
+     "id": "s15",
+     "topic": "world",
+     "rank": 14,
+     "title": "Iran labels Australia's navy a terrorist group",
+     "q": "s15q",
+     "m": null
+    },
+    {
+     "id": "s16",
+     "topic": "newyork",
+     "rank": 21,
+     "title": "Riverdale's famous kosher fish shop may be forced to close",
+     "q": "s16q",
+     "m": "s16m"
+    },
+    {
+     "id": "s17",
+     "topic": "newyork",
+     "rank": 22,
+     "title": "The Upper West Side gets a new congressman: Micah Lasher",
+     "q": "s17q",
+     "m": null
+    },
+    {
+     "id": "s18",
+     "topic": "newyork",
+     "rank": 39,
+     "title": "Six partridges rescued from New York's live poultry markets",
+     "q": "s18q",
+     "m": null
+    },
+    {
+     "id": "s19",
+     "topic": "jewish",
+     "rank": 11,
+     "title": "Quebec bans menorahs, but not Christmas trees, on city property",
+     "q": "s19q",
+     "m": "s19m"
+    },
+    {
+     "id": "s20",
+     "topic": "jewish",
+     "rank": 27,
+     "title": "More Conservative Jewish teens are becoming more observant",
+     "q": "s20q",
+     "m": "s20m"
+    },
+    {
+     "id": "s21",
+     "topic": "jewish",
+     "rank": 38,
+     "title": "The year's top Jewish sports moments, from Avdija to the Lakers",
+     "q": "s21q",
+     "m": null
+    },
+    {
+     "id": "s22",
+     "topic": "tech",
+     "rank": 9,
+     "title": "Outside audit finds Anthropic can't reliably stop rogue AI agents inside its own walls",
+     "q": "s22q",
+     "m": "s22m"
+    },
+    {
+     "id": "s23",
+     "topic": "tech",
+     "rank": 17,
+     "title": "Ilya Sutskever's secretive AI lab may be getting closer to a product",
+     "q": "s23q",
+     "m": "s23m"
+    },
+    {
+     "id": "s24",
+     "topic": "tech",
+     "rank": 25,
+     "title": "Tower Semiconductor bets its future on chips that use light",
+     "q": "s24q",
+     "m": "s24m"
+    },
+    {
+     "id": "s25",
+     "topic": "tech",
+     "rank": 26,
+     "title": "An investor's essay predicting a tenfold AI leap goes viral",
+     "q": "s25q",
+     "m": null
+    },
+    {
+     "id": "s26",
+     "topic": "business",
+     "rank": 20,
+     "title": "Fear of AI hackers sends Xerox and Kodak shares soaring",
+     "q": "s26q",
+     "m": "s26m"
+    },
+    {
+     "id": "s27",
+     "topic": "business",
+     "rank": 41,
+     "title": "AstraZeneca licenses an inhaled RNA drug from Israeli biotech SpliSense",
+     "q": "s27q",
+     "m": null
+    },
+    {
+     "id": "s28",
+     "topic": "business",
+     "rank": 42,
+     "title": "FAIR wants to bring German-style discount supermarkets to Israel",
+     "q": "s28q",
+     "m": "s28m"
+    },
+    {
+     "id": "s29",
+     "topic": "business",
+     "rank": 46,
+     "title": "An early investor may sell its stake in Israeli fintech Rapyd for far less than its peak",
+     "q": "s29q",
+     "m": null
+    },
+    {
+     "id": "s30",
+     "topic": "entertainment",
+     "rank": 13,
+     "title": "\"Avengers: Doomsday\" ties the record for the fastest film to five hundred million dollars",
+     "q": "s30q",
+     "m": "s30m"
+    },
+    {
+     "id": "s31",
+     "topic": "entertainment",
+     "rank": 23,
+     "title": "\"Jumanji\" and Robert Eggers' \"Werwulf\" open on Christmas Day",
+     "q": "s31q",
+     "m": "s31m"
+    },
+    {
+     "id": "s32",
+     "topic": "entertainment",
+     "rank": 28,
+     "title": "Netflix's Christmas football games skip the halftime superstar this year",
+     "q": "s32q",
+     "m": null
+    },
+    {
+     "id": "s33",
+     "topic": "entertainment",
+     "rank": 29,
+     "title": "Elsa Pataky shares a rare family Christmas, with a Marvel connection",
+     "q": "s33q",
+     "m": null
+    },
+    {
+     "id": "s34",
+     "topic": "entertainment",
+     "rank": 49,
+     "title": "Stars share their Christmas at home, from Rihanna to Kim Kardashian",
+     "q": "s34q",
+     "m": null
+    },
+    {
+     "id": "s35",
+     "topic": "entertainment",
+     "rank": 35,
+     "title": "Prince William and Kate's Christmas photos get a big reaction",
+     "q": "s35q",
+     "m": null
+    },
+    {
+     "id": "s36",
+     "topic": "fashion",
+     "rank": 15,
+     "title": "The Arnault family offers to buy out Christian Dior's other shareholders",
+     "q": "s36q",
+     "m": "s36m"
+    },
+    {
+     "id": "s37",
+     "topic": "fashion",
+     "rank": 24,
+     "title": "Shein's shares are down more than a quarter since its stock market debut",
+     "q": "s37q",
+     "m": "s37m"
+    },
+    {
+     "id": "s38",
+     "topic": "fashion",
+     "rank": 30,
+     "title": "Brown, lace and polka dots: the trends people actually wore this year",
+     "q": "s38q",
+     "m": "s38m"
+    },
+    {
+     "id": "s39",
+     "topic": "fashion",
+     "rank": 33,
+     "title": "H&M walks away from the textile recycler it helped create",
+     "q": "s39q",
+     "m": "s39m"
+    },
+    {
+     "id": "s40",
+     "topic": "art",
+     "rank": 32,
+     "title": "Record auction year, but tech money is the real story",
+     "q": "s40q",
+     "m": "s40m"
+    },
+    {
+     "id": "s41",
+     "topic": "travel",
+     "rank": 34,
+     "title": "Qantas launches its first nonstop flight from Sydney to Las Vegas",
+     "q": "s41q",
+     "m": null
+    },
+    {
+     "id": "s42",
+     "topic": "travel",
+     "rank": 37,
+     "title": "Visitors to the US on visa waivers will soon have to report address changes",
+     "q": "s42q",
+     "m": null
+    },
+    {
+     "id": "s43",
+     "topic": "wellness",
+     "rank": 36,
+     "title": "Not all processed plant foods are bad for your heart, Harvard study finds",
+     "q": "s43q",
+     "m": "s43m"
+    },
+    {
+     "id": "s44",
+     "topic": "wellness",
+     "rank": 47,
+     "title": "A new review links high-sugar diets to faster aging",
+     "q": "s44q",
+     "m": null
+    },
+    {
+     "id": "s45",
+     "topic": "cyber",
+     "rank": 5,
+     "title": "CrowdStrike reportedly close to buying Israel's Novee Security, a seven-month-old startup",
+     "q": "s45q",
+     "m": "s45m"
+    },
+    {
+     "id": "s46",
+     "topic": "cyber",
+     "rank": 10,
+     "title": "EvolveAccess hires a behavioral science marketer as its first head of marketing",
+     "q": "s46q",
+     "m": "s46m"
+    },
+    {
+     "id": "s47",
+     "topic": "cyber",
+     "rank": 16,
+     "title": "Palo Alto's \"let them prove it, then buy them\" strategy, and the buyers who worry",
+     "q": "s47q",
+     "m": "s47m"
+    },
+    {
+     "id": "s48",
+     "topic": "cyber",
+     "rank": 18,
+     "title": "Converge raises twenty-five million dollars to sell cyber insurance profitably",
+     "q": "s48q",
+     "m": "s48m"
+    },
+    {
+     "id": "s49",
+     "topic": "cyber",
+     "rank": 44,
+     "title": "Cyber companies to watch: Novee, EvolveAccess and Converge",
+     "q": "s49q",
+     "m": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "hash": "e63fdb7859cc",
    "title": "Mines in Hormuz, a threat to Eisenkot, a chip crackdown",
