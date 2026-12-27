@@ -207,7 +207,7 @@
   "Yellow Line": {
     "explanation": "boundary between Israeli-held and Hamas-held Gaza",
     "count": 4,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-27"
   },
   "glide bomb": {
     "explanation": "heavy winged bomb that glides to its target",
@@ -441,8 +441,8 @@
   },
   "Palestinian Islamic Jihad": {
     "explanation": "another armed group in Gaza",
-    "count": 1,
-    "last_used": "2026-10-11"
+    "count": 2,
+    "last_used": "2026-12-27"
   },
   "Hezbollah": {
     "explanation": "Iran-backed armed group in Lebanon",
@@ -1286,8 +1286,8 @@
   },
   "megawatt": {
     "explanation": "unit of electrical power",
-    "count": 2,
-    "last_used": "2026-11-29"
+    "count": 3,
+    "last_used": "2026-12-27"
   },
   "API secret": {
     "explanation": "password one app uses to talk to another",
@@ -1492,7 +1492,7 @@
   "IHRA definition": {
     "explanation": "a widely used definition of antisemitism",
     "count": 4,
-    "last_used": "2026-12-22"
+    "last_used": "2026-12-27"
   },
   "persona non grata": {
     "explanation": "diplomats declared unwelcome, meaning expelled",
@@ -1611,8 +1611,8 @@
   },
   "Director of National Intelligence": {
     "explanation": "top US spy official",
-    "count": 1,
-    "last_used": "2026-10-24"
+    "count": 2,
+    "last_used": "2026-12-27"
   },
   "runoff": {
     "explanation": "second-round vote between the top two candidates",
@@ -1767,7 +1767,7 @@
   "Bank of Israel": {
     "explanation": "Israel's central bank",
     "count": 3,
-    "last_used": "2026-11-11"
+    "last_used": "2026-12-27"
   },
   "benchmark": {
     "explanation": "standard test for comparing AI systems",
@@ -2671,8 +2671,8 @@
   },
   "secrets management": {
     "explanation": "safely storing the passwords and keys software uses",
-    "count": 1,
-    "last_used": "2026-11-04"
+    "count": 2,
+    "last_used": "2026-12-27"
   },
   "Fortune Cyber 60": {
     "explanation": "Fortune's annual ranking of promising venture-backed cyber companies",
@@ -2886,8 +2886,8 @@
   },
   "Codex": {
     "explanation": "OpenAI's AI coding agent",
-    "count": 2,
-    "last_used": "2026-12-20"
+    "count": 3,
+    "last_used": "2026-12-27"
   },
   "data center": {
     "explanation": "giant warehouses full of computers that power AI",
@@ -3287,7 +3287,7 @@
   "VAT": {
     "explanation": "value added tax",
     "count": 3,
-    "last_used": "2026-12-24"
+    "last_used": "2026-12-27"
   },
   "Lithuanian (Haredi) wing": {
     "explanation": "non-Hasidic yeshiva world",
@@ -5751,8 +5751,8 @@
   },
   "truce": {
     "explanation": "a pause in the fighting",
-    "count": 2,
-    "last_used": "2026-12-26"
+    "count": 3,
+    "last_used": "2026-12-27"
   },
   "prisoner swap": {
     "explanation": "exchange of captured soldiers and civilians",
@@ -5821,8 +5821,8 @@
   },
   "cardinal": {
     "explanation": "senior Catholic churchman who advises and elects the pope",
-    "count": 1,
-    "last_used": "2026-12-14"
+    "count": 2,
+    "last_used": "2026-12-27"
   },
   "budget deficit": {
     "explanation": "gap between what a state spends and earns",
@@ -6386,8 +6386,8 @@
   },
   "Judicial Council": {
     "explanation": "Lebanon's top court for crimes against the state",
-    "count": 1,
-    "last_used": "2026-12-21"
+    "count": 2,
+    "last_used": "2026-12-27"
   },
   "booster": {
     "explanation": "a rocket's giant first stage",
@@ -6988,5 +6988,80 @@
     "explanation": "US visa waiver program for short visits",
     "count": 1,
     "last_used": "2026-12-26"
+  },
+  "water cannon": {
+    "explanation": "truck spraying jets of water to push crowds back",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "Shalit deal": {
+    "explanation": "2011 swap freeing 1,000+ Palestinian prisoners for one soldier",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "special operations": {
+    "explanation": "small elite military units",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "ballistic missile": {
+    "explanation": "fast rocket flying a high arc, hard to stop",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "NYPD": {
+    "explanation": "New York Police Department",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "archbishop": {
+    "explanation": "top Catholic leader of a major city or region",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "iftar": {
+    "explanation": "evening meal breaking the daily Ramadan fast",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "Michelin star": {
+    "explanation": "top restaurant award from the Michelin guide",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "special dividend": {
+    "explanation": "one-time extra payout to shareholders",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "non-human identities": {
+    "explanation": "accounts used by machines and AI agents",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "Fashion Awards": {
+    "explanation": "British fashion industry's biggest awards night",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "transformer": {
+    "explanation": "equipment stepping electricity up or down",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "stabilization force": {
+    "explanation": "planned international force to secure Gaza",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "come out of stealth": {
+    "explanation": "go public about a startup's work",
+    "count": 1,
+    "last_used": "2026-12-27"
+  },
+  "Designer of the Year": {
+    "explanation": "top award at the Fashion Awards",
+    "count": 1,
+    "last_used": "2026-12-27"
   }
 }
