@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.27.26 · Riots in Tel Aviv, a warship off Cuba, Kyiv hit again</title>
+      <description>Netanyahu&#x27;s Tel Aviv rally ends in clashes as Eisenkot convenes security chiefs; a US warship is filmed off Cuba as Trump weighs military action; Russia strikes Kyiv the moment the Christmas truce ends.</description>
+      <pubDate>Sun, 27 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-27</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-27.mp3" length="10833552" type="audio/mpeg"/>
+      <itunes:duration>1805</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.26.26 · Eisenkot vs. the riots, strikes in Iraq, a Liberman probe</title>
       <description>Eisenkot orders a national security review of protest violence; a strike in Iraq hits an Iran-backed militia as tanker damage tops 700 million dollars; Liberman asks for a criminal probe of Netanyahu.</description>
       <pubDate>Sat, 26 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-11-02</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-02.mp3" length="10607565" type="audio/mpeg"/>
       <itunes:duration>1767</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11.01.26 · Pickaxe Mountain, a Jewish-Arab rally, Reddit loses Google</title>
-      <description>Trump says the US still has to &quot;take care of&quot; Iran&#x27;s Pickaxe Mountain as Gulf allies are warned strikes could start November fourth; thousands rally for a Jewish-Arab government as Eisenkot lays out his agenda before Wednesday&#x27;s coalition talks; Reddit loses over a million Google visits a week to AI search.</description>
-      <pubDate>Sun, 01 Nov 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-01</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-01.mp3" length="10518717" type="audio/mpeg"/>
-      <itunes:duration>1753</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
