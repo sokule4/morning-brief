@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.28.26 · Hezbollah&#x27;s chief killed, Serbia&#x27;s professor wins, Cuba</title>
+      <description>Israel kills Hezbollah&#x27;s military chief near Beirut; a student-backed chemistry professor wins Serbia&#x27;s presidency in a landslide; Congress pushes back as US military moves toward Cuba.</description>
+      <pubDate>Mon, 28 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-28</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-28.mp3" length="10816272" type="audio/mpeg"/>
+      <itunes:duration>1802</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.27.26 · Riots in Tel Aviv, a warship off Cuba, Kyiv hit again</title>
       <description>Netanyahu&#x27;s Tel Aviv rally ends in clashes as Eisenkot convenes security chiefs; a US warship is filmed off Cuba as Trump weighs military action; Russia strikes Kyiv the moment the Christmas truce ends.</description>
       <pubDate>Sun, 27 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-11-03</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-03.mp3" length="10338573" type="audio/mpeg"/>
       <itunes:duration>1723</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11.02.26 · Bennett picks Eisenkot, a tense call, America votes</title>
-      <description>Naftali Bennett will recommend Gadi Eisenkot for prime minister as Herzog urges &quot;ladders&quot; before Wednesday&#x27;s talks; Trump and Netanyahu reportedly clash over when to strike Iran; Americans vote tomorrow in the midterms with Democrats leading the polls.</description>
-      <pubDate>Mon, 02 Nov 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-02</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-02.mp3" length="10607565" type="audio/mpeg"/>
-      <itunes:duration>1767</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
