@@ -7268,5 +7268,10 @@
     "explanation": "a soldier in the US Army's special forces",
     "count": 1,
     "last_used": "2026-12-28"
+  },
+  "empty-net goal": {
+    "explanation": "a goal into a net left open when the goalie is pulled",
+    "count": 1,
+    "last_used": "2026-12-28"
   }
 }
