@@ -25,6 +25,8 @@ jobs:
       url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # the newest version, even if this run waited behind another one
 
       - uses: actions/setup-python@v5
         with:
