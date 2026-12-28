@@ -5676,8 +5676,8 @@
   },
   "war powers resolution": {
     "explanation": "vote demanding the president stop fighting without Congress's approval",
-    "count": 1,
-    "last_used": "2026-12-12"
+    "count": 2,
+    "last_used": "2026-12-28"
   },
   "prisoner exchange": {
     "explanation": "a swap of captured soldiers",
@@ -5931,7 +5931,7 @@
   },
   "F-35": {
     "explanation": "America's most advanced fighter jet",
-    "count": 2,
+    "count": 3,
     "last_used": "2026-12-28"
   },
   "S-400": {
@@ -6806,8 +6806,8 @@
   },
   "clemency": {
     "explanation": "a governor's or president's mercy, like a pardon",
-    "count": 1,
-    "last_used": "2026-12-24"
+    "count": 2,
+    "last_used": "2026-12-28"
   },
   "Fashion Month": {
     "explanation": "the New York, London, Milan and Paris shows",
@@ -7106,7 +7106,7 @@
   },
   "in absentia": {
     "explanation": "without the person being there",
-    "count": 1,
+    "count": 2,
     "last_used": "2026-12-28"
   },
   "kangaroo court": {
@@ -7271,6 +7271,21 @@
   },
   "empty-net goal": {
     "explanation": "a goal into a net left open when the goalie is pulled",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "diplomatic relations": {
+    "explanation": "the official ties between two countries, including embassies",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "extradition": {
+    "explanation": "formally handing a person over to another country",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "War Powers Act": {
+    "explanation": "the law limiting military action without Congress",
     "count": 1,
     "last_used": "2026-12-28"
   }
