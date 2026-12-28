@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-28",
-   "hash": "0aafd9581fde",
+   "hash": "09ac7a602f7e",
    "title": "Hezbollah's chief killed, Serbia's professor wins, Cuba",
    "clips": {
     "bridge": {
@@ -228,7 +228,7 @@
      "sec": 27.86
     },
     "s32m": {
-     "sec": 50.9
+     "sec": 50.57
     },
     "s32q": {
      "sec": 21.6
@@ -300,30 +300,36 @@
      "sec": 42.65
     },
     "s47m": {
-     "sec": 40.01
+     "sec": 49.42
     },
     "s47q": {
-     "sec": 34.32
+     "sec": 31.99
     },
     "s48m": {
-     "sec": 38.83
+     "sec": 40.01
     },
     "s48q": {
-     "sec": 34.08
+     "sec": 34.92
     },
     "s49m": {
-     "sec": 32.88
+     "sec": 38.83
     },
     "s49q": {
-     "sec": 30.02
+     "sec": 34.08
+    },
+    "s50m": {
+     "sec": 32.88
     },
     "s50q": {
-     "sec": 34.25
-    },
-    "s51m": {
-     "sec": 75.0
+     "sec": 30.02
     },
     "s51q": {
+     "sec": 33.29
+    },
+    "s52m": {
+     "sec": 75.0
+    },
+    "s52q": {
      "sec": 39.5
     }
    },
@@ -759,7 +765,7 @@
      "id": "s47",
      "topic": "nhl",
      "rank": 48,
-     "title": "McDavid's overtime winner gives the Oilers a fourth straight win",
+     "title": "The Rangers win again in St. Louis, and Lafreniere's streak hits eight",
      "tags": [],
      "q": "s47q",
      "m": "s47m"
@@ -768,7 +774,7 @@
      "id": "s48",
      "topic": "nhl",
      "rank": 49,
-     "title": "Bolduc wins it in overtime again as the Canadiens stretch their streak",
+     "title": "McDavid's overtime winner gives the Oilers a fourth straight win",
      "tags": [],
      "q": "s48q",
      "m": "s48m"
@@ -777,7 +783,7 @@
      "id": "s49",
      "topic": "nhl",
      "rank": 50,
-     "title": "Carlsson and Gauthier lead the Ducks past the Avalanche",
+     "title": "Bolduc wins it in overtime again as the Canadiens stretch their streak",
      "tags": [],
      "q": "s49q",
      "m": "s49m"
@@ -786,19 +792,28 @@
      "id": "s50",
      "topic": "nhl",
      "rank": 51,
-     "title": "Rangers, Bruins, Blackhawks and Islanders also win on Sunday",
+     "title": "Carlsson and Gauthier lead the Ducks past the Avalanche",
      "tags": [],
      "q": "s50q",
-     "m": null
+     "m": "s50m"
     },
     {
      "id": "s51",
-     "topic": "judaism",
+     "topic": "nhl",
      "rank": 52,
-     "title": "This week's Torah portion, Shemot, and the two midwives who said no",
+     "title": "Bruins, Blackhawks and Islanders also win on Sunday",
      "tags": [],
      "q": "s51q",
-     "m": "s51m"
+     "m": null
+    },
+    {
+     "id": "s52",
+     "topic": "judaism",
+     "rank": 53,
+     "title": "This week's Torah portion, Shemot, and the two midwives who said no",
+     "tags": [],
+     "q": "s52q",
+     "m": "s52m"
     }
    ]
   },
