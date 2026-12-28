@@ -35,7 +35,11 @@ that only he hears. They come on top of the main topics and must never shrink th
 - **US politics** (extra, ~3 min): US politics stories that did NOT make the main topics.
   Never repeat a main story here; tag that one instead.
 - **NHL** (~5 min): results and standout performances, standings races, trades, injuries,
-  coaching news, storylines. Only final scores: a game still being played this morning
+  coaching news, storylines. **The New York Rangers come first**: whenever there's real
+  Rangers news from the last day or two (a result, injury, trade, lineup or standings change),
+  it's the first NHL story, with the best rank of the NHL stories and a deeper part, and says
+  when they play next. No news, no Rangers story: don't stretch it. Then the rest of the
+  league, at least half of the NHL time. Only final scores: a game still being played this morning
   Israel time waits for tomorrow. Check the date and score of every game. In a league break
   or a quiet stretch use real news and storylines, or go shorter.
 - **Judaism** (~3 min): the weekly Torah portion or the next holiday and one idea from it,
