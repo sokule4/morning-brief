@@ -13,11 +13,15 @@ OUT = ROOT / "out"
 KEEP_DAYS = 3          # days of pieces kept online for the phone page
 BYTES_PER_SEC = 6000   # 48 kbps
 WPM = 158              # how fast the voice reads
-PARTS = {"open": "open", "headlines": "headlines", "bridge": "bridge", "close": "close"}
+PARTS = {"open": "open", "headlines": "headlines", "bridge": "bridge", "close": "close",
+         "open elijah": "open-elijah", "close elijah": "close-elijah"}
 TOPICS = {"israel": "israel", "world": "world", "new york": "newyork", "jewish world": "jewish",
           "tech and ai": "tech", "business": "business", "entertainment": "entertainment",
           "fashion": "fashion", "art": "art", "travel": "travel", "wellness": "wellness",
           "cyber": "cyber"}
+# Sections only Elijah's page uses, and tags that let it borrow stories from the main topics.
+EXTRA = {"us politics": "uspolitics", "nhl": "nhl", "judaism": "judaism"}
+TAGS = {"israeli politics", "us politics", "judaism"}
 
 
 def body_of(text):
@@ -55,13 +59,18 @@ def parse_blocks(md_path):
                 problems.append(f"Story heading must look like '### [3] Title' inside a topic: {p[:60]}")
                 target = None
                 continue
+            title, tags = m.group(2).strip(), []
+            t = re.match(r"(.*?)\s*\{(.*)\}$", title)
+            if t:
+                title, tags = t.group(1), [x.strip().lower() for x in t.group(2).split(",") if x.strip()]
+                problems += [f"Unknown tag '{x}' on '{title}'." for x in tags if x not in TAGS]
             sid = f"s{len(stories) + 1:02d}"
             stories.append({"id": sid, "topic": topic, "rank": int(m.group(1)),
-                            "title": m.group(2).strip(), "q": sid + "q", "m": None})
+                            "title": title, "tags": tags, "q": sid + "q", "m": None})
             target = sid + "q"
         elif p.startswith("## "):
             name = p[3:].strip().lower()
-            topic = TOPICS.get(name)
+            topic = TOPICS.get(name) or EXTRA.get(name)
             if topic:
                 target = "lead-" + topic
             elif name in PARTS:
@@ -88,7 +97,7 @@ def parse_blocks(md_path):
         problems.append(f"Rank [{r}] is used more than once.")
     for part in PARTS.values():
         if part not in clips:
-            problems.append(f"Missing section: ## {part.capitalize()}")
+            problems.append(f"Missing section: ## {part.replace('-', ' ').title()}")
     for t in dict.fromkeys(s["topic"] for s in stories):
         if f"lead-{t}" not in clips:
             problems.append(f"Topic '{t}' has no lead-in sentence before its first story.")
@@ -109,7 +118,14 @@ def check(md_path):
         w = sum(words(clips.get(s["q"])) + words(clips.get(s["m"])) for s in mine)
         total += w
         print(f"  {t}: {w / WPM:.1f} min, {len(mine)} stories")
-    print(f"  TOTAL: {total / WPM:.1f} min, {total} words, {len(stories)} stories")
+    print(f"  TOTAL: {total / WPM:.1f} min, {total} words (extras not counted), {len(stories)} stories with extras")
+    def size(some):
+        return sum(words(clips.get(s["q"])) + words(clips.get(s["m"])) for s in some) / WPM
+    print("Elijah's page (extra sections plus tagged stories):")
+    for name in ("israeli politics", "us politics", "nhl", "judaism"):
+        mine = [s for s in stories if s["topic"] == EXTRA.get(name) or name in s["tags"]]
+        extra = [s for s in mine if s["topic"] in EXTRA.values()]
+        print(f"  {name}: {size(mine):.1f} min, {len(mine)} stories ({size(extra):.1f} min only for him)")
     for s in stories:
         w = words(clips.get(s["q"]))
         if not 60 <= w <= 150:

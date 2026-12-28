@@ -5,7 +5,7 @@ Who the listener is, and what matters to them, is in the daily task's own
 instructions, not here. **This repository is public**: never write the listener's
 age, religion, background, job search or location into any file, script included.
 The only personal detail allowed in a script is the first name in the greeting
-and sign-off.
+and sign-off. The same goes for the second listener, Elijah.
 
 ## Format
 ONE script a day, made of separate stories, ready by 8:00 Israel time. The
@@ -22,6 +22,28 @@ regular ~30-minute podcast episode.
 - Real news only, found by searching (see "How to pick stories"). Check the date
   of every item. Never invent stories, quotes, facts or numbers. Never pad: a slow
   topic gets fewer minutes.
+
+## Elijah's version
+Elijah has his own page, made from the SAME script. His topics are Israeli politics,
+US politics, NHL and Judaism. It reuses the main stories and adds three extra sections
+that only he hears. They come on top of the main topics and must never shrink them.
+- **Tags.** Mark every main story that fits one of his topics by ending its heading with a tag:
+  `### [2] Pentagon plans for strikes on Cuba {us politics}`. Tags: `{israeli politics}`,
+  `{us politics}`, `{judaism}`. Israeli politics is government, parties, elections, courts
+  and policy; US politics is Washington, elections, Congress and the president's decisions.
+  Two tags are fine: `{israeli politics, us politics}`. The tag isn't read aloud.
+- **US politics** (extra, ~3 min): US politics stories that did NOT make the main topics.
+  Never repeat a main story here; tag that one instead.
+- **NHL** (~5 min): results and standout performances, standings races, trades, injuries,
+  coaching news, storylines. Only final scores: a game still being played this morning
+  Israel time waits for tomorrow. Check the date and score of every game. In a league break
+  or a quiet stretch use real news and storylines, or go shorter.
+- **Judaism** (~3 min): the weekly Torah portion or the next holiday and one idea from it,
+  the Jewish calendar, traditions, new books, archaeology or rulings. Say whose idea or
+  interpretation it is, treat the different movements with respect, and get dates from
+  Hebcal or a similar source. Community and antisemitism news stays in Jewish world, with
+  a `{judaism}` tag only if it's about religious life.
+- These stories get a rank in the same `[n]` list.
 
 ## Every piece must stand alone (IMPORTANT)
 Any story can be first, last or missing in what the listener hears. So:
@@ -56,7 +78,7 @@ At least 45 minutes in total, so that a 40-minute episode always works.
 | Wellness | 2 | 1 | one or two practical fitness, food or health ideas |
 | Cyber | 10 | 5 | see below |
 
-Usually 28 to 38 stories a day. Travel, wellness, art, business and fashion can use
+Usually 28 to 38 stories a day, plus Elijah's extras. Travel, wellness, art, business and fashion can use
 any good story from the last 7 days.
 
 ## Cyber
@@ -149,7 +171,10 @@ Those are the biggest stories of the day. Here's the rest of your brief.
 <~12 words of sign-off that fit any length: "That's your brief. Have a great Thursday, Sophie.">
 ```
 
-- Sections in this order: Open, Headlines, Bridge, the topics in the table's order, Close.
+- Sections in this order: Open, Open Elijah, Headlines, Bridge, the topics in the table's
+  order, then US politics, NHL, Judaism, then Close, Close Elijah.
+- `## Open Elijah` and `## Close Elijah` are the same as Open and Close with his name.
+- US politics, NHL and Judaism each start with a short lead-in too ("Now, the NHL.").
 - `[n]` is the story's importance across the WHOLE day: 1 is the biggest story of the day,
   every number used once. Short episodes play the lowest numbers first, so rank by how much
   it matters, not by topic. Israel, World and Cyber normally have stories in the top 6.
@@ -185,3 +210,5 @@ Those are the biggest stories of the day. Here's the rest of your brief.
   goodmorningamerica.com/culture, news.artnet.com, theartnewspaper.com.
 - Fashion and entertainment: vogue.com, wwd.com, businessoffashion.com, fashionista.com,
   hollywoodreporter.com, variety.com, deadline.com.
+- NHL: nhl.com, espn.com/nhl, sportsnet.ca, apnews.com. Judaism: hebcal.com, sefaria.org,
+  myjewishlearning.com, jta.org, timesofisrael.com.

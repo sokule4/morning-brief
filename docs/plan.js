@@ -28,6 +28,29 @@ export const PRESETS = [
   { id: "runwalk", name: "Run/walk", minutes: 40 },
 ];
 
+// Elijah's page: his own topics first, then everything shared with the main show.
+// A topic takes stories from its sections and any story carrying its tag, wherever it is.
+const ELIJAH_TOPICS = [
+  { key: "israelipolitics", label: "Israeli politics", weight: 6, sections: [], tag: "israeli politics", lead: "lead-israel" },
+  { key: "uspolitics", label: "US politics", weight: 6, sections: ["uspolitics"], tag: "us politics" },
+  { key: "nhl", label: "NHL", weight: 6, sections: ["nhl"] },
+  { key: "judaism", label: "Judaism", weight: 4, sections: ["judaism"], tag: "judaism" },
+];
+export const PEOPLE = {
+  sophie: { topics: TOPICS, on: TOPICS.map((t) => t.key), presets: PRESETS, open: "open", close: "close" },
+  elijah: {
+    topics: [...ELIJAH_TOPICS, ...TOPICS.map((t) => (t.key === "israel" ? { ...t, label: "More from Israel" } : t))],
+    on: ELIJAH_TOPICS.map((t) => t.key),
+    presets: [
+      { id: "quick", name: "Quick listen", minutes: 10 },
+      { id: "regular", name: "Regular", minutes: 15 },
+      { id: "long", name: "Long", minutes: 20 },
+    ],
+    open: "open-elijah", close: "close-elijah",
+  },
+};
+const fits = (t, s) => (t.sections || [t.key]).includes(s.topic) || (!!t.tag && (s.tags || []).includes(t.tag));
+
 const UNIT = 2; // seconds per step in the search
 const u = (sec) => Math.round(sec / UNIT);
 const NO = -1e9;
@@ -127,10 +150,10 @@ function choose(topics, target, sec, custom) {
 }
 
 // Put the chosen stories in listening order.
-function arrange(day, picked, classic, repeat) {
+function arrange(day, picked, classic, repeat, who) {
   const byRank = [...picked].sort((a, b) => a.story.rank - b.story.rank);
   const chosen = new Set(picked.map((p) => p.story.topic));
-  const clips = ["open"], items = [];
+  const clips = [who.open], items = [];
   const add = (p) => {
     items.push({ ...p, clip: p.story.q });
     clips.push(p.story.q);
@@ -144,37 +167,42 @@ function arrange(day, picked, classic, repeat) {
     rest = byRank.slice(3);
     if (!repeat) clips.push("bridge"); // it says "the biggest stories of the day"
   }
-  const order = classic ? TOPICS.map((t) => t.key).filter((k) => chosen.has(k))
+  const order = classic ? who.topics.map((t) => t.key).filter((k) => chosen.has(k))
     : [...new Set(byRank.map((p) => p.story.topic))];
   for (const key of order) {
     const mine = rest.filter((p) => p.story.topic === key);
     if (!mine.length) continue;
-    if (chosen.size > 1) clips.push("lead-" + key);
+    if (chosen.size > 1) clips.push(who.topics.find((t) => t.key === key).lead || "lead-" + key);
     mine.forEach(add);
   }
-  clips.push("close");
+  clips.push(who.close);
   return { clips: clips.filter((c) => day.clips[c]), items };
 }
 
-// opts: { minutes, topics: [keys], weights: {key: n} | null, classic: bool, skip: Set of story ids already heard }
+// opts: { minutes, topics: [keys], weights: {key: n} | null, classic: bool, skip: Set of story ids already heard,
+//         who: one of PEOPLE (Sophie if left out) }
 export function makePlan(day, opts) {
   const sec = (id) => (day.clips[id] ? day.clips[id].sec : 0);
   const total = (clips) => clips.reduce((a, c) => a + sec(c), 0);
   const goal = opts.minutes * 60;
   const skip = opts.skip || new Set();
-  const topics = TOPICS.filter((t) => opts.topics.includes(t.key)).map((t) => {
-    const stories = day.stories.filter((s) => s.topic === t.key && !skip.has(s.id)).sort((a, b) => a.rank - b.rank);
-    const lead = day.clips["lead-" + t.key] ? "lead-" + t.key : null;
+  const who = opts.who || PEOPLE.sophie, used = new Set();
+  const topics = who.topics.filter((t) => opts.topics.includes(t.key)).map((t) => {
+    // a story that fits two chosen topics is played once, under the first
+    const stories = day.stories.filter((s) => fits(t, s) && !skip.has(s.id) && !used.has(s.id))
+      .map((s) => ({ ...s, topic: t.key })).sort((a, b) => a.rank - b.rank);
+    stories.forEach((s) => used.add(s.id));
+    const id = t.lead || "lead-" + t.key, lead = day.clips[id] ? id : null;
     const weight = opts.weights ? opts.weights[t.key] ?? t.weight : t.weight;
     const avail = stories.reduce((a, s) => a + sec(s.q) + (s.m ? sec(s.m) : 0), lead ? sec(lead) : 0);
     return { ...t, stories, lead, weight, avail };
   }).filter((t) => t.stories.length && t.weight > 0);
   if (!topics.length) return { clips: [], items: [], seconds: 0, goal, short: true, split: {}, missing: [...opts.topics] };
 
-  let target = goal - sec("open") - sec("close") - (opts.classic ? sec("headlines") : 0);
+  let target = goal - sec(who.open) - sec(who.close) - (opts.classic ? sec("headlines") : 0);
   let best = null;
   for (let i = 0; i < 5; i++) {
-    const plan = arrange(day, choose(topics, Math.max(20, target), sec, !!opts.weights), opts.classic, skip.size > 0);
+    const plan = arrange(day, choose(topics, Math.max(20, target), sec, !!opts.weights), opts.classic, skip.size > 0, who);
     plan.seconds = total(plan.clips);
     const miss = goal - plan.seconds;
     if (!best || Math.abs(miss) < Math.abs(goal - best.seconds)) best = plan;
@@ -188,9 +216,10 @@ export function makePlan(day, opts) {
     missing: opts.topics.filter((k) => !split[k]) };
 }
 
-export function topicMinutes(day, skip = new Set()) {
+export function topicMinutes(day, skip = new Set(), who = PEOPLE.sophie) {
   const out = {};
   for (const s of day.stories) if (!skip.has(s.id))
-    out[s.topic] = (out[s.topic] || 0) + (day.clips[s.q].sec + (s.m ? day.clips[s.m].sec : 0)) / 60;
+    for (const t of who.topics) if (fits(t, s))
+      out[t.key] = (out[t.key] || 0) + (day.clips[s.q].sec + (s.m ? day.clips[s.m].sec : 0)) / 60;
   return out;
 }

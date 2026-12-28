@@ -13,6 +13,7 @@ A daily news podcast, fully automated, that fits any length and any mix of topic
    feed, `https://<user>.github.io/<repo>/feed.xml`.
 
 - `docs/index.html`: the phone page. It joins the pieces on the phone.
+  Elijah's version is the same page with `?for=elijah`; his topics are in `docs/plan.js`.
 - `docs/plan.js`: picks which pieces fit a length; also holds the topics and presets.
 - `scripts/blocks.py`: reads, checks and voices a script. `scripts/build.py`: feed.
 - Pieces stay online for 3 days, regular episodes for the last 60.

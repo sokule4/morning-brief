@@ -88,29 +88,34 @@ button { cursor:pointer; border:0; background:none; }
 </div></section>
 <audio id="au" preload="auto"></audio>
 <script type="module">
-import { makePlan, topicMinutes, TOPICS, PRESETS } from "./plan.js";
+import { makePlan, topicMinutes, PEOPLE } from "./plan.js";
 
 const $ = (id) => document.getElementById(id);
+// index.html is Sophie's page, index.html?for=elijah is Elijah's
+const name = new URLSearchParams(location.search).get("for") === "elijah" ? "elijah" : "sophie";
+const who = PEOPLE[name], TOPICS = who.topics, PRESETS = who.presets, COVER = name === "elijah" ? "cover-elijah.jpg" : "cover.jpg";
+document.querySelectorAll("link[rel]").forEach((l) => { if (l.rel.includes("icon")) l.href = COVER; });
+const KEY = (k) => (name === "sophie" ? k : `${k}.${name}`);
 const au = $("au"), ALL = TOPICS.map((t) => t.key), LABEL = Object.fromEntries(TOPICS.map((t) => [t.key, t.label]));
 const PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 1l16 9-16 9z"/></svg>';
 const PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 1h5v18H3zM12 1h5v18h-5z"/></svg>';
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 const store = {
-  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+  get(k, d) { try { return JSON.parse(localStorage.getItem(KEY(k))) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(KEY(k), JSON.stringify(v)); } catch {} },
 };
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 
 let days = [], day = null, cur = null, open = null, url = null, busy = 0;
 const saved = store.get("mb.presets", {});
 const presets = [...PRESETS, { id: "custom", name: "Something else", minutes: 15 }]
-  .map((p) => ({ topics: ALL, weights: null, ...p, ...saved[p.id] }));
+  .map((p) => ({ topics: who.on, weights: null, ...p, ...saved[p.id] }));
 const save = () => store.set("mb.presets", Object.fromEntries(presets.map(({ id, minutes, topics, weights }) => [id, { minutes, topics, weights }])));
 
 // ---- stories already heard, remembered on this phone by day and title ----
 let heard = store.get("mb.heard", {});
 const heardIds = (d) => new Set(d.stories.filter((s) => heard[d.date]?.includes(s.title)).map((s) => s.id));
-const planOf = (p) => makePlan(day, { ...p, skip: heardIds(day) });
+const planOf = (p) => makePlan(day, { ...p, who, skip: heardIds(day) });
 // A story counts as heard once most of its quick part has really played (skipping past doesn't count).
 function noteHeard() {
   if (!cur) return;
@@ -231,7 +236,7 @@ function tick() {
   const title = i < 0 ? cur.p.name : cur.marks[i].title;
   $("now").textContent = title;
   [...$("list").querySelectorAll("button")].forEach((b, n) => b.setAttribute("aria-current", n === i));
-  if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Morning Brief", album: cur.p.name, artwork: [{ src: "cover.jpg", sizes: "1400x1400", type: "image/jpeg" }] });
+  if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Morning Brief", album: cur.p.name, artwork: [{ src: COVER, sizes: "1400x1400", type: "image/jpeg" }] });
 }
 function keep() {
   if (!cur) return;
@@ -253,6 +258,7 @@ icon();
 // ---- presets ----
 function topicLine(p) {
   if (p.topics.length === ALL.length) return "All topics";
+  if (name !== "sophie" && String(p.topics) === String(who.on)) return "My topics";
   const names = p.topics.map((k) => LABEL[k]);
   return names.length > 3 ? `${names.slice(0, 2).join(", ")} and ${names.length - 2} more` : names.join(", ") || "No topics yet";
 }
@@ -266,7 +272,7 @@ let redraw;
 $("heard").lastElementChild.onclick = () => { delete heard[day.date]; store.set("mb.heard", heard); note(""); au.pause(); $("player").hidden = true; cur = null; store.set("mb.resume", null); $("resume").hidden = true; changedDay(); };
 function changed(p) { save(); draw(); clearTimeout(redraw); redraw = setTimeout(warm, 1500); }
 function panel(p) {
-  const have = topicMinutes(day, heardIds(day)), plan = planOf(p), box = el("div", { className: "panel" });
+  const have = topicMinutes(day, heardIds(day), who), plan = planOf(p), box = el("div", { className: "panel" });
   const step = (n) => () => { p.minutes = Math.max(5, Math.min(60, p.minutes + n)); changed(p); };
   box.append(el("div", { className: "len" },
     el("button", { onclick: step(-5), ariaLabel: "5 minutes shorter", id: "less" }, "−"),
@@ -338,7 +344,7 @@ async function load() {
   try {
     const r = await fetch("days.json", { cache: "no-cache" });
     if (!r.ok) throw 0;
-    days = (await r.json()).days; store.set("mb.days", days);
+    days = (await r.json()).days.filter((d) => d.clips[who.open]); store.set("mb.days", days);
   } catch { days = store.get("mb.days", []); if (days.length) note("You're offline. Showing what's saved on this phone."); }
   if (!days.length) { $("sub").textContent = "Nothing to play yet. Check back after the next morning run."; return; }
   $("dayrow").hidden = days.length < 2;
