@@ -2,11 +2,14 @@
  "days": [
   {
    "date": "2026-12-28",
-   "hash": "0b7ade065f80",
+   "hash": "0aafd9581fde",
    "title": "Hezbollah's chief killed, Serbia's professor wins, Cuba",
    "clips": {
     "bridge": {
      "sec": 4.54
+    },
+    "close-elijah": {
+     "sec": 3.82
     },
     "close": {
      "sec": 3.74
@@ -35,7 +38,13 @@
     "lead-jewish": {
      "sec": 2.18
     },
+    "lead-judaism": {
+     "sec": 2.18
+    },
     "lead-newyork": {
+     "sec": 2.18
+    },
+    "lead-nhl": {
      "sec": 2.18
     },
     "lead-tech": {
@@ -44,11 +53,17 @@
     "lead-travel": {
      "sec": 2.18
     },
+    "lead-uspolitics": {
+     "sec": 2.18
+    },
     "lead-wellness": {
      "sec": 2.18
     },
     "lead-world": {
      "sec": 2.57
+    },
+    "open-elijah": {
+     "sec": 5.83
     },
     "open": {
      "sec": 5.81
@@ -234,7 +249,7 @@
      "sec": 65.83
     },
     "s37q": {
-     "sec": 35.33
+     "sec": 35.3
     },
     "s38m": {
      "sec": 62.47
@@ -268,6 +283,48 @@
     },
     "s43q": {
      "sec": 39.67
+    },
+    "s44m": {
+     "sec": 83.83
+    },
+    "s44q": {
+     "sec": 42.38
+    },
+    "s45m": {
+     "sec": 52.32
+    },
+    "s45q": {
+     "sec": 35.69
+    },
+    "s46q": {
+     "sec": 42.65
+    },
+    "s47m": {
+     "sec": 40.01
+    },
+    "s47q": {
+     "sec": 34.32
+    },
+    "s48m": {
+     "sec": 38.83
+    },
+    "s48q": {
+     "sec": 34.08
+    },
+    "s49m": {
+     "sec": 32.88
+    },
+    "s49q": {
+     "sec": 30.02
+    },
+    "s50q": {
+     "sec": 34.25
+    },
+    "s51m": {
+     "sec": 75.0
+    },
+    "s51q": {
+     "sec": 39.5
     }
    },
    "stories": [
@@ -276,6 +333,7 @@
      "topic": "israel",
      "rank": 1,
      "title": "Israel kills Hezbollah's military chief near Beirut",
+     "tags": [],
      "q": "s01q",
      "m": "s01m"
     },
@@ -284,6 +342,9 @@
      "topic": "israel",
      "rank": 4,
      "title": "Eisenkot orders a team of ministers to tackle protest violence",
+     "tags": [
+      "israeli politics"
+     ],
      "q": "s02q",
      "m": "s02m"
     },
@@ -292,6 +353,10 @@
      "topic": "israel",
      "rank": 9,
      "title": "Trump says he asked Eisenkot to make peace with Syria",
+     "tags": [
+      "israeli politics",
+      "us politics"
+     ],
      "q": "s03q",
      "m": "s03m"
     },
@@ -300,6 +365,7 @@
      "topic": "israel",
      "rank": 13,
      "title": "Hamas signals it's ready for new Gaza talks this week",
+     "tags": [],
      "q": "s04q",
      "m": "s04m"
     },
@@ -308,6 +374,7 @@
      "topic": "israel",
      "rank": 36,
      "title": "Israel strikes a gunman who fired at its post in southern Syria",
+     "tags": [],
      "q": "s05q",
      "m": null
     },
@@ -316,6 +383,7 @@
      "topic": "world",
      "rank": 2,
      "title": "A student-backed chemistry professor wins Serbia's presidency",
+     "tags": [],
      "q": "s06q",
      "m": "s06m"
     },
@@ -324,6 +392,9 @@
      "topic": "world",
      "rank": 3,
      "title": "Congress pushes back as US military moves toward Cuba",
+     "tags": [
+      "us politics"
+     ],
      "q": "s07q",
      "m": "s07m"
     },
@@ -332,6 +403,7 @@
      "topic": "world",
      "rank": 6,
      "title": "More tankers hit near Hormuz as US-Iran talks stall",
+     "tags": [],
      "q": "s08q",
      "m": "s08m"
     },
@@ -340,6 +412,7 @@
      "topic": "world",
      "rank": 10,
      "title": "Bangladesh's ousted leader says she's coming home despite a death sentence",
+     "tags": [],
      "q": "s09q",
      "m": "s09m"
     },
@@ -348,6 +421,7 @@
      "topic": "world",
      "rank": 12,
      "title": "Finland says the object it shot down was likely a Russian cruise missile",
+     "tags": [],
      "q": "s10q",
      "m": "s10m"
     },
@@ -356,6 +430,7 @@
      "topic": "world",
      "rank": 23,
      "title": "Russian attacks kill at least twelve in Ukraine after the Christmas truce",
+     "tags": [],
      "q": "s11q",
      "m": null
     },
@@ -364,6 +439,7 @@
      "topic": "world",
      "rank": 28,
      "title": "Blasts in Beirut's southern suburbs came from a factory fire, Hezbollah says",
+     "tags": [],
      "q": "s12q",
      "m": null
     },
@@ -372,6 +448,7 @@
      "topic": "world",
      "rank": 42,
      "title": "Congo's Ebola outbreak passes seven thousand deaths",
+     "tags": [],
      "q": "s13q",
      "m": "s13m"
     },
@@ -380,6 +457,7 @@
      "topic": "world",
      "rank": 31,
      "title": "A crush at a concert stadium in Cameroon kills nine women",
+     "tags": [],
      "q": "s14q",
      "m": null
     },
@@ -388,6 +466,7 @@
      "topic": "newyork",
      "rank": 7,
      "title": "A nor'easter hits New York with heavy rain and strong winds",
+     "tags": [],
      "q": "s15q",
      "m": "s15m"
     },
@@ -396,6 +475,7 @@
      "topic": "newyork",
      "rank": 32,
      "title": "Green-Wood Cemetery will offer human composting",
+     "tags": [],
      "q": "s16q",
      "m": null
     },
@@ -404,6 +484,9 @@
      "topic": "jewish",
      "rank": 16,
      "title": "Israel's youngest lawmaker, born in Baltimore, reaches out to American Jews",
+     "tags": [
+      "israeli politics"
+     ],
      "q": "s17q",
      "m": "s17m"
     },
@@ -412,6 +495,7 @@
      "topic": "jewish",
      "rank": 19,
      "title": "Report: antisemitic conspiracy theories spread through pop culture this year",
+     "tags": [],
      "q": "s18q",
      "m": "s18m"
     },
@@ -420,6 +504,9 @@
      "topic": "jewish",
      "rank": 43,
      "title": "Psychology's main accreditor is barred from approving new programs over antisemitism",
+     "tags": [
+      "us politics"
+     ],
      "q": "s19q",
      "m": "s19m"
     },
@@ -428,6 +515,9 @@
      "topic": "tech",
      "rank": 8,
      "title": "Trump will let the AI chip export ban become law without his signature",
+     "tags": [
+      "us politics"
+     ],
      "q": "s20q",
      "m": "s20m"
     },
@@ -436,6 +526,7 @@
      "topic": "tech",
      "rank": 15,
      "title": "Geoffrey Hinton wants AI checked like new drugs before it's released",
+     "tags": [],
      "q": "s21q",
      "m": "s21m"
     },
@@ -444,6 +535,7 @@
      "topic": "tech",
      "rank": 20,
      "title": "North Korean hackers used AI chatbots to steal crypto, report says",
+     "tags": [],
      "q": "s22q",
      "m": "s22m"
     },
@@ -452,6 +544,7 @@
      "topic": "tech",
      "rank": 35,
      "title": "SK Hynix starts mass production of the newest AI memory chips",
+     "tags": [],
      "q": "s23q",
      "m": null
     },
@@ -460,6 +553,7 @@
      "topic": "tech",
      "rank": 41,
      "title": "Samsung will show off humanoid robots ahead of CES",
+     "tags": [],
      "q": "s24q",
      "m": null
     },
@@ -468,6 +562,7 @@
      "topic": "business",
      "rank": 29,
      "title": "Investors are paying record prices to insure against AI-heavy borrowers",
+     "tags": [],
      "q": "s25q",
      "m": "s25m"
     },
@@ -476,6 +571,7 @@
      "topic": "business",
      "rank": 44,
      "title": "Japan approves a giant five-year plan to win in chips and AI",
+     "tags": [],
      "q": "s26q",
      "m": "s26m"
     },
@@ -484,6 +580,7 @@
      "topic": "business",
      "rank": 33,
      "title": "Thai Airways names its first permanent female CEO",
+     "tags": [],
      "q": "s27q",
      "m": null
     },
@@ -492,6 +589,7 @@
      "topic": "entertainment",
      "rank": 11,
      "title": "\"Avengers: Doomsday\" wins Christmas weekend as moviegoers turn out",
+     "tags": [],
      "q": "s28q",
      "m": "s28m"
     },
@@ -500,6 +598,7 @@
      "topic": "entertainment",
      "rank": 24,
      "title": "The celebrity splits of twenty twenty-six, from Pink to Amanda Seyfried",
+     "tags": [],
      "q": "s29q",
      "m": "s29m"
     },
@@ -508,6 +607,7 @@
      "topic": "entertainment",
      "rank": 30,
      "title": "Savannah Guthrie marks her first birthday without her missing mother",
+     "tags": [],
      "q": "s30q",
      "m": null
     },
@@ -516,6 +616,7 @@
      "topic": "fashion",
      "rank": 18,
      "title": "Burberry names Chinese actress Sun Qian a global ambassador",
+     "tags": [],
      "q": "s31q",
      "m": "s31m"
     },
@@ -524,6 +625,7 @@
      "topic": "fashion",
      "rank": 25,
      "title": "The fashion moments everyone talked about in twenty twenty-six",
+     "tags": [],
      "q": "s32q",
      "m": "s32m"
     },
@@ -532,6 +634,7 @@
      "topic": "art",
      "rank": 37,
      "title": "White grime is threatening Michelangelo's Sistine Chapel frescoes",
+     "tags": [],
      "q": "s33q",
      "m": null
     },
@@ -540,6 +643,7 @@
      "topic": "art",
      "rank": 38,
      "title": "London's mayor joins the British Museum board and calls for a Parthenon deal",
+     "tags": [],
      "q": "s34q",
      "m": null
     },
@@ -548,6 +652,7 @@
      "topic": "travel",
      "rank": 34,
      "title": "Air India plans to more than double its long-haul flights from Mumbai",
+     "tags": [],
      "q": "s35q",
      "m": null
     },
@@ -556,6 +661,7 @@
      "topic": "wellness",
      "rank": 39,
      "title": "Which exercise helps you sleep better, according to eighty-four studies",
+     "tags": [],
      "q": "s36q",
      "m": null
     },
@@ -564,6 +670,7 @@
      "topic": "cyber",
      "rank": 5,
      "title": "Transmit Security buys Tel Aviv's RainGuard AI and launches a research lab",
+     "tags": [],
      "q": "s37q",
      "m": "s37m"
     },
@@ -572,6 +679,7 @@
      "topic": "cyber",
      "rank": 14,
      "title": "Fortra buys AI penetration testing startup Shinobi Security",
+     "tags": [],
      "q": "s38q",
      "m": "s38m"
     },
@@ -580,6 +688,7 @@
      "topic": "cyber",
      "rank": 17,
      "title": "Transmit Security hires Persado's revenue chief as its new CRO",
+     "tags": [],
      "q": "s39q",
      "m": "s39m"
     },
@@ -588,6 +697,7 @@
      "topic": "cyber",
      "rank": 21,
      "title": "ServiceNow shows how buying cyber companies can supercharge sales",
+     "tags": [],
      "q": "s40q",
      "m": "s40m"
     },
@@ -596,6 +706,7 @@
      "topic": "cyber",
      "rank": 22,
      "title": "How Cellebrite bought a startup that never raised a dollar",
+     "tags": [],
      "q": "s41q",
      "m": "s41m"
     },
@@ -604,6 +715,7 @@
      "topic": "cyber",
      "rank": 26,
      "title": "Nvidia is building an Israeli team to protect AI agents",
+     "tags": [],
      "q": "s42q",
      "m": "s42m"
     },
@@ -612,8 +724,81 @@
      "topic": "cyber",
      "rank": 27,
      "title": "Cyber companies to watch: Transmit Security, Fortra and Cellebrite",
+     "tags": [],
      "q": "s43q",
      "m": null
+    },
+    {
+     "id": "s44",
+     "topic": "uspolitics",
+     "rank": 45,
+     "title": "The US strikes a naval shipyard in Havana, Cuba",
+     "tags": [],
+     "q": "s44q",
+     "m": "s44m"
+    },
+    {
+     "id": "s45",
+     "topic": "uspolitics",
+     "rank": 46,
+     "title": "Democrats take over Congress on Sunday with a long to-do list",
+     "tags": [],
+     "q": "s45q",
+     "m": "s45m"
+    },
+    {
+     "id": "s46",
+     "topic": "uspolitics",
+     "rank": 47,
+     "title": "Mike Waltz becomes White House press secretary on Friday",
+     "tags": [],
+     "q": "s46q",
+     "m": null
+    },
+    {
+     "id": "s47",
+     "topic": "nhl",
+     "rank": 48,
+     "title": "McDavid's overtime winner gives the Oilers a fourth straight win",
+     "tags": [],
+     "q": "s47q",
+     "m": "s47m"
+    },
+    {
+     "id": "s48",
+     "topic": "nhl",
+     "rank": 49,
+     "title": "Bolduc wins it in overtime again as the Canadiens stretch their streak",
+     "tags": [],
+     "q": "s48q",
+     "m": "s48m"
+    },
+    {
+     "id": "s49",
+     "topic": "nhl",
+     "rank": 50,
+     "title": "Carlsson and Gauthier lead the Ducks past the Avalanche",
+     "tags": [],
+     "q": "s49q",
+     "m": "s49m"
+    },
+    {
+     "id": "s50",
+     "topic": "nhl",
+     "rank": 51,
+     "title": "Rangers, Bruins, Blackhawks and Islanders also win on Sunday",
+     "tags": [],
+     "q": "s50q",
+     "m": null
+    },
+    {
+     "id": "s51",
+     "topic": "judaism",
+     "rank": 52,
+     "title": "This week's Torah portion, Shemot, and the two midwives who said no",
+     "tags": [],
+     "q": "s51q",
+     "m": "s51m"
     }
    ]
   },
