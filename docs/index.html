@@ -44,6 +44,8 @@ button { cursor:pointer; border:0; background:none; }
 .slide { display:grid; grid-template-columns:112px 1fr 62px; gap:10px; align-items:center; min-height:44px; font-size:15px; }
 .slide input { width:100%; accent-color:var(--rust); }
 .slide output { text-align:right; color:var(--soft); font-variant-numeric:tabular-nums; }
+#heard { margin:14px 0 0; color:var(--soft); }
+#heard .link { display:block; }
 .warn { color:var(--rust); margin:12px 0 0; }
 .day { margin-top:24px; color:var(--soft); }
 .day select { min-height:44px; border:1px solid var(--line); border-radius:10px; background:var(--card); padding:0 10px; }
@@ -67,6 +69,7 @@ button { cursor:pointer; border:0; background:none; }
   <header><h1>Morning Brief</h1><p id="sub">Loading today's brief…</p></header>
   <p class="note" id="note" role="status" hidden></p>
   <button class="link" id="resume" hidden></button>
+  <p id="heard" hidden><span></span> <button class="link">Include them again</button></p>
   <div class="cards" id="cards"></div>
   <label class="day" id="dayrow" hidden>Day <select id="day"></select></label>
 </main>
@@ -103,7 +106,27 @@ const saved = store.get("mb.presets", {});
 const presets = [...PRESETS, { id: "custom", name: "Something else", minutes: 15 }]
   .map((p) => ({ topics: ALL, weights: null, ...p, ...saved[p.id] }));
 const save = () => store.set("mb.presets", Object.fromEntries(presets.map(({ id, minutes, topics, weights }) => [id, { minutes, topics, weights }])));
-const planOf = (p) => makePlan(day, p);
+
+// ---- stories already heard, remembered on this phone by day and title ----
+let heard = store.get("mb.heard", {});
+const heardIds = (d) => new Set(d.stories.filter((s) => heard[d.date]?.includes(s.title)).map((s) => s.id));
+const planOf = (p) => makePlan(day, { ...p, skip: heardIds(day) });
+// A story counts as heard once most of its quick part has really played (skipping past doesn't count).
+function noteHeard() {
+  if (!cur) return;
+  const r = au.played, list = heard[cur.date] || [], before = list.length;
+  for (const m of cur.marks) {
+    if (list.includes(m.title)) continue;
+    // after "Continue", the start of the story was played last time
+    let got = cur.from > m.at && cur.from < m.at + m.quick ? cur.from - m.at : 0;
+    for (let i = 0; i < r.length; i++) got += Math.max(0, Math.min(r.end(i), m.at + m.quick) - Math.max(r.start(i), m.at));
+    if (got >= m.quick * 0.8) list.push(m.title);
+  }
+  if (list.length === before) return;
+  heard[cur.date] = list; store.set("mb.heard", heard);
+  changedDay();
+}
+function changedDay() { draw(); clearTimeout(redraw); redraw = setTimeout(warm, 1500); }
 
 function note(text) { $("note").textContent = text || ""; $("note").hidden = !text; }
 
@@ -156,10 +179,12 @@ const SILENCE = (() => { // short silent WAV, so the browser accepts the tap whi
   return URL.createObjectURL(new Blob([b], { type: "audio/wav" }));
 })();
 
-async function start(p, at = 0) {
-  const d = day, plan = planOf(p), job = ++busy;
-  if (!plan.clips.length) { note("There are no stories for those topics today. Pick another topic."); return; }
-  note(""); keep(); au.pause(); cur = null;
+async function start(p, at = 0, old = null) {
+  noteHeard();
+  const d = day, plan = old || planOf(p), job = ++busy;
+  if (!plan.items.length) { note(heardIds(d).size ? "You've heard everything in those topics today. Add topics, or include the stories you've heard." : "There are no stories for those topics today. Pick another topic."); return; }
+  note(!old && plan.short ? `Only about ${Math.max(1, Math.round(plan.seconds / 60))} minutes ${heardIds(d).size ? "of new stories left" : "available"} for this one.` : "");
+  keep(); au.pause(); cur = null;
   $("player").hidden = false; $("list").replaceChildren(); $("now").textContent = `${p.name}: loading…`;
   au.src = SILENCE; au.play().catch(() => {});
   let parts;
@@ -172,7 +197,9 @@ async function start(p, at = 0) {
   if (job !== busy) return;
   const starts = {}; let t = 0;
   plan.clips.forEach((c) => { starts[c] = t; t += d.clips[c].sec; });
-  cur = { p, date: d.date, hash: d.hash, seconds: t, marks: plan.items.map((i) => ({ at: starts[i.clip], title: i.story.title, topic: LABEL[i.story.topic] })) };
+  cur = { p, date: d.date, hash: d.hash, seconds: t, from: at,
+    plan: { clips: plan.clips, items: plan.items.map((i) => ({ clip: i.clip, story: { title: i.story.title, topic: i.story.topic } })) },
+    marks: plan.items.map((i) => ({ at: starts[i.clip], quick: d.clips[i.clip].sec, title: i.story.title, topic: LABEL[i.story.topic] })) };
   if (url) URL.revokeObjectURL(url);
   url = URL.createObjectURL(new Blob(parts, { type: "audio/mpeg" }));
   au.src = url;
@@ -209,13 +236,13 @@ function tick() {
 function keep() {
   if (!cur) return;
   const { id, minutes, topics, weights } = cur.p, done = au.ended || au.currentTime > cur.seconds - 5;
-  store.set("mb.resume", done || au.currentTime < 5 ? null : { p: { id, name: cur.p.name, minutes, topics, weights }, date: cur.date, hash: cur.hash, at: au.currentTime });
+  store.set("mb.resume", done || au.currentTime < 5 ? null : { p: { id, name: cur.p.name, minutes, topics, weights }, date: cur.date, hash: cur.hash, plan: cur.plan, at: au.currentTime });
 }
 const icon = () => { $("pp").innerHTML = au.paused ? PLAY : PAUSE; $("pp").setAttribute("aria-label", au.paused ? "Play" : "Pause"); };
 let sliding = false, lastKeep = 0;
-au.ontimeupdate = () => { tick(); if (Date.now() - lastKeep > 5000) { lastKeep = Date.now(); keep(); } };
-au.onplay = icon; au.onpause = () => { icon(); keep(); }; au.onended = () => { icon(); keep(); };
-addEventListener("pagehide", keep);
+au.ontimeupdate = () => { tick(); if (Date.now() - lastKeep > 5000) { lastKeep = Date.now(); keep(); noteHeard(); } };
+au.onplay = icon; au.onpause = au.onended = () => { icon(); keep(); noteHeard(); };
+addEventListener("pagehide", () => { keep(); noteHeard(); });
 $("seek").oninput = () => { sliding = true; $("t0").textContent = mmss($("seek").value); };
 $("seek").onchange = () => { sliding = false; if (cur) au.currentTime = +$("seek").value; };
 $("pp").onclick = () => { if (cur) au.paused ? au.play() : au.pause(); };
@@ -229,10 +256,17 @@ function topicLine(p) {
   const names = p.topics.map((k) => LABEL[k]);
   return names.length > 3 ? `${names.slice(0, 2).join(", ")} and ${names.length - 2} more` : names.join(", ") || "No topics yet";
 }
+function lengthLine(p) {
+  const plan = planOf(p);
+  if (!p.topics.length || !plan.short) return `${p.minutes} min · `;
+  if (!plan.items.length) return heardIds(day).size ? "All heard · " : "Nothing today · ";
+  return `${Math.max(1, Math.round(plan.seconds / 60))} min ${heardIds(day).size ? "new left" : "available"} · `;
+}
 let redraw;
+$("heard").lastElementChild.onclick = () => { delete heard[day.date]; store.set("mb.heard", heard); note(""); au.pause(); $("player").hidden = true; cur = null; store.set("mb.resume", null); $("resume").hidden = true; changedDay(); };
 function changed(p) { save(); draw(); clearTimeout(redraw); redraw = setTimeout(warm, 1500); }
 function panel(p) {
-  const have = topicMinutes(day), plan = planOf(p), box = el("div", { className: "panel" });
+  const have = topicMinutes(day, heardIds(day)), plan = planOf(p), box = el("div", { className: "panel" });
   const step = (n) => () => { p.minutes = Math.max(5, Math.min(60, p.minutes + n)); changed(p); };
   box.append(el("div", { className: "len" },
     el("button", { onclick: step(-5), ariaLabel: "5 minutes shorter", id: "less" }, "−"),
@@ -249,7 +283,7 @@ function panel(p) {
   const all = p.topics.length === ALL.length;
   box.append(el("button", { className: "link", id: "allnone", onclick: () => { p.topics = all ? [] : ALL; changed(p); } }, all ? "Clear all" : "Choose all"));
   if (p.topics.length && plan.short) {
-    box.append(el("p", { className: "warn" }, `These topics have about ${Math.max(1, Math.round(plan.seconds / 60))} minutes today.`));
+    box.append(el("p", { className: "warn" }, `These topics have about ${Math.round(plan.seconds / 60)} minutes ${heardIds(day).size ? "of new stories left" : "today"}.`));
     if (!all) box.append(el("button", { className: "link", onclick: () => {
       // add other topics, biggest first, until the time is filled
       for (const t of [...TOPICS].sort((a, b) => b.weight - a.weight)) {
@@ -275,14 +309,16 @@ function panel(p) {
   return box;
 }
 function draw() {
-  const focus = document.activeElement?.id;
+  const focus = document.activeElement?.id, n = heardIds(day).size;
+  $("heard").hidden = !n;
+  $("heard").firstElementChild.textContent = `Skipping ${n === 1 ? "1 story" : `${n} stories`} you've already heard.`;
   $("cards").replaceChildren(...presets.map((p) => {
     const card = el("div", { className: "card" });
     const dot = el("span", { className: "dot" }); dot.innerHTML = PLAY;
     const edit = el("button", { className: "edit", id: "e-" + p.id, ariaLabel: `Change ${p.name}`, onclick: () => { open = open === p.id ? null : p.id; draw(); } }, open === p.id ? "Done" : "Change");
     edit.setAttribute("aria-expanded", open === p.id);
     card.append(el("div", { className: "row" },
-      el("button", { className: "go", onclick: () => start(p) }, dot, el("span", {}, el("strong", {}, p.name), el("span", {}, `${p.minutes} min · ${topicLine(p)}`))), edit));
+      el("button", { className: "go", onclick: () => start(p) }, dot, el("span", {}, el("strong", {}, p.name), el("span", {}, lengthLine(p) + topicLine(p)))), edit));
     if (open === p.id) card.append(panel(p));
     return card;
   }));
@@ -308,18 +344,19 @@ async function load() {
   $("dayrow").hidden = days.length < 2;
   $("day").replaceChildren(...days.map((d, i) => el("option", { value: i }, new Date(d.date + "T12:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" }))));
   $("day").onchange = () => useDay(days[$("day").value]);
+  heard = Object.fromEntries(Object.entries(heard).filter(([k]) => days.some((d) => d.date === k)));
   useDay(days[0]); tidy();
   const r = store.get("mb.resume", null), rd = r && days.find((d) => d.date === r.date && d.hash === r.hash);
   if (rd && !cur) {
     $("resume").hidden = false; $("resume").textContent = `Continue ${r.p.name} from ${mmss(r.at)}`;
-    $("resume").onclick = () => { if (day !== rd) { $("day").value = days.indexOf(rd); useDay(rd); } start(r.p, r.at); };
+    $("resume").onclick = () => { if (day !== rd) { $("day").value = days.indexOf(rd); useDay(rd); } start(r.p, r.at, r.plan); };
   }
 }
 if (navigator.standalone) note("If the sound stops when you lock your phone, open this page in Safari instead of from the Home Screen icon.");
 // pick up the new day when the page was left open overnight
 let loadedAt = Date.now();
 document.addEventListener("visibilitychange", () => {
-  if (!document.hidden && !cur && Date.now() - loadedAt > 1800e3) { loadedAt = Date.now(); load(); }
+  if (!document.hidden && au.paused && Date.now() - loadedAt > 1800e3) { loadedAt = Date.now(); load(); }
 });
 load();
 </script>

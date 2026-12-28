@@ -127,7 +127,7 @@ function choose(topics, target, sec, custom) {
 }
 
 // Put the chosen stories in listening order.
-function arrange(day, picked, classic) {
+function arrange(day, picked, classic, repeat) {
   const byRank = [...picked].sort((a, b) => a.story.rank - b.story.rank);
   const chosen = new Set(picked.map((p) => p.story.topic));
   const clips = ["open"], items = [];
@@ -142,7 +142,7 @@ function arrange(day, picked, classic) {
   } else if (chosen.size >= 3 && byRank.length > 4) {
     byRank.slice(0, 3).forEach(add);
     rest = byRank.slice(3);
-    clips.push("bridge");
+    if (!repeat) clips.push("bridge"); // it says "the biggest stories of the day"
   }
   const order = classic ? TOPICS.map((t) => t.key).filter((k) => chosen.has(k))
     : [...new Set(byRank.map((p) => p.story.topic))];
@@ -156,13 +156,14 @@ function arrange(day, picked, classic) {
   return { clips: clips.filter((c) => day.clips[c]), items };
 }
 
-// opts: { minutes, topics: [keys], weights: {key: n} | null, classic: bool }
+// opts: { minutes, topics: [keys], weights: {key: n} | null, classic: bool, skip: Set of story ids already heard }
 export function makePlan(day, opts) {
   const sec = (id) => (day.clips[id] ? day.clips[id].sec : 0);
   const total = (clips) => clips.reduce((a, c) => a + sec(c), 0);
   const goal = opts.minutes * 60;
+  const skip = opts.skip || new Set();
   const topics = TOPICS.filter((t) => opts.topics.includes(t.key)).map((t) => {
-    const stories = day.stories.filter((s) => s.topic === t.key).sort((a, b) => a.rank - b.rank);
+    const stories = day.stories.filter((s) => s.topic === t.key && !skip.has(s.id)).sort((a, b) => a.rank - b.rank);
     const lead = day.clips["lead-" + t.key] ? "lead-" + t.key : null;
     const weight = opts.weights ? opts.weights[t.key] ?? t.weight : t.weight;
     const avail = stories.reduce((a, s) => a + sec(s.q) + (s.m ? sec(s.m) : 0), lead ? sec(lead) : 0);
@@ -173,7 +174,7 @@ export function makePlan(day, opts) {
   let target = goal - sec("open") - sec("close") - (opts.classic ? sec("headlines") : 0);
   let best = null;
   for (let i = 0; i < 5; i++) {
-    const plan = arrange(day, choose(topics, Math.max(20, target), sec, !!opts.weights), opts.classic);
+    const plan = arrange(day, choose(topics, Math.max(20, target), sec, !!opts.weights), opts.classic, skip.size > 0);
     plan.seconds = total(plan.clips);
     const miss = goal - plan.seconds;
     if (!best || Math.abs(miss) < Math.abs(goal - best.seconds)) best = plan;
@@ -187,9 +188,9 @@ export function makePlan(day, opts) {
     missing: opts.topics.filter((k) => !split[k]) };
 }
 
-export function topicMinutes(day) {
+export function topicMinutes(day, skip = new Set()) {
   const out = {};
-  for (const s of day.stories)
+  for (const s of day.stories) if (!skip.has(s.id))
     out[s.topic] = (out[s.topic] || 0) + (day.clips[s.q].sec + (s.m ? day.clips[s.m].sec : 0)) / 60;
   return out;
 }
