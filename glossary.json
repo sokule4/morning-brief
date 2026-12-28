@@ -2301,8 +2301,8 @@
   },
   "Pentagon": {
     "explanation": "US Defense Department headquarters",
-    "count": 2,
-    "last_used": "2026-12-06"
+    "count": 3,
+    "last_used": "2026-12-28"
   },
   "Controlled Unclassified Information": {
     "explanation": "sensitive but not secret government data",
@@ -2756,8 +2756,8 @@
   },
   "majority leader": {
     "explanation": "senator who controls what reaches the floor",
-    "count": 2,
-    "last_used": "2026-12-02"
+    "count": 3,
+    "last_used": "2026-12-28"
   },
   "House Speaker": {
     "explanation": "the leader of the House",
@@ -5931,8 +5931,8 @@
   },
   "F-35": {
     "explanation": "America's most advanced fighter jet",
-    "count": 1,
-    "last_used": "2026-12-15"
+    "count": 2,
+    "last_used": "2026-12-28"
   },
   "S-400": {
     "explanation": "a Russian air defense system",
@@ -6441,7 +6441,7 @@
   },
   "Speaker of the House": {
     "explanation": "the House of Representatives' top leader",
-    "count": 2,
+    "count": 3,
     "last_used": "2026-12-28"
   },
   "serial founder": {
@@ -6646,8 +6646,8 @@
   },
   "blockade": {
     "explanation": "cutting off shipments to a country",
-    "count": 1,
-    "last_used": "2026-12-24"
+    "count": 2,
+    "last_used": "2026-12-28"
   },
   "Eurovision": {
     "explanation": "the giant Europe-wide song contest",
@@ -7211,6 +7211,61 @@
   },
   "Maglan": {
     "explanation": "elite Israeli army commando unit",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "embargo": {
+    "explanation": "a ban on most trade with a country",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "sovereignty": {
+    "explanation": "a country's right to run its own affairs",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "Medicaid": {
+    "explanation": "US government health program for low-income Americans",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "press secretary": {
+    "explanation": "official who speaks for the president to reporters",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "war powers": {
+    "explanation": "rules on who can take the country to war",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "power play": {
+    "explanation": "when the other team has a player in the penalty box",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "points streak": {
+    "explanation": "run of games with at least one goal or assist",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "Winter Classic": {
+    "explanation": "the NHL's yearly outdoor game",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "Torah portion": {
+    "explanation": "section of the Torah read each Sabbath",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "civil disobedience": {
+    "explanation": "openly refusing to obey a law you believe is immoral",
+    "count": 1,
+    "last_used": "2026-12-28"
+  },
+  "Green Beret": {
+    "explanation": "a soldier in the US Army's special forces",
     "count": 1,
     "last_used": "2026-12-28"
   }
