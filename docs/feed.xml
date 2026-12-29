@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.29.26 · Cuba goes to the UN, Iran says no, a governor quits</title>
+      <description>Cuba takes the US strike on Havana to the United Nations; Iran rejects a US offer of direct talks; Bank of Israel governor Amir Yaron steps down two years early.</description>
+      <pubDate>Tue, 29 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-29</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-29.mp3" length="10806912" type="audio/mpeg"/>
+      <itunes:duration>1801</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.28.26 · Hezbollah&#x27;s chief killed, Serbia&#x27;s professor wins, Cuba</title>
       <description>Israel kills Hezbollah&#x27;s military chief near Beirut; a student-backed chemistry professor wins Serbia&#x27;s presidency in a landslide; Congress pushes back as US military moves toward Cuba.</description>
       <pubDate>Mon, 28 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-11-04</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-04.mp3" length="13274877" type="audio/mpeg"/>
       <itunes:duration>2212</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11.03.26 · Liberman backs Eisenkot, a strike on Qeshm, America votes</title>
-      <description>Avigdor Liberman will recommend Gadi Eisenkot for prime minister but rules out an Arab-backed minority government; the US quietly struck Iran&#x27;s Qeshm Island as Tehran offers a faster two-day peace plan; Americans vote today in midterms where Democrats lead the final polls.</description>
-      <pubDate>Tue, 03 Nov 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-03</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-03.mp3" length="10338573" type="audio/mpeg"/>
-      <itunes:duration>1723</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
