@@ -1346,8 +1346,8 @@
   },
   "2-K": {
     "explanation": "NYC's free child care for two-year-olds",
-    "count": 1,
-    "last_used": "2026-10-21"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "sidewalk shed": {
     "explanation": "scaffolding tunnel over a sidewalk during repairs",
@@ -3326,8 +3326,8 @@
   },
   "Hot 100": {
     "explanation": "Billboard's main US singles chart",
-    "count": 2,
-    "last_used": "2026-12-20"
+    "count": 3,
+    "last_used": "2026-12-29"
   },
   "right of first refusal": {
     "explanation": "the right to match another buyer's offer",
@@ -3491,8 +3491,8 @@
   },
   "executive order": {
     "explanation": "direct order from the mayor or president",
-    "count": 2,
-    "last_used": "2026-12-23"
+    "count": 3,
+    "last_used": "2026-12-29"
   },
   "reboot": {
     "explanation": "a new version of an old film",
@@ -4236,8 +4236,8 @@
   },
   "stun grenade": {
     "explanation": "device with a loud bang and flash to scatter crowds",
-    "count": 1,
-    "last_used": "2026-11-21"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "International Court of Justice": {
     "explanation": "the UN's top court, settles disputes between countries",
@@ -5581,8 +5581,8 @@
   },
   "guardrails": {
     "explanation": "rules that stop an AI from doing something it shouldn't",
-    "count": 2,
-    "last_used": "2026-12-21"
+    "count": 3,
+    "last_used": "2026-12-29"
   },
   "offensive cyber": {
     "explanation": "the ability to hack back",
@@ -6051,8 +6051,8 @@
   },
   "identity and access management": {
     "explanation": "deciding who can log into what",
-    "count": 1,
-    "last_used": "2026-12-16"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "Unit 81": {
     "explanation": "elite Israeli army technology unit",
@@ -6491,8 +6491,8 @@
   },
   "TA-35": {
     "explanation": "index of Tel Aviv's 35 biggest companies",
-    "count": 1,
-    "last_used": "2026-12-22"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "Dalai Lama": {
     "explanation": "Tibet's exiled Buddhist leader",
@@ -6566,13 +6566,13 @@
   },
   "General Assembly": {
     "explanation": "the UN body where all 193 countries vote",
-    "count": 2,
-    "last_used": "2026-12-24"
+    "count": 3,
+    "last_used": "2026-12-29"
   },
   "Security Council": {
     "explanation": "the UN's 15-member body for peace and security",
-    "count": 1,
-    "last_used": "2026-12-23"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "ammonium nitrate": {
     "explanation": "a chemical used in fertilizer and explosives",
@@ -6631,8 +6631,8 @@
   },
   "fiscal council": {
     "explanation": "independent experts who check the government budget",
-    "count": 1,
-    "last_used": "2026-12-24"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "covert": {
     "explanation": "secret operations a government does not openly claim",
@@ -6646,8 +6646,8 @@
   },
   "blockade": {
     "explanation": "cutting off shipments to a country",
-    "count": 2,
-    "last_used": "2026-12-28"
+    "count": 3,
+    "last_used": "2026-12-29"
   },
   "Eurovision": {
     "explanation": "the giant Europe-wide song contest",
@@ -7226,8 +7226,8 @@
   },
   "Medicaid": {
     "explanation": "US government health program for low-income Americans",
-    "count": 1,
-    "last_used": "2026-12-28"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "press secretary": {
     "explanation": "official who speaks for the president to reporters",
@@ -7236,8 +7236,8 @@
   },
   "war powers": {
     "explanation": "rules on who can take the country to war",
-    "count": 1,
-    "last_used": "2026-12-28"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "power play": {
     "explanation": "when the other team has a player in the penalty box",
@@ -7246,8 +7246,8 @@
   },
   "points streak": {
     "explanation": "run of games with at least one goal or assist",
-    "count": 1,
-    "last_used": "2026-12-28"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "Winter Classic": {
     "explanation": "the NHL's yearly outdoor game",
@@ -7271,8 +7271,8 @@
   },
   "empty-net goal": {
     "explanation": "a goal into a net left open when the goalie is pulled",
-    "count": 1,
-    "last_used": "2026-12-28"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "diplomatic relations": {
     "explanation": "the official ties between two countries, including embassies",
@@ -7288,5 +7288,105 @@
     "explanation": "the law limiting military action without Congress",
     "count": 1,
     "last_used": "2026-12-28"
+  },
+  "Basic Laws": {
+    "explanation": "Israel's quasi-constitutional laws",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "National Public Diplomacy Directorate": {
+    "explanation": "government office coordinating Israel's messaging abroad",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "Brandeis Center": {
+    "explanation": "Jewish civil rights legal group",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "Am Yisrael Chai": {
+    "explanation": "Hebrew for \"the people of Israel live\"",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "NASAMS": {
+    "explanation": "American-Norwegian air defense missile system",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "passkey": {
+    "explanation": "login using your phone or face instead of a password",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "beta": {
+    "explanation": "early test version of a product",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "atrial fibrillation": {
+    "explanation": "common irregular heart rhythm",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "NEXUS": {
+    "explanation": "US-Canada fast-track border program",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "angel round": {
+    "explanation": "very early funding from individual investors",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "intent intelligence": {
+    "explanation": "reading what a user or bot is trying to do",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "In-Q-Tel": {
+    "explanation": "the CIA's venture capital investor",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "remittances": {
+    "explanation": "money migrants send home to family",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "Mishnah": {
+    "explanation": "first written collection of Jewish oral law",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "tithe": {
+    "explanation": "a tenth of produce given as an offering",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "Kabbalists": {
+    "explanation": "Jewish mystics",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "Tu BiShvat seder": {
+    "explanation": "festive meal of fruits for Tu BiShvat",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "Jewish National Fund": {
+    "explanation": "Zionist group that plants trees in Israel",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "IDC": {
+    "explanation": "tech market research firm",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "alert fatigue": {
+    "explanation": "security teams overwhelmed by too many alarms",
+    "count": 1,
+    "last_used": "2026-12-29"
   }
 }
