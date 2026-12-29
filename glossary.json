@@ -3526,8 +3526,8 @@
   },
   "Histadrut": {
     "explanation": "Israel's main labor federation",
-    "count": 2,
-    "last_used": "2026-11-17"
+    "count": 3,
+    "last_used": "2026-12-29"
   },
   "labor dispute": {
     "explanation": "formal step that allows a strike later",
@@ -5616,8 +5616,8 @@
   },
   "Israel Bar Association": {
     "explanation": "the lawyers' professional body",
-    "count": 1,
-    "last_used": "2026-12-10"
+    "count": 3,
+    "last_used": "2026-12-29"
   },
   "spinoff": {
     "explanation": "a company split off from its parent",
@@ -5996,8 +5996,8 @@
   },
   "settlers": {
     "explanation": "Israelis living in West Bank settlements",
-    "count": 2,
-    "last_used": "2026-12-18"
+    "count": 3,
+    "last_used": "2026-12-29"
   },
   "martial law": {
     "explanation": "emergency military rule during war",
@@ -7291,7 +7291,7 @@
   },
   "Basic Laws": {
     "explanation": "Israel's quasi-constitutional laws",
-    "count": 1,
+    "count": 2,
     "last_used": "2026-12-29"
   },
   "National Public Diplomacy Directorate": {
@@ -7386,6 +7386,31 @@
   },
   "alert fatigue": {
     "explanation": "security teams overwhelmed by too many alarms",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "commission of inquiry": {
+    "explanation": "official independent investigation",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "Military Advocate General": {
+    "explanation": "the army's chief lawyer",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "General Staff": {
+    "explanation": "the military's top command",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "digital bank": {
+    "explanation": "a bank that works only online",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "control permit": {
+    "explanation": "permission to control a bank",
     "count": 1,
     "last_used": "2026-12-29"
   }
