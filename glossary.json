@@ -2976,8 +2976,8 @@
   },
   "Channel 12": {
     "explanation": "Israel's leading TV news channel",
-    "count": 1,
-    "last_used": "2026-11-07"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "United Torah Judaism": {
     "explanation": "Ashkenazi ultra-Orthodox party alliance",
@@ -6526,8 +6526,8 @@
   },
   "Likud": {
     "explanation": "Netanyahu's party",
-    "count": 1,
-    "last_used": "2026-12-22"
+    "count": 2,
+    "last_used": "2026-12-29"
   },
   "regime change": {
     "explanation": "replacing a country's government",
@@ -6571,7 +6571,7 @@
   },
   "Security Council": {
     "explanation": "the UN's 15-member body for peace and security",
-    "count": 2,
+    "count": 3,
     "last_used": "2026-12-29"
   },
   "ammonium nitrate": {
@@ -7236,7 +7236,7 @@
   },
   "war powers": {
     "explanation": "rules on who can take the country to war",
-    "count": 2,
+    "count": 3,
     "last_used": "2026-12-29"
   },
   "power play": {
@@ -7411,6 +7411,16 @@
   },
   "control permit": {
     "explanation": "permission to control a bank",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "career soldiers": {
+    "explanation": "soldiers who serve in the army as a profession",
+    "count": 1,
+    "last_used": "2026-12-29"
+  },
+  "Personnel Directorate": {
+    "explanation": "the army's human resources branch",
     "count": 1,
     "last_used": "2026-12-29"
   }
