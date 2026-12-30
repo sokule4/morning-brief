@@ -4406,8 +4406,8 @@
   },
   "secret ballot": {
     "explanation": "a vote where nobody sees how you voted",
-    "count": 2,
-    "last_used": "2026-12-02"
+    "count": 3,
+    "last_used": "2026-12-30"
   },
   "mezuzah": {
     "explanation": "small scroll case Jews hang on the doorpost",
@@ -4926,8 +4926,8 @@
   },
   "Judicial Selection Committee": {
     "explanation": "the panel that picks Israel's judges",
-    "count": 2,
-    "last_used": "2026-12-10"
+    "count": 3,
+    "last_used": "2026-12-30"
   },
   "conscription": {
     "explanation": "mandatory army service",
@@ -7601,6 +7601,21 @@
   },
   "Jack Adams Award": {
     "explanation": "the NHL's coach of the year prize",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "national security concept": {
+    "explanation": "a country's master plan for defense",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "UFC": {
+    "explanation": "the biggest mixed martial arts league",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Bay of Pigs": {
+    "explanation": "the failed US-backed invasion of Cuba in 1961",
     "count": 1,
     "last_used": "2026-12-30"
   }
