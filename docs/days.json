@@ -1,6 +1,790 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "hash": "c814de4351e5",
+   "title": "Cuba gets America's terms, Hormuz, a big prisoner swap",
+   "clips": {
+    "bridge": {
+     "sec": 4.54
+    },
+    "close-elijah": {
+     "sec": 3.96
+    },
+    "close": {
+     "sec": 3.84
+    },
+    "headlines": {
+     "sec": 19.08
+    },
+    "lead-art": {
+     "sec": 2.18
+    },
+    "lead-business": {
+     "sec": 2.18
+    },
+    "lead-cyber": {
+     "sec": 2.18
+    },
+    "lead-entertainment": {
+     "sec": 2.18
+    },
+    "lead-fashion": {
+     "sec": 2.18
+    },
+    "lead-israel": {
+     "sec": 2.18
+    },
+    "lead-jewish": {
+     "sec": 2.18
+    },
+    "lead-judaism": {
+     "sec": 2.18
+    },
+    "lead-newyork": {
+     "sec": 2.18
+    },
+    "lead-nhl": {
+     "sec": 2.18
+    },
+    "lead-tech": {
+     "sec": 2.18
+    },
+    "lead-travel": {
+     "sec": 2.18
+    },
+    "lead-uspolitics": {
+     "sec": 2.18
+    },
+    "lead-wellness": {
+     "sec": 2.18
+    },
+    "lead-world": {
+     "sec": 2.26
+    },
+    "open-elijah": {
+     "sec": 5.78
+    },
+    "open": {
+     "sec": 6.0
+    },
+    "s01m": {
+     "sec": 79.06
+    },
+    "s01q": {
+     "sec": 42.14
+    },
+    "s02m": {
+     "sec": 87.98
+    },
+    "s02q": {
+     "sec": 38.86
+    },
+    "s03m": {
+     "sec": 48.86
+    },
+    "s03q": {
+     "sec": 36.12
+    },
+    "s04m": {
+     "sec": 44.74
+    },
+    "s04q": {
+     "sec": 40.1
+    },
+    "s05m": {
+     "sec": 43.9
+    },
+    "s05q": {
+     "sec": 41.57
+    },
+    "s06q": {
+     "sec": 38.54
+    },
+    "s07m": {
+     "sec": 79.15
+    },
+    "s07q": {
+     "sec": 36.72
+    },
+    "s08m": {
+     "sec": 75.79
+    },
+    "s08q": {
+     "sec": 36.41
+    },
+    "s09m": {
+     "sec": 69.22
+    },
+    "s09q": {
+     "sec": 39.86
+    },
+    "s10m": {
+     "sec": 63.94
+    },
+    "s10q": {
+     "sec": 39.34
+    },
+    "s11m": {
+     "sec": 53.28
+    },
+    "s11q": {
+     "sec": 33.89
+    },
+    "s12m": {
+     "sec": 65.88
+    },
+    "s12q": {
+     "sec": 35.54
+    },
+    "s13q": {
+     "sec": 35.93
+    },
+    "s14q": {
+     "sec": 37.58
+    },
+    "s15m": {
+     "sec": 53.26
+    },
+    "s15q": {
+     "sec": 32.81
+    },
+    "s16m": {
+     "sec": 56.69
+    },
+    "s16q": {
+     "sec": 32.38
+    },
+    "s17m": {
+     "sec": 44.33
+    },
+    "s17q": {
+     "sec": 36.6
+    },
+    "s18m": {
+     "sec": 81.86
+    },
+    "s18q": {
+     "sec": 37.03
+    },
+    "s19m": {
+     "sec": 78.22
+    },
+    "s19q": {
+     "sec": 38.11
+    },
+    "s20m": {
+     "sec": 56.83
+    },
+    "s20q": {
+     "sec": 38.28
+    },
+    "s21m": {
+     "sec": 46.44
+    },
+    "s21q": {
+     "sec": 35.18
+    },
+    "s22m": {
+     "sec": 67.22
+    },
+    "s22q": {
+     "sec": 37.18
+    },
+    "s23m": {
+     "sec": 57.55
+    },
+    "s23q": {
+     "sec": 36.0
+    },
+    "s24m": {
+     "sec": 53.9
+    },
+    "s24q": {
+     "sec": 35.78
+    },
+    "s25m": {
+     "sec": 42.43
+    },
+    "s25q": {
+     "sec": 34.06
+    },
+    "s26q": {
+     "sec": 39.46
+    },
+    "s27m": {
+     "sec": 72.43
+    },
+    "s27q": {
+     "sec": 35.83
+    },
+    "s28m": {
+     "sec": 56.69
+    },
+    "s28q": {
+     "sec": 35.54
+    },
+    "s29q": {
+     "sec": 37.13
+    },
+    "s30m": {
+     "sec": 60.65
+    },
+    "s30q": {
+     "sec": 34.63
+    },
+    "s31m": {
+     "sec": 49.37
+    },
+    "s31q": {
+     "sec": 30.67
+    },
+    "s32m": {
+     "sec": 64.92
+    },
+    "s32q": {
+     "sec": 33.62
+    },
+    "s33m": {
+     "sec": 41.78
+    },
+    "s33q": {
+     "sec": 32.45
+    },
+    "s34q": {
+     "sec": 38.04
+    },
+    "s35m": {
+     "sec": 73.82
+    },
+    "s35q": {
+     "sec": 39.91
+    },
+    "s36m": {
+     "sec": 40.66
+    },
+    "s36q": {
+     "sec": 38.21
+    },
+    "s37m": {
+     "sec": 35.26
+    },
+    "s37q": {
+     "sec": 34.42
+    },
+    "s38m": {
+     "sec": 35.06
+    },
+    "s38q": {
+     "sec": 36.07
+    },
+    "s39m": {
+     "sec": 62.64
+    },
+    "s39q": {
+     "sec": 36.43
+    },
+    "s40q": {
+     "sec": 39.84
+    },
+    "s41m": {
+     "sec": 56.59
+    },
+    "s41q": {
+     "sec": 33.6
+    },
+    "s42q": {
+     "sec": 41.02
+    },
+    "s43m": {
+     "sec": 73.34
+    },
+    "s43q": {
+     "sec": 33.34
+    },
+    "s44m": {
+     "sec": 33.1
+    },
+    "s44q": {
+     "sec": 33.02
+    },
+    "s45q": {
+     "sec": 35.81
+    },
+    "s46q": {
+     "sec": 35.28
+    },
+    "s47m": {
+     "sec": 66.38
+    },
+    "s47q": {
+     "sec": 31.73
+    },
+    "s48m": {
+     "sec": 53.57
+    },
+    "s48q": {
+     "sec": 32.52
+    }
+   },
+   "stories": [
+    {
+     "id": "s01",
+     "topic": "israel",
+     "rank": 5,
+     "title": "Israel's army warns it can't pay its suppliers from January",
+     "tags": [
+      "israeli politics"
+     ],
+     "q": "s01q",
+     "m": "s01m"
+    },
+    {
+     "id": "s02",
+     "topic": "israel",
+     "rank": 9,
+     "title": "Arab party Ra'am gives Eisenkot one month to bring it into the government",
+     "tags": [
+      "israeli politics"
+     ],
+     "q": "s02q",
+     "m": "s02m"
+    },
+    {
+     "id": "s03",
+     "topic": "israel",
+     "rank": 13,
+     "title": "Eisenkot backs Shin Bet chief David Zini, surprising his own allies",
+     "tags": [
+      "israeli politics"
+     ],
+     "q": "s03q",
+     "m": "s03m"
+    },
+    {
+     "id": "s04",
+     "topic": "israel",
+     "rank": 18,
+     "title": "Netanyahu won't leave the state apartment until his home's security is done",
+     "tags": [
+      "israeli politics"
+     ],
+     "q": "s04q",
+     "m": "s04m"
+    },
+    {
+     "id": "s05",
+     "topic": "israel",
+     "rank": 21,
+     "title": "Eisenkot prepares his first visit to the United Arab Emirates",
+     "tags": [
+      "israeli politics"
+     ],
+     "q": "s05q",
+     "m": "s05m"
+    },
+    {
+     "id": "s06",
+     "topic": "israel",
+     "rank": 28,
+     "title": "Poll: most Israelis want the army to stay in buffer zones on three fronts",
+     "tags": [],
+     "q": "s06q",
+     "m": null
+    },
+    {
+     "id": "s07",
+     "topic": "world",
+     "rank": 1,
+     "title": "Update: Trump says Rubio is delivering America's terms to Cuba",
+     "tags": [
+      "us politics"
+     ],
+     "q": "s07q",
+     "m": "s07m"
+    },
+    {
+     "id": "s08",
+     "topic": "world",
+     "rank": 2,
+     "title": "Update: More ships hit near Hormuz as Trump claims \"total control\"",
+     "tags": [
+      "us politics"
+     ],
+     "q": "s08q",
+     "m": "s08m"
+    },
+    {
+     "id": "s09",
+     "topic": "world",
+     "rank": 3,
+     "title": "Russia and Ukraine swap seven hundred prisoners each before a New Year truce",
+     "tags": [],
+     "q": "s09q",
+     "m": "s09m"
+    },
+    {
+     "id": "s10",
+     "topic": "world",
+     "rank": 6,
+     "title": "Putin admits a Russian missile strayed into Finland",
+     "tags": [],
+     "q": "s10q",
+     "m": "s10m"
+    },
+    {
+     "id": "s11",
+     "topic": "world",
+     "rank": 7,
+     "title": "Yemen's Houthis say a Saudi-backed air strike killed twenty-eight in Mocha",
+     "tags": [],
+     "q": "s11q",
+     "m": "s11m"
+    },
+    {
+     "id": "s12",
+     "topic": "newyork",
+     "rank": 10,
+     "title": "Update: Trump's transportation secretary renews his push for the National Guard in the subway",
+     "tags": [
+      "us politics"
+     ],
+     "q": "s12q",
+     "m": "s12m"
+    },
+    {
+     "id": "s13",
+     "topic": "newyork",
+     "rank": 15,
+     "title": "Hochul orders more security across New York after the US strike on Cuba",
+     "tags": [],
+     "q": "s13q",
+     "m": null
+    },
+    {
+     "id": "s14",
+     "topic": "newyork",
+     "rank": 23,
+     "title": "New Yorkers made a record four million calls and requests to 311 this year",
+     "tags": [],
+     "q": "s14q",
+     "m": null
+    },
+    {
+     "id": "s15",
+     "topic": "jewish",
+     "rank": 27,
+     "title": "Martin Frost, the first Jewish congressman in House leadership, dies at 84",
+     "tags": [
+      "us politics"
+     ],
+     "q": "s15q",
+     "m": "s15m"
+    },
+    {
+     "id": "s16",
+     "topic": "jewish",
+     "rank": 30,
+     "title": "Columbia University opens its Tel Aviv center, and protesters push back",
+     "tags": [],
+     "q": "s16q",
+     "m": "s16m"
+    },
+    {
+     "id": "s17",
+     "topic": "jewish",
+     "rank": 33,
+     "title": "Billboards across Spain stand up for a young Israeli player at Barcelona",
+     "tags": [],
+     "q": "s17q",
+     "m": "s17m"
+    },
+    {
+     "id": "s18",
+     "topic": "tech",
+     "rank": 22,
+     "title": "OpenAI's Sam Altman plans an Israel trip to sell AI to big Israeli companies",
+     "tags": [],
+     "q": "s18q",
+     "m": "s18m"
+    },
+    {
+     "id": "s19",
+     "topic": "tech",
+     "rank": 20,
+     "title": "AI could cost up to fifteen thousand jobs in Israel's banks and insurers",
+     "tags": [],
+     "q": "s19q",
+     "m": "s19m"
+    },
+    {
+     "id": "s20",
+     "topic": "tech",
+     "rank": 11,
+     "title": "Nvidia and Sheba build a health AI lab in Sderot",
+     "tags": [],
+     "q": "s20q",
+     "m": "s20m"
+    },
+    {
+     "id": "s21",
+     "topic": "business",
+     "rank": 16,
+     "title": "Jeff Bezos-backed Slate starts building a no-frills electric pickup for under twenty-five thousand dollars",
+     "tags": [],
+     "q": "s21q",
+     "m": "s21m"
+    },
+    {
+     "id": "s22",
+     "topic": "business",
+     "rank": 8,
+     "title": "Caesarstone, the Israeli countertop maker, files for bankruptcy",
+     "tags": [],
+     "q": "s22q",
+     "m": "s22m"
+    },
+    {
+     "id": "s23",
+     "topic": "entertainment",
+     "rank": 26,
+     "title": "Brad Pitt's Cliff Booth film and the last \"Emily in Paris\" top Netflix",
+     "tags": [],
+     "q": "s23q",
+     "m": "s23m"
+    },
+    {
+     "id": "s24",
+     "topic": "entertainment",
+     "rank": 29,
+     "title": "Livvy Dunne and Paul Skenes are engaged",
+     "tags": [],
+     "q": "s24q",
+     "m": "s24m"
+    },
+    {
+     "id": "s25",
+     "topic": "entertainment",
+     "rank": 32,
+     "title": "Zac Brown and Kendra Scott split seven months after their wedding",
+     "tags": [],
+     "q": "s25q",
+     "m": "s25m"
+    },
+    {
+     "id": "s26",
+     "topic": "entertainment",
+     "rank": 36,
+     "title": "Jay-Z's Super Bowl halftime show is hiring, but it's not a dancing job",
+     "tags": [],
+     "q": "s26q",
+     "m": null
+    },
+    {
+     "id": "s27",
+     "topic": "fashion",
+     "rank": 25,
+     "title": "Kering's boss caught on tape saying Gucci \"milks\" its best clients \"like cows\"",
+     "tags": [],
+     "q": "s27q",
+     "m": "s27m"
+    },
+    {
+     "id": "s28",
+     "topic": "fashion",
+     "rank": 31,
+     "title": "Isabel Marant's designer Kim Bekker leaves, and may be headed to Chloé",
+     "tags": [],
+     "q": "s28q",
+     "m": "s28m"
+    },
+    {
+     "id": "s29",
+     "topic": "fashion",
+     "rank": 38,
+     "title": "Jefferies cuts its outlook for Hermès, LVMH and Kering",
+     "tags": [],
+     "q": "s29q",
+     "m": null
+    },
+    {
+     "id": "s30",
+     "topic": "art",
+     "rank": 34,
+     "title": "The world's richest shoppers are trading new luxury for one-of-a-kind vintage",
+     "tags": [],
+     "q": "s30q",
+     "m": "s30m"
+    },
+    {
+     "id": "s31",
+     "topic": "art",
+     "rank": 37,
+     "title": "British Museum chair George Osborne: \"The taxpayer's not going to cough up\"",
+     "tags": [],
+     "q": "s31q",
+     "m": "s31m"
+    },
+    {
+     "id": "s32",
+     "topic": "travel",
+     "rank": 35,
+     "title": "Mexico, Amsterdam, Venice and Barcelona all charge tourists more in 2027",
+     "tags": [],
+     "q": "s32q",
+     "m": "s32m"
+    },
+    {
+     "id": "s33",
+     "topic": "wellness",
+     "rank": 39,
+     "title": "Vitamin D may cut cancer deaths, but only if you're low",
+     "tags": [],
+     "q": "s33q",
+     "m": "s33m"
+    },
+    {
+     "id": "s34",
+     "topic": "wellness",
+     "rank": 40,
+     "title": "Weight-loss drugs linked to fewer new sleep apnea cases in older adults",
+     "tags": [],
+     "q": "s34q",
+     "m": null
+    },
+    {
+     "id": "s35",
+     "topic": "cyber",
+     "rank": 4,
+     "title": "Entrust buys Israel's PlainID, reportedly for about two hundred fifty million dollars",
+     "tags": [],
+     "q": "s35q",
+     "m": "s35m"
+    },
+    {
+     "id": "s36",
+     "topic": "cyber",
+     "rank": 14,
+     "title": "A Tel Aviv startup buys a tiny AI bug-hunting company",
+     "tags": [],
+     "q": "s36q",
+     "m": "s36m"
+    },
+    {
+     "id": "s37",
+     "topic": "cyber",
+     "rank": 17,
+     "title": "British startup Sablefell raises seven million dollars to build defensive AI",
+     "tags": [],
+     "q": "s37q",
+     "m": "s37m"
+    },
+    {
+     "id": "s38",
+     "topic": "cyber",
+     "rank": 12,
+     "title": "Flare promotes its marketing lead to chief marketing officer",
+     "tags": [],
+     "q": "s38q",
+     "m": "s38m"
+    },
+    {
+     "id": "s39",
+     "topic": "cyber",
+     "rank": 19,
+     "title": "Cyrebro bets everything on selling through partners",
+     "tags": [],
+     "q": "s39q",
+     "m": "s39m"
+    },
+    {
+     "id": "s40",
+     "topic": "cyber",
+     "rank": 24,
+     "title": "Cyber companies to watch: PlainID, A Security and Cyrebro",
+     "tags": [],
+     "q": "s40q",
+     "m": null
+    },
+    {
+     "id": "s41",
+     "topic": "uspolitics",
+     "rank": 44,
+     "title": "Abdul El-Sayed will be sworn in as the first Muslim US senator, on an 1806 Quran",
+     "tags": [],
+     "q": "s41q",
+     "m": "s41m"
+    },
+    {
+     "id": "s42",
+     "topic": "uspolitics",
+     "rank": 46,
+     "title": "Wounded veterans who retire early will now get full retirement and disability pay",
+     "tags": [],
+     "q": "s42q",
+     "m": null
+    },
+    {
+     "id": "s43",
+     "topic": "nhl",
+     "rank": 41,
+     "title": "The Rangers hold off the Red Wings for a third straight win",
+     "tags": [],
+     "q": "s43q",
+     "m": "s43m"
+    },
+    {
+     "id": "s44",
+     "topic": "nhl",
+     "rank": 42,
+     "title": "Pinto and Giroux lead the Senators past the Stars",
+     "tags": [],
+     "q": "s44q",
+     "m": "s44m"
+    },
+    {
+     "id": "s45",
+     "topic": "nhl",
+     "rank": 43,
+     "title": "Crosby scores twice, but the Hurricanes win a wild one in Pittsburgh",
+     "tags": [],
+     "q": "s45q",
+     "m": null
+    },
+    {
+     "id": "s46",
+     "topic": "nhl",
+     "rank": 45,
+     "title": "Jet Greaves holds off a late Canadiens rally as Columbus wins",
+     "tags": [],
+     "q": "s46q",
+     "m": null
+    },
+    {
+     "id": "s47",
+     "topic": "judaism",
+     "rank": 47,
+     "title": "Today is the anniversary of Maimonides' death",
+     "tags": [
+      "judaism"
+     ],
+     "q": "s47q",
+     "m": "s47m"
+    },
+    {
+     "id": "s48",
+     "topic": "judaism",
+     "rank": 48,
+     "title": "This Shabbat's Torah portion: the burning bush and a mysterious name",
+     "tags": [
+      "judaism"
+     ],
+     "q": "s48q",
+     "m": "s48m"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "hash": "5717f8f1043e",
    "title": "Cuba goes to the UN, Iran says no, a governor quits",
@@ -1730,612 +2514,6 @@
      "tags": [],
      "q": "s55q",
      "m": "s55m"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "hash": "f40159b07e4f",
-   "title": "Riots in Tel Aviv, a warship off Cuba, Kyiv hit again",
-   "clips": {
-    "bridge": {
-     "sec": 4.54
-    },
-    "close": {
-     "sec": 3.77
-    },
-    "headlines": {
-     "sec": 17.64
-    },
-    "lead-art": {
-     "sec": 2.23
-    },
-    "lead-business": {
-     "sec": 2.18
-    },
-    "lead-cyber": {
-     "sec": 2.18
-    },
-    "lead-entertainment": {
-     "sec": 2.59
-    },
-    "lead-fashion": {
-     "sec": 2.18
-    },
-    "lead-israel": {
-     "sec": 2.18
-    },
-    "lead-jewish": {
-     "sec": 2.18
-    },
-    "lead-newyork": {
-     "sec": 2.4
-    },
-    "lead-tech": {
-     "sec": 2.28
-    },
-    "lead-travel": {
-     "sec": 2.18
-    },
-    "lead-wellness": {
-     "sec": 2.18
-    },
-    "lead-world": {
-     "sec": 2.21
-    },
-    "open": {
-     "sec": 6.19
-    },
-    "s01m": {
-     "sec": 81.17
-    },
-    "s01q": {
-     "sec": 42.53
-    },
-    "s02m": {
-     "sec": 51.14
-    },
-    "s02q": {
-     "sec": 34.61
-    },
-    "s03m": {
-     "sec": 52.61
-    },
-    "s03q": {
-     "sec": 37.44
-    },
-    "s04m": {
-     "sec": 42.77
-    },
-    "s04q": {
-     "sec": 36.89
-    },
-    "s05m": {
-     "sec": 67.42
-    },
-    "s05q": {
-     "sec": 31.99
-    },
-    "s06q": {
-     "sec": 31.73
-    },
-    "s07m": {
-     "sec": 66.89
-    },
-    "s07q": {
-     "sec": 35.95
-    },
-    "s08m": {
-     "sec": 60.91
-    },
-    "s08q": {
-     "sec": 32.45
-    },
-    "s09m": {
-     "sec": 51.72
-    },
-    "s09q": {
-     "sec": 31.27
-    },
-    "s10m": {
-     "sec": 45.02
-    },
-    "s10q": {
-     "sec": 31.39
-    },
-    "s11q": {
-     "sec": 46.1
-    },
-    "s12m": {
-     "sec": 59.62
-    },
-    "s12q": {
-     "sec": 31.39
-    },
-    "s13m": {
-     "sec": 47.26
-    },
-    "s13q": {
-     "sec": 34.25
-    },
-    "s14q": {
-     "sec": 28.97
-    },
-    "s15m": {
-     "sec": 34.1
-    },
-    "s15q": {
-     "sec": 32.64
-    },
-    "s16m": {
-     "sec": 47.3
-    },
-    "s16q": {
-     "sec": 38.28
-    },
-    "s17q": {
-     "sec": 40.8
-    },
-    "s18m": {
-     "sec": 42.22
-    },
-    "s18q": {
-     "sec": 32.33
-    },
-    "s19m": {
-     "sec": 46.25
-    },
-    "s19q": {
-     "sec": 33.05
-    },
-    "s20m": {
-     "sec": 49.22
-    },
-    "s20q": {
-     "sec": 39.48
-    },
-    "s21q": {
-     "sec": 36.98
-    },
-    "s22m": {
-     "sec": 43.18
-    },
-    "s22q": {
-     "sec": 31.97
-    },
-    "s23m": {
-     "sec": 50.42
-    },
-    "s23q": {
-     "sec": 37.54
-    },
-    "s24m": {
-     "sec": 58.63
-    },
-    "s24q": {
-     "sec": 30.67
-    },
-    "s25m": {
-     "sec": 32.64
-    },
-    "s25q": {
-     "sec": 23.69
-    },
-    "s26m": {
-     "sec": 44.11
-    },
-    "s26q": {
-     "sec": 37.49
-    },
-    "s27q": {
-     "sec": 32.5
-    },
-    "s28m": {
-     "sec": 42.91
-    },
-    "s28q": {
-     "sec": 29.06
-    },
-    "s29q": {
-     "sec": 33.77
-    },
-    "s30q": {
-     "sec": 37.75
-    },
-    "s31m": {
-     "sec": 43.78
-    },
-    "s31q": {
-     "sec": 30.82
-    },
-    "s32m": {
-     "sec": 42.53
-    },
-    "s32q": {
-     "sec": 34.9
-    },
-    "s33q": {
-     "sec": 34.22
-    },
-    "s34q": {
-     "sec": 26.35
-    },
-    "s35q": {
-     "sec": 33.74
-    },
-    "s36m": {
-     "sec": 64.01
-    },
-    "s36q": {
-     "sec": 34.49
-    },
-    "s37m": {
-     "sec": 49.68
-    },
-    "s37q": {
-     "sec": 32.78
-    },
-    "s38m": {
-     "sec": 45.65
-    },
-    "s38q": {
-     "sec": 30.5
-    },
-    "s39m": {
-     "sec": 52.42
-    },
-    "s39q": {
-     "sec": 35.33
-    },
-    "s40q": {
-     "sec": 30.74
-    },
-    "s41m": {
-     "sec": 54.26
-    },
-    "s41q": {
-     "sec": 31.82
-    },
-    "s42q": {
-     "sec": 40.7
-    }
-   },
-   "stories": [
-    {
-     "id": "s01",
-     "topic": "israel",
-     "rank": 1,
-     "title": "Netanyahu's Tel Aviv rally ends in clashes, and Eisenkot convenes security chiefs",
-     "q": "s01q",
-     "m": "s01m"
-    },
-    {
-     "id": "s02",
-     "topic": "israel",
-     "rank": 5,
-     "title": "Israel says it killed the head of Hamas's West Bank operations in Gaza City",
-     "q": "s02q",
-     "m": "s02m"
-    },
-    {
-     "id": "s03",
-     "topic": "israel",
-     "rank": 12,
-     "title": "Police investigate video of Haredi youths attacking an Arab bus driver",
-     "q": "s03q",
-     "m": "s03m"
-    },
-    {
-     "id": "s04",
-     "topic": "israel",
-     "rank": 24,
-     "title": "Eisenkot restores regular security briefings for Netanyahu",
-     "q": "s04q",
-     "m": "s04m"
-    },
-    {
-     "id": "s05",
-     "topic": "israel",
-     "rank": 39,
-     "title": "Eisenkot's next big test: passing a budget",
-     "q": "s05q",
-     "m": "s05m"
-    },
-    {
-     "id": "s06",
-     "topic": "israel",
-     "rank": 40,
-     "title": "Army says it killed two armed men who crossed the line in northern Gaza",
-     "q": "s06q",
-     "m": null
-    },
-    {
-     "id": "s07",
-     "topic": "world",
-     "rank": 2,
-     "title": "A US warship is filmed off Cuba as Trump weighs military action",
-     "q": "s07q",
-     "m": "s07m"
-    },
-    {
-     "id": "s08",
-     "topic": "world",
-     "rank": 3,
-     "title": "Russia hits Kyiv with missiles an hour after the Christmas truce ends",
-     "q": "s08q",
-     "m": "s08m"
-    },
-    {
-     "id": "s09",
-     "topic": "world",
-     "rank": 6,
-     "title": "Hezbollah supporters block the road to Beirut's airport again",
-     "q": "s09q",
-     "m": "s09m"
-    },
-    {
-     "id": "s10",
-     "topic": "world",
-     "rank": 10,
-     "title": "An air strike hits a fuel ship at a Houthi-held port in Yemen",
-     "q": "s10q",
-     "m": "s10m"
-    },
-    {
-     "id": "s11",
-     "topic": "world",
-     "rank": 19,
-     "title": "Trump's Christmas message renews his push on deportations",
-     "q": "s11q",
-     "m": null
-    },
-    {
-     "id": "s12",
-     "topic": "newyork",
-     "rank": 8,
-     "title": "Trump's intelligence chief threatens federal action on New York's subway safety",
-     "q": "s12q",
-     "m": "s12m"
-    },
-    {
-     "id": "s13",
-     "topic": "newyork",
-     "rank": 16,
-     "title": "Mayor Mamdani goes to Christmas Midnight Mass at St. Patrick's",
-     "q": "s13q",
-     "m": "s13m"
-    },
-    {
-     "id": "s14",
-     "topic": "newyork",
-     "rank": 27,
-     "title": "A transformer fire lights up the sky in Queens on Christmas night",
-     "q": "s14q",
-     "m": null
-    },
-    {
-     "id": "s15",
-     "topic": "jewish",
-     "rank": 13,
-     "title": "Israel's \"Oy to the World\" Christmas post sparks a backlash",
-     "q": "s15q",
-     "m": "s15m"
-    },
-    {
-     "id": "s16",
-     "topic": "jewish",
-     "rank": 20,
-     "title": "From Carnegie Deli to the Knicks: what Jewish New York gained and lost this year",
-     "q": "s16q",
-     "m": "s16m"
-    },
-    {
-     "id": "s17",
-     "topic": "jewish",
-     "rank": 29,
-     "title": "Remembering the Jewish figures who died this year",
-     "q": "s17q",
-     "m": null
-    },
-    {
-     "id": "s18",
-     "topic": "tech",
-     "rank": 7,
-     "title": "ChatGPT can now make sound effects and music",
-     "q": "s18q",
-     "m": "s18m"
-    },
-    {
-     "id": "s19",
-     "topic": "tech",
-     "rank": 11,
-     "title": "Anthropic reports on its first \"speed limit\" for AI building AI",
-     "q": "s19q",
-     "m": "s19m"
-    },
-    {
-     "id": "s20",
-     "topic": "tech",
-     "rank": 17,
-     "title": "New York passes a law making big data centers go green",
-     "q": "s20q",
-     "m": "s20m"
-    },
-    {
-     "id": "s21",
-     "topic": "tech",
-     "rank": 23,
-     "title": "Elon Musk says Grok is moving to a new kind of AI model",
-     "q": "s21q",
-     "m": null
-    },
-    {
-     "id": "s22",
-     "topic": "business",
-     "rank": 14,
-     "title": "SK Hynix puts ten billion dollars into an AI and chip fund",
-     "q": "s22q",
-     "m": "s22m"
-    },
-    {
-     "id": "s23",
-     "topic": "business",
-     "rank": 26,
-     "title": "Wonderful: the Israeli AI startup that grew from one to a hundred twenty-five million dollars in fifteen months",
-     "q": "s23q",
-     "m": "s23m"
-    },
-    {
-     "id": "s24",
-     "topic": "entertainment",
-     "rank": 4,
-     "title": "\"Jumanji: Open World\" sets a Christmas Day record as \"Doomsday\" stays on top",
-     "q": "s24q",
-     "m": "s24m"
-    },
-    {
-     "id": "s25",
-     "topic": "entertainment",
-     "rank": 18,
-     "title": "Millie Bobby Brown shares her first Christmas as a family of four",
-     "q": "s25q",
-     "m": "s25m"
-    },
-    {
-     "id": "s26",
-     "topic": "entertainment",
-     "rank": 25,
-     "title": "The wildest celebrity moments of twenty twenty-six",
-     "q": "s26q",
-     "m": "s26m"
-    },
-    {
-     "id": "s27",
-     "topic": "entertainment",
-     "rank": 30,
-     "title": "Kaia Gerber and Lewis Pullman reportedly split",
-     "q": "s27q",
-     "m": null
-    },
-    {
-     "id": "s28",
-     "topic": "fashion",
-     "rank": 21,
-     "title": "Prada Group renames itself the 1913 Group",
-     "q": "s28q",
-     "m": "s28m"
-    },
-    {
-     "id": "s29",
-     "topic": "fashion",
-     "rank": 28,
-     "title": "Chanel's Matthieu Blazy is Designer of the Year",
-     "q": "s29q",
-     "m": null
-    },
-    {
-     "id": "s30",
-     "topic": "fashion",
-     "rank": 31,
-     "title": "Luxury brands skip the tearjerkers in this year's holiday campaigns",
-     "q": "s30q",
-     "m": null
-    },
-    {
-     "id": "s31",
-     "topic": "art",
-     "rank": 15,
-     "title": "The ten most expensive artworks sold at auction this year",
-     "q": "s31q",
-     "m": "s31m"
-    },
-    {
-     "id": "s32",
-     "topic": "travel",
-     "rank": 22,
-     "title": "Libya's Tripoli airport reopens after twelve years",
-     "q": "s32q",
-     "m": "s32m"
-    },
-    {
-     "id": "s33",
-     "topic": "travel",
-     "rank": 32,
-     "title": "A northern Lebanon airport takes commercial flights for the first time in thirty-six years",
-     "q": "s33q",
-     "m": null
-    },
-    {
-     "id": "s34",
-     "topic": "wellness",
-     "rank": 33,
-     "title": "Childhood sugar rationing may have protected mental health decades later",
-     "q": "s34q",
-     "m": null
-    },
-    {
-     "id": "s35",
-     "topic": "wellness",
-     "rank": 41,
-     "title": "A common dietary fat may be fueling chronic itch",
-     "q": "s35q",
-     "m": null
-    },
-    {
-     "id": "s36",
-     "topic": "cyber",
-     "rank": 9,
-     "title": "Salesforce is in talks to buy Israel's Noma Security for up to 1.7 billion dollars",
-     "q": "s36q",
-     "m": "s36m"
-    },
-    {
-     "id": "s37",
-     "topic": "cyber",
-     "rank": 34,
-     "title": "SailPoint is in talks to buy Israel's Akeyless for up to 400 million dollars",
-     "q": "s37q",
-     "m": "s37m"
-    },
-    {
-     "id": "s38",
-     "topic": "cyber",
-     "rank": 42,
-     "title": "Mint Security comes out of stealth with thirty-five million dollars to secure AI agents",
-     "q": "s38q",
-     "m": "s38m"
-    },
-    {
-     "id": "s39",
-     "topic": "cyber",
-     "rank": 35,
-     "title": "Kora Security raises twenty million dollars to run AI agents for security teams",
-     "q": "s39q",
-     "m": "s39m"
-    },
-    {
-     "id": "s40",
-     "topic": "cyber",
-     "rank": 36,
-     "title": "Cyera brings in a seasoned sales executive as president",
-     "q": "s40q",
-     "m": null
-    },
-    {
-     "id": "s41",
-     "topic": "cyber",
-     "rank": 37,
-     "title": "Forrester: buyers who can't verify your claims will cost you deals in 2027",
-     "q": "s41q",
-     "m": "s41m"
-    },
-    {
-     "id": "s42",
-     "topic": "cyber",
-     "rank": 38,
-     "title": "Cyber companies to watch: Noma, Akeyless and Kora",
-     "q": "s42q",
-     "m": null
     }
    ]
   }
