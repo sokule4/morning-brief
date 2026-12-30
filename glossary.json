@@ -646,8 +646,8 @@
   },
   "Brent crude": {
     "explanation": "the global oil price benchmark",
-    "count": 7,
-    "last_used": "2026-12-10"
+    "count": 8,
+    "last_used": "2026-12-30"
   },
   "Revolutionary Guard": {
     "explanation": "Iran's elite military force",
@@ -1226,8 +1226,8 @@
   },
   "hammer price": {
     "explanation": "the winning bid before fees",
-    "count": 2,
-    "last_used": "2026-12-10"
+    "count": 3,
+    "last_used": "2026-12-30"
   },
   "low estimate": {
     "explanation": "bottom of an auction house's predicted price range",
@@ -2046,8 +2046,8 @@
   },
   "dark web": {
     "explanation": "hidden part of the internet used for illegal trade",
-    "count": 2,
-    "last_used": "2026-12-23"
+    "count": 3,
+    "last_used": "2026-12-30"
   },
   "generative engine optimization": {
     "explanation": "GEO: shaping what AI chatbots say about you",
@@ -3016,8 +3016,8 @@
   },
   "Kering": {
     "explanation": "French luxury group owning Gucci and Balenciaga",
-    "count": 2,
-    "last_used": "2026-11-17"
+    "count": 3,
+    "last_used": "2026-12-30"
   },
   "Christmas Number One": {
     "explanation": "UK's top song in Christmas week",
@@ -4081,8 +4081,8 @@
   },
   "semaglutide": {
     "explanation": "the drug in Ozempic",
-    "count": 1,
-    "last_used": "2026-11-19"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "Erez crossing": {
     "explanation": "northern crossing point into Gaza",
@@ -4331,8 +4331,8 @@
   },
   "authorization": {
     "explanation": "controlling what users and agents are allowed to do",
-    "count": 1,
-    "last_used": "2026-11-21"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "resilience": {
     "explanation": "staying running when something breaks",
@@ -4731,8 +4731,8 @@
   },
   "IMAX": {
     "explanation": "extra-large movie screens",
-    "count": 2,
-    "last_used": "2026-12-15"
+    "count": 3,
+    "last_used": "2026-12-30"
   },
   "attributed to (art)": {
     "explanation": "experts aren't sure the artist painted it",
@@ -5001,8 +5001,8 @@
   },
   "tourist tax": {
     "explanation": "extra per-night fee charged to visitors",
-    "count": 1,
-    "last_used": "2026-12-02"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "ETIAS": {
     "explanation": "EU's new online travel authorization",
@@ -5786,8 +5786,8 @@
   },
   "price target": {
     "explanation": "share price analysts think a stock will reach",
-    "count": 1,
-    "last_used": "2026-12-13"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "strategic investment": {
     "explanation": "money from a partner with business ties",
@@ -6006,8 +6006,8 @@
   },
   "National Guard": {
     "explanation": "US military reserve force",
-    "count": 1,
-    "last_used": "2026-12-16"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "rare earths": {
     "explanation": "minerals needed for electronics and weapons",
@@ -6096,13 +6096,13 @@
   },
   "engineered stone": {
     "explanation": "man-made quartz surface for countertops",
-    "count": 1,
-    "last_used": "2026-12-17"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "silicosis": {
     "explanation": "incurable lung disease from breathing silica dust",
-    "count": 1,
-    "last_used": "2026-12-17"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "fabricators": {
     "explanation": "workers who cut and install countertops",
@@ -6476,8 +6476,8 @@
   },
   "311": {
     "explanation": "New York City's non-emergency help line",
-    "count": 1,
-    "last_used": "2026-12-22"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "StopAntisemitism": {
     "explanation": "pro-Israel advocacy group",
@@ -6521,13 +6521,13 @@
   },
   "Yashar": {
     "explanation": "Eisenkot's party",
-    "count": 2,
-    "last_used": "2026-12-26"
+    "count": 3,
+    "last_used": "2026-12-30"
   },
   "Likud": {
     "explanation": "Netanyahu's party",
-    "count": 2,
-    "last_used": "2026-12-29"
+    "count": 3,
+    "last_used": "2026-12-30"
   },
   "regime change": {
     "explanation": "replacing a country's government",
@@ -7186,8 +7186,8 @@
   },
   "Parthenon Marbles": {
     "explanation": "ancient Greek sculptures taken from Athens",
-    "count": 1,
-    "last_used": "2026-12-28"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "channel strategy": {
     "explanation": "selling through partners who resell",
@@ -7241,8 +7241,8 @@
   },
   "power play": {
     "explanation": "when the other team has a player in the penalty box",
-    "count": 1,
-    "last_used": "2026-12-28"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "points streak": {
     "explanation": "run of games with at least one goal or assist",
@@ -7256,8 +7256,8 @@
   },
   "Torah portion": {
     "explanation": "section of the Torah read each Sabbath",
-    "count": 1,
-    "last_used": "2026-12-28"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "civil disobedience": {
     "explanation": "openly refusing to obey a law you believe is immoral",
@@ -7423,5 +7423,160 @@
     "explanation": "the army's human resources branch",
     "count": 1,
     "last_used": "2026-12-29"
+  },
+  "continuing budget": {
+    "explanation": "stopgap budget used until a new state budget passes",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Negev": {
+    "explanation": "Israel's southern desert region",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "yahrzeit": {
+    "explanation": "the anniversary of a death",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Midrash": {
+    "explanation": "the rabbis' ancient commentary on the Bible",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Talmud": {
+    "explanation": "the central text of Jewish law and discussion",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "House Democratic Caucus": {
+    "explanation": "the group of all House Democrats",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "AMBER Alert": {
+    "explanation": "emergency alerts sent when a child is abducted",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Shield of the Americas": {
+    "explanation": "a group of allied Latin American governments",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "cruise missile": {
+    "explanation": "jet-powered missile that flies low to avoid radar",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "prisoners of war": {
+    "explanation": "soldiers captured by the enemy",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Orthodox Christmas": {
+    "explanation": "Christmas celebrated in January by Orthodox Christians",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Operation Safe Passage": {
+    "explanation": "city-federal partnership sending violent transit crimes to federal prosecutors",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Democratic Socialists of America": {
+    "explanation": "left-wing political group, Mamdani's base",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "midterm elections": {
+    "explanation": "elections halfway through a president's term",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "medically retired": {
+    "explanation": "forced out of the military by wounds",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "shorthanded goal": {
+    "explanation": "goal scored while your team has a player in the penalty box",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "wild card": {
+    "explanation": "extra playoff spot for teams outside a division's top three",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "back office": {
+    "explanation": "behind-the-scenes administration work",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "quiet attrition": {
+    "explanation": "jobs that vanish as people leave and aren't replaced",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "biobank": {
+    "explanation": "a store of biological samples for research",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "wearables": {
+    "explanation": "devices like smart watches that track your body",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Tekuma Directorate": {
+    "explanation": "government body rebuilding the Gaza border area",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Cy Young Award": {
+    "explanation": "prize for baseball's best pitcher",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Rookie of the Year": {
+    "explanation": "award for the best first-year player",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Roc Nation": {
+    "explanation": "Jay-Z's entertainment company",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "VIC": {
+    "explanation": "very important client, luxury's top spenders",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "artistic director": {
+    "explanation": "designer in charge of a brand's collections",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "LVMH": {
+    "explanation": "luxury group that owns Louis Vuitton and Dior",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Bayeux Tapestry": {
+    "explanation": "famous medieval embroidery from France",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "UK Biobank": {
+    "explanation": "database following half a million British adults",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "sleep apnea": {
+    "explanation": "breathing keeps stopping during sleep",
+    "count": 1,
+    "last_used": "2026-12-30"
   }
 }
