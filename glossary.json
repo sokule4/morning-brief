@@ -796,8 +796,8 @@
   },
   "Aramco": {
     "explanation": "Saudi Arabia's giant state oil company",
-    "count": 1,
-    "last_used": "2026-10-14"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "adenocarcinoma": {
     "explanation": "most common type of lung cancer",
@@ -7006,8 +7006,8 @@
   },
   "ballistic missile": {
     "explanation": "fast rocket flying a high arc, hard to stop",
-    "count": 1,
-    "last_used": "2026-12-27"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "NYPD": {
     "explanation": "New York Police Department",
@@ -7241,18 +7241,18 @@
   },
   "power play": {
     "explanation": "when the other team has a player in the penalty box",
-    "count": 2,
+    "count": 3,
     "last_used": "2026-12-30"
   },
   "points streak": {
     "explanation": "run of games with at least one goal or assist",
-    "count": 2,
-    "last_used": "2026-12-29"
+    "count": 3,
+    "last_used": "2026-12-30"
   },
   "Winter Classic": {
     "explanation": "the NHL's yearly outdoor game",
-    "count": 1,
-    "last_used": "2026-12-28"
+    "count": 2,
+    "last_used": "2026-12-30"
   },
   "Torah portion": {
     "explanation": "section of the Torah read each Sabbath",
@@ -7271,8 +7271,8 @@
   },
   "empty-net goal": {
     "explanation": "a goal into a net left open when the goalie is pulled",
-    "count": 2,
-    "last_used": "2026-12-29"
+    "count": 3,
+    "last_used": "2026-12-30"
   },
   "diplomatic relations": {
     "explanation": "the official ties between two countries, including embassies",
@@ -7466,7 +7466,7 @@
   },
   "cruise missile": {
     "explanation": "jet-powered missile that flies low to avoid radar",
-    "count": 1,
+    "count": 2,
     "last_used": "2026-12-30"
   },
   "prisoners of war": {
@@ -7576,6 +7576,31 @@
   },
   "sleep apnea": {
     "explanation": "breathing keeps stopping during sleep",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Revolutionary Guards": {
+    "explanation": "Iran's elite military force",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "NEOM": {
+    "explanation": "giant new city Saudi Arabia is building",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "points percentage": {
+    "explanation": "share of possible points a team has won",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "interim coach": {
+    "explanation": "a temporary coach",
+    "count": 1,
+    "last_used": "2026-12-30"
+  },
+  "Jack Adams Award": {
+    "explanation": "the NHL's coach of the year prize",
     "count": 1,
     "last_used": "2026-12-30"
   }
