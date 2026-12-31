@@ -2636,8 +2636,8 @@
   },
   "under caution": {
     "explanation": "questioned as a suspect",
-    "count": 1,
-    "last_used": "2026-11-04"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "House of Representatives": {
     "explanation": "the lower chamber of Congress",
@@ -5311,8 +5311,8 @@
   },
   "Central Command": {
     "explanation": "US military's Middle East headquarters",
-    "count": 1,
-    "last_used": "2026-12-07"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "MI6": {
     "explanation": "Britain's foreign intelligence service",
@@ -7396,8 +7396,8 @@
   },
   "Military Advocate General": {
     "explanation": "the army's chief lawyer",
-    "count": 1,
-    "last_used": "2026-12-29"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "General Staff": {
     "explanation": "the military's top command",
@@ -7581,7 +7581,7 @@
   },
   "Revolutionary Guards": {
     "explanation": "Iran's elite military force",
-    "count": 1,
+    "count": 2,
     "last_used": "2026-12-31"
   },
   "NEOM": {
@@ -7716,6 +7716,46 @@
   },
   "PFLP": {
     "explanation": "Palestinian militant group listed as terrorist",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "human shields": {
+    "explanation": "forcing civilians into danger to protect soldiers",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "battalion": {
+    "explanation": "army unit of several hundred soldiers",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "brigade commander": {
+    "explanation": "officer one level above battalion commanders",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "Kan": {
+    "explanation": "Israel's public broadcaster",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "crime cabinet": {
+    "explanation": "special team of ministers fighting crime",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "protection racket": {
+    "explanation": "gangs forcing businesses to pay them",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "sea drone": {
+    "explanation": "small unmanned boat",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "point (hockey)": {
+    "explanation": "a goal or an assist",
     "count": 1,
     "last_used": "2026-12-31"
   }
