@@ -182,7 +182,7 @@
   "Magen David Adom": {
     "explanation": "Israel's ambulance service",
     "count": 3,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "state comptroller": {
     "explanation": "official watchdog who audits the government",
@@ -427,7 +427,7 @@
   "naval blockade": {
     "explanation": "warships stopping ships going in or out of a country",
     "count": 9,
-    "last_used": "2026-12-03"
+    "last_used": "2026-12-31"
   },
   "safety net": {
     "explanation": "backing a coalition from outside without joining it",
@@ -3067,7 +3067,7 @@
   "mines": {
     "explanation": "explosives hidden in the water",
     "count": 4,
-    "last_used": "2026-11-28"
+    "last_used": "2026-12-31"
   },
   "Shomer Shabbos caucus": {
     "explanation": "Sabbath-observant Orthodox Jewish state lawmakers",
@@ -5426,8 +5426,8 @@
   },
   "Tel Aviv Stock Exchange": {
     "explanation": "Israel's stock market",
-    "count": 2,
-    "last_used": "2026-12-22"
+    "count": 3,
+    "last_used": "2026-12-31"
   },
   "awards season": {
     "explanation": "stretch from December to the Oscars of film and TV prizes",
@@ -6491,8 +6491,8 @@
   },
   "TA-35": {
     "explanation": "index of Tel Aviv's 35 biggest companies",
-    "count": 2,
-    "last_used": "2026-12-29"
+    "count": 3,
+    "last_used": "2026-12-31"
   },
   "Dalai Lama": {
     "explanation": "Tibet's exiled Buddhist leader",
@@ -7756,6 +7756,16 @@
   },
   "point (hockey)": {
     "explanation": "a goal or an assist",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "Saudi-led coalition": {
+    "explanation": "military alliance Saudi Arabia leads in Yemen",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "drifting mines": {
+    "explanation": "unanchored sea mines that float into ships",
     "count": 1,
     "last_used": "2026-12-31"
   }
