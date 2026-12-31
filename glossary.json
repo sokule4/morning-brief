@@ -2,17 +2,17 @@
   "National Security Council": {
     "explanation": "Israeli body advising the PM on security",
     "count": 3,
-    "last_used": "2026-12-26"
+    "last_used": "2026-12-31"
   },
   "Shin Bet": {
     "explanation": "Israel's internal security service",
     "count": 8,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "Knesset": {
     "explanation": "Israel's parliament",
     "count": 13,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "Central Elections Committee": {
     "explanation": "body that approves who can run in elections",
@@ -32,7 +32,7 @@
   "Houthis": {
     "explanation": "Iran-backed rebel group controlling much of Yemen",
     "count": 7,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "Bab el-Mandeb": {
     "explanation": "narrow sea passage key to world shipping",
@@ -47,7 +47,7 @@
   "NATO": {
     "explanation": "Western military alliance; attack on one is attack on all",
     "count": 6,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "minority government": {
     "explanation": "most seats but no majority on its own",
@@ -72,7 +72,7 @@
   "AI agents": {
     "explanation": "AI tools that take actions on their own",
     "count": 11,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "Series C": {
     "explanation": "a company's third big funding round",
@@ -102,7 +102,7 @@
   "bloc": {
     "explanation": "group of allied parties",
     "count": 6,
-    "last_used": "2026-10-30"
+    "last_used": "2026-12-31"
   },
   "electoral threshold": {
     "explanation": "minimum vote share needed to win any seats",
@@ -112,7 +112,7 @@
   "coalition": {
     "explanation": "group of parties that together form a government",
     "count": 7,
-    "last_used": "2026-12-20"
+    "last_used": "2026-12-31"
   },
   "Visa Waiver Program": {
     "explanation": "lets Israelis visit the US without a visa",
@@ -127,7 +127,7 @@
   "Strait of Hormuz": {
     "explanation": "narrow Gulf waterway a fifth of world oil passes",
     "count": 12,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "midterms": {
     "explanation": "US congressional elections halfway through a president's term",
@@ -192,7 +192,7 @@
   "attorney general": {
     "explanation": "the government's top legal officer",
     "count": 6,
-    "last_used": "2026-12-25"
+    "last_used": "2026-12-31"
   },
   "state commission of inquiry": {
     "explanation": "independent investigation led by a judge",
@@ -307,7 +307,7 @@
   "sanctions": {
     "explanation": "financial penalties that cut off money and business",
     "count": 7,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-31"
   },
   "Board of Peace": {
     "explanation": "Trump-led body overseeing Gaza's future",
@@ -727,7 +727,7 @@
   "seed round": {
     "explanation": "a startup's very first funding",
     "count": 8,
-    "last_used": "2026-12-25"
+    "last_used": "2026-12-31"
   },
   "zero trust": {
     "explanation": "nobody gets more network access than needed",
@@ -877,12 +877,12 @@
   "tokens": {
     "explanation": "small chunks of text AI reads and writes",
     "count": 4,
-    "last_used": "2026-12-24"
+    "last_used": "2026-12-31"
   },
   "stealth": {
     "explanation": "startup operating secretly before announcing itself",
     "count": 4,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-31"
   },
   "shadow AI": {
     "explanation": "AI tools employees adopt without security approval",
@@ -892,7 +892,7 @@
   "annual recurring revenue": {
     "explanation": "yearly value of subscriptions",
     "count": 4,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-31"
   },
   "field marketing": {
     "explanation": "in-person events and local teams",
@@ -927,7 +927,7 @@
   "buffer zone": {
     "explanation": "strip of land Israel holds past the border",
     "count": 5,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "free trade agreement": {
     "explanation": "deal removing taxes on goods between countries",
@@ -937,12 +937,12 @@
   "comptroller": {
     "explanation": "official who manages the city's pension money",
     "count": 4,
-    "last_used": "2026-10-28"
+    "last_used": "2026-12-31"
   },
   "Israel Bonds": {
     "explanation": "bonds Israel sells to raise money abroad",
-    "count": 2,
-    "last_used": "2026-10-19"
+    "count": 3,
+    "last_used": "2026-12-31"
   },
   "PMQs": {
     "explanation": "Prime Minister's Questions, weekly grilling in Parliament",
@@ -1187,7 +1187,7 @@
   "franchise": {
     "explanation": "the right to run a brand locally",
     "count": 3,
-    "last_used": "2026-10-29"
+    "last_used": "2026-12-31"
   },
   "family office": {
     "explanation": "private firm managing one family's fortune",
@@ -1627,7 +1627,7 @@
   "Chabad": {
     "explanation": "Hasidic movement known for Jewish outreach",
     "count": 3,
-    "last_used": "2026-11-14"
+    "last_used": "2026-12-31"
   },
   "stablecoin": {
     "explanation": "crypto token pegged to the dollar",
@@ -1827,7 +1827,7 @@
   "CEO": {
     "explanation": "chief executive officer",
     "count": 8,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-31"
   },
   "provenance": {
     "explanation": "ownership history of an artwork",
@@ -1882,7 +1882,7 @@
   "hate crime": {
     "explanation": "crime motivated by bias against a group",
     "count": 3,
-    "last_used": "2026-11-03"
+    "last_used": "2026-12-31"
   },
   "Muslim Brotherhood": {
     "explanation": "Islamist political movement founded in Egypt",
@@ -1931,8 +1931,8 @@
   },
   "spyware": {
     "explanation": "software that secretly takes over a phone",
-    "count": 1,
-    "last_used": "2026-10-26"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "environment variables": {
     "explanation": "hidden app settings storing passwords and keys",
@@ -2002,7 +2002,7 @@
   "Nasdaq": {
     "explanation": "tech-heavy US stock exchange",
     "count": 3,
-    "last_used": "2026-11-03"
+    "last_used": "2026-12-31"
   },
   "ticker": {
     "explanation": "a stock's short trading symbol",
@@ -2026,8 +2026,8 @@
   },
   "credentials": {
     "explanation": "logins and keys that grant system access",
-    "count": 2,
-    "last_used": "2026-11-14"
+    "count": 3,
+    "last_used": "2026-12-31"
   },
   "webhook": {
     "explanation": "automatic message sent between systems",
@@ -2757,7 +2757,7 @@
   "majority leader": {
     "explanation": "senator who controls what reaches the floor",
     "count": 3,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "House Speaker": {
     "explanation": "the leader of the House",
@@ -2842,7 +2842,7 @@
   "SOC": {
     "explanation": "security operations center, the team watching for attacks",
     "count": 3,
-    "last_used": "2026-11-25"
+    "last_used": "2026-12-31"
   },
   "retention pool": {
     "explanation": "stock that keeps acquired employees from leaving",
@@ -2892,7 +2892,7 @@
   "data center": {
     "explanation": "giant warehouses full of computers that power AI",
     "count": 3,
-    "last_used": "2026-12-01"
+    "last_used": "2026-12-31"
   },
   "moratorium": {
     "explanation": "a full, temporary pause",
@@ -3096,8 +3096,8 @@
   },
   "liquidation": {
     "explanation": "company closed, assets sold to pay debts",
-    "count": 1,
-    "last_used": "2026-11-08"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "Singles' Day": {
     "explanation": "big November eleventh online shopping day",
@@ -3252,7 +3252,7 @@
   "GPU": {
     "explanation": "chips that train and run AI",
     "count": 3,
-    "last_used": "2026-12-05"
+    "last_used": "2026-12-31"
   },
   "foundation model": {
     "explanation": "big general-purpose AI model",
@@ -3626,8 +3626,8 @@
   },
   "Eurocontrol": {
     "explanation": "European body coordinating air traffic, Israel included",
-    "count": 1,
-    "last_used": "2026-11-14"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "router": {
     "explanation": "equipment that moves data between systems",
@@ -4072,7 +4072,7 @@
   "Rotten Tomatoes": {
     "explanation": "site that averages critics' movie reviews",
     "count": 4,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "Metacritic": {
     "explanation": "site that averages critics' review scores",
@@ -4247,7 +4247,7 @@
   "genocide": {
     "explanation": "acts meant to destroy a national, ethnic or religious group",
     "count": 1,
-    "last_used": "2026-11-21"
+    "last_used": "2026-12-31"
   },
   "Rohingya": {
     "explanation": "mostly Muslim minority in Myanmar",
@@ -4317,7 +4317,7 @@
   "premium": {
     "explanation": "price paid above the current share price",
     "count": 3,
-    "last_used": "2026-11-24"
+    "last_used": "2026-12-31"
   },
   "VPN": {
     "explanation": "secure tunnel workers use to reach the office network",
@@ -4366,8 +4366,8 @@
   },
   "Rule of 40": {
     "explanation": "growth plus cash flow margin should reach forty percent",
-    "count": 1,
-    "last_used": "2026-11-22"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "couturier": {
     "explanation": "designer of made-to-order high fashion",
@@ -4527,7 +4527,7 @@
   "administrative detention": {
     "explanation": "holding someone without charges or trial",
     "count": 3,
-    "last_used": "2026-12-18"
+    "last_used": "2026-12-31"
   },
   "high wind watch": {
     "explanation": "a warning that dangerous winds are possible",
@@ -4732,7 +4732,7 @@
   "IMAX": {
     "explanation": "extra-large movie screens",
     "count": 3,
-    "last_used": "2026-12-30"
+    "last_used": "2026-12-31"
   },
   "attributed to (art)": {
     "explanation": "experts aren't sure the artist painted it",
@@ -4762,7 +4762,7 @@
   "security cabinet": {
     "explanation": "small group of ministers making war decisions",
     "count": 3,
-    "last_used": "2026-12-12"
+    "last_used": "2026-12-31"
   },
   "MSF": {
     "explanation": "Doctors Without Borders, international medical charity",
@@ -4961,8 +4961,8 @@
   },
   "CPU": {
     "explanation": "the main processor in a computer",
-    "count": 1,
-    "last_used": "2026-12-01"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "cash and stock": {
     "explanation": "a deal paid partly in money, partly in shares",
@@ -5216,8 +5216,8 @@
   },
   "security operations center": {
     "explanation": "team watching company systems around the clock",
-    "count": 1,
-    "last_used": "2026-12-05"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "vagus nerve": {
     "explanation": "the body's main calming nerve, brain to heart and gut",
@@ -5491,8 +5491,8 @@
   },
   "AfD": {
     "explanation": "Alternative for Germany, far-right anti-immigration party",
-    "count": 1,
-    "last_used": "2026-12-09"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "premier (German state)": {
     "explanation": "head of a German state government, like a governor",
@@ -5507,7 +5507,7 @@
   "incitement": {
     "explanation": "speech that pushes people toward violence",
     "count": 4,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "Albany": {
     "explanation": "New York's state capital, where state laws are passed",
@@ -5562,7 +5562,7 @@
   "critical infrastructure": {
     "explanation": "systems running power grids, pipelines and utilities",
     "count": 2,
-    "last_used": "2026-12-25"
+    "last_used": "2026-12-31"
   },
   "takedown": {
     "explanation": "getting a scam site or page removed",
@@ -5647,7 +5647,7 @@
   "opposition leader": {
     "explanation": "head of the parties outside government",
     "count": 3,
-    "last_used": "2026-12-14"
+    "last_used": "2026-12-31"
   },
   "Nation-State Law": {
     "explanation": "2018 law defining Israel as Jewish nation-state",
@@ -5752,7 +5752,7 @@
   "truce": {
     "explanation": "a pause in the fighting",
     "count": 3,
-    "last_used": "2026-12-27"
+    "last_used": "2026-12-31"
   },
   "prisoner swap": {
     "explanation": "exchange of captured soldiers and civilians",
@@ -5932,12 +5932,12 @@
   "F-35": {
     "explanation": "America's most advanced fighter jet",
     "count": 3,
-    "last_used": "2026-12-28"
+    "last_used": "2026-12-31"
   },
   "S-400": {
     "explanation": "a Russian air defense system",
-    "count": 1,
-    "last_used": "2026-12-15"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "frontier lab": {
     "explanation": "company building AI's most advanced core technology",
@@ -5997,7 +5997,7 @@
   "settlers": {
     "explanation": "Israelis living in West Bank settlements",
     "count": 3,
-    "last_used": "2026-12-29"
+    "last_used": "2026-12-31"
   },
   "martial law": {
     "explanation": "emergency military rule during war",
@@ -6572,7 +6572,7 @@
   "Security Council": {
     "explanation": "the UN's 15-member body for peace and security",
     "count": 3,
-    "last_used": "2026-12-29"
+    "last_used": "2026-12-31"
   },
   "ammonium nitrate": {
     "explanation": "a chemical used in fertilizer and explosives",
@@ -6637,7 +6637,7 @@
   "covert": {
     "explanation": "secret operations a government does not openly claim",
     "count": 1,
-    "last_used": "2026-12-24"
+    "last_used": "2026-12-31"
   },
   "Guantanamo Bay": {
     "explanation": "US naval base on the tip of Cuba",
@@ -6647,7 +6647,7 @@
   "blockade": {
     "explanation": "cutting off shipments to a country",
     "count": 3,
-    "last_used": "2026-12-29"
+    "last_used": "2026-12-31"
   },
   "Eurovision": {
     "explanation": "the giant Europe-wide song contest",
@@ -6712,7 +6712,7 @@
   "security operations": {
     "explanation": "teams that watch for and respond to attacks",
     "count": 1,
-    "last_used": "2026-12-24"
+    "last_used": "2026-12-31"
   },
   "fiscal quarter": {
     "explanation": "a quarter of a company's own accounting year",
@@ -6832,7 +6832,7 @@
   "stay": {
     "explanation": "court order pausing a government action",
     "count": 1,
-    "last_used": "2026-12-25"
+    "last_used": "2026-12-31"
   },
   "Court of Appeals": {
     "explanation": "New York State's highest court",
@@ -7242,7 +7242,7 @@
   "power play": {
     "explanation": "when the other team has a player in the penalty box",
     "count": 3,
-    "last_used": "2026-12-30"
+    "last_used": "2026-12-31"
   },
   "points streak": {
     "explanation": "run of games with at least one goal or assist",
@@ -7251,8 +7251,8 @@
   },
   "Winter Classic": {
     "explanation": "the NHL's yearly outdoor game",
-    "count": 2,
-    "last_used": "2026-12-30"
+    "count": 3,
+    "last_used": "2026-12-31"
   },
   "Torah portion": {
     "explanation": "section of the Torah read each Sabbath",
@@ -7272,7 +7272,7 @@
   "empty-net goal": {
     "explanation": "a goal into a net left open when the goalie is pulled",
     "count": 3,
-    "last_used": "2026-12-30"
+    "last_used": "2026-12-31"
   },
   "diplomatic relations": {
     "explanation": "the official ties between two countries, including embassies",
@@ -7472,12 +7472,12 @@
   "prisoners of war": {
     "explanation": "soldiers captured by the enemy",
     "count": 1,
-    "last_used": "2026-12-30"
+    "last_used": "2026-12-31"
   },
   "Orthodox Christmas": {
     "explanation": "Christmas celebrated in January by Orthodox Christians",
     "count": 1,
-    "last_used": "2026-12-30"
+    "last_used": "2026-12-31"
   },
   "Operation Safe Passage": {
     "explanation": "city-federal partnership sending violent transit crimes to federal prosecutors",
@@ -7561,8 +7561,8 @@
   },
   "LVMH": {
     "explanation": "luxury group that owns Louis Vuitton and Dior",
-    "count": 1,
-    "last_used": "2026-12-30"
+    "count": 2,
+    "last_used": "2026-12-31"
   },
   "Bayeux Tapestry": {
     "explanation": "famous medieval embroidery from France",
@@ -7582,7 +7582,7 @@
   "Revolutionary Guards": {
     "explanation": "Iran's elite military force",
     "count": 1,
-    "last_used": "2026-12-30"
+    "last_used": "2026-12-31"
   },
   "NEOM": {
     "explanation": "giant new city Saudi Arabia is building",
@@ -7618,5 +7618,105 @@
     "explanation": "the failed US-backed invasion of Cuba in 1961",
     "count": 1,
     "last_used": "2026-12-30"
+  },
+  "Norwegian Law": {
+    "explanation": "lets ministers quit parliament but keep their posts",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "counter-terrorism law": {
+    "explanation": "Israel's law for prosecuting terror",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "AI accelerator": {
+    "explanation": "chip built to speed up AI work",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "inference": {
+    "explanation": "running an already-trained AI model",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "donor-advised fund": {
+    "explanation": "charity account that gives out money over time",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "self-sustaining agents": {
+    "explanation": "AI that earns money and pays its own way",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "Mehadrin": {
+    "explanation": "a strict level of kosher certification",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "Times Square Alliance": {
+    "explanation": "group that runs Times Square events",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "congestion toll": {
+    "explanation": "fee for driving into busy Manhattan",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "administration": {
+    "explanation": "bankruptcy protection run by outside managers",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "receivership": {
+    "explanation": "a company run by a court-appointed manager",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "micro-hypes": {
+    "explanation": "many small, short-lived trends",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "amyloid": {
+    "explanation": "protein that builds up in Alzheimer brains",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "OAG": {
+    "explanation": "aviation data company",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "National Capital Planning Commission": {
+    "explanation": "agency approving federal building plans in Washington",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "Senate Foreign Relations Committee": {
+    "explanation": "Senate panel overseeing foreign policy",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "kippah": {
+    "explanation": "skullcap worn by observant Jewish men",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "RIAS": {
+    "explanation": "German group tracking antisemitism",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "Central Council of Jews in Germany": {
+    "explanation": "German Jews' main umbrella group",
+    "count": 1,
+    "last_used": "2026-12-31"
+  },
+  "PFLP": {
+    "explanation": "Palestinian militant group listed as terrorist",
+    "count": 1,
+    "last_used": "2026-12-31"
   }
 }
