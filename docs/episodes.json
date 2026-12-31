@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Iran alert, Rubio's Cuba talks, a stolen AI model",
+    "summary": "Israel goes on high alert as Trump weighs new strikes on Iran; Trump says Rubio is having good talks with Cuba while Havana denies it; Israel's chief justice calls violent settlers Jewish terrorists.",
+    "url": "https://sokule4.github.io/morning-brief/audio/2026-12-31.mp3",
+    "bytes": 10804608,
+    "seconds": 1800
+  },
+  {
     "date": "2026-12-30",
     "title": "Cuba gets America's terms, Hormuz, a big prisoner swap",
     "summary": "Trump says Marco Rubio is delivering America's terms to Cuba; more ships are hit near the Strait of Hormuz; Russia and Ukraine swap seven hundred prisoners each.",
@@ -470,13 +478,5 @@
     "url": "https://sokule4.github.io/morning-brief/audio/2026-11-05.mp3",
     "bytes": 7122909,
     "seconds": 1187
-  },
-  {
-    "date": "2026-11-05-cyber",
-    "title": "Sentra's $150M bet on AI agents, Brava's seed, Axonius hires",
-    "summary": "Israel's Sentra raises a 150 million dollar Series C led by Capital One to control what AI agents can reach; Unit 8200 and Microsoft veterans raise 15 million for Brava; Axonius names a new chief revenue officer and CTO.",
-    "url": "https://sokule4.github.io/morning-brief/audio/2026-11-05-cyber.mp3",
-    "bytes": 3545805,
-    "seconds": 590
   }
 ]

@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12.31.26 · Iran alert, Rubio&#x27;s Cuba talks, a stolen AI model</title>
+      <description>Israel goes on high alert as Trump weighs new strikes on Iran; Trump says Rubio is having good talks with Cuba while Havana denies it; Israel&#x27;s chief justice calls violent settlers Jewish terrorists.</description>
+      <pubDate>Thu, 31 Dec 2026 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-31</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-12-31.mp3" length="10804608" type="audio/mpeg"/>
+      <itunes:duration>1800</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.30.26 · Cuba gets America&#x27;s terms, Hormuz, a big prisoner swap</title>
       <description>Trump says Marco Rubio is delivering America&#x27;s terms to Cuba; more ships are hit near the Strait of Hormuz; Russia and Ukraine swap seven hundred prisoners each.</description>
       <pubDate>Wed, 30 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-11-05</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-05.mp3" length="7122909" type="audio/mpeg"/>
       <itunes:duration>1187</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11.05.26 · Cyber · Sentra&#x27;s $150M bet on AI agents, Brava&#x27;s seed, Axonius hires</title>
-      <description>Israel&#x27;s Sentra raises a 150 million dollar Series C led by Capital One to control what AI agents can reach; Unit 8200 and Microsoft veterans raise 15 million for Brava; Axonius names a new chief revenue officer and CTO.</description>
-      <pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-05-cyber</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-05-cyber.mp3" length="3545805" type="audio/mpeg"/>
-      <itunes:duration>590</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
