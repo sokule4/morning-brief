@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-31",
-   "hash": "de40b7b433ca",
+   "hash": "e3fad7258646",
    "title": "Iran alert, Rubio's Cuba talks, a stolen AI model",
    "clips": {
     "bridge": {
@@ -95,226 +95,256 @@
     "s05q": {
      "sec": 37.03
     },
+    "s06m": {
+     "sec": 83.28
+    },
     "s06q": {
-     "sec": 37.42
+     "sec": 43.44
+    },
+    "s07m": {
+     "sec": 62.04
     },
     "s07q": {
-     "sec": 42.36
+     "sec": 42.34
     },
     "s08q": {
-     "sec": 35.62
-    },
-    "s09m": {
-     "sec": 77.47
+     "sec": 37.42
     },
     "s09q": {
-     "sec": 35.74
-    },
-    "s10m": {
-     "sec": 59.66
+     "sec": 42.36
     },
     "s10q": {
-     "sec": 40.46
+     "sec": 35.86
     },
     "s11m": {
-     "sec": 55.1
+     "sec": 77.47
     },
     "s11q": {
-     "sec": 36.14
+     "sec": 35.74
     },
     "s12m": {
-     "sec": 55.08
+     "sec": 50.45
     },
     "s12q": {
-     "sec": 28.58
+     "sec": 31.92
+    },
+    "s13m": {
+     "sec": 59.66
     },
     "s13q": {
-     "sec": 36.79
+     "sec": 40.46
+    },
+    "s14m": {
+     "sec": 55.1
     },
     "s14q": {
-     "sec": 43.15
+     "sec": 36.14
+    },
+    "s15m": {
+     "sec": 55.08
     },
     "s15q": {
-     "sec": 29.57
-    },
-    "s16m": {
-     "sec": 70.9
+     "sec": 28.58
     },
     "s16q": {
-     "sec": 39.72
+     "sec": 36.79
     },
     "s17q": {
-     "sec": 42.82
+     "sec": 43.15
     },
     "s18q": {
-     "sec": 49.99
+     "sec": 29.57
+    },
+    "s19m": {
+     "sec": 70.9
     },
     "s19q": {
-     "sec": 48.36
-    },
-    "s20m": {
-     "sec": 78.12
+     "sec": 39.72
     },
     "s20q": {
-     "sec": 48.89
+     "sec": 42.82
     },
     "s21q": {
-     "sec": 50.16
+     "sec": 49.99
     },
     "s22q": {
-     "sec": 45.58
+     "sec": 48.36
     },
     "s23m": {
-     "sec": 61.25
+     "sec": 78.12
     },
     "s23q": {
-     "sec": 35.38
-    },
-    "s24m": {
-     "sec": 59.62
+     "sec": 49.15
     },
     "s24q": {
-     "sec": 39.17
-    },
-    "s25m": {
-     "sec": 57.26
+     "sec": 50.16
     },
     "s25q": {
-     "sec": 35.47
+     "sec": 45.58
     },
     "s26m": {
-     "sec": 55.68
+     "sec": 61.25
     },
     "s26q": {
-     "sec": 36.55
+     "sec": 35.38
+    },
+    "s27m": {
+     "sec": 59.62
     },
     "s27q": {
-     "sec": 41.18
+     "sec": 39.17
     },
     "s28m": {
-     "sec": 55.27
+     "sec": 57.26
     },
     "s28q": {
-     "sec": 35.14
+     "sec": 35.47
     },
     "s29m": {
-     "sec": 49.85
+     "sec": 55.68
     },
     "s29q": {
-     "sec": 36.19
-    },
-    "s30m": {
-     "sec": 76.34
+     "sec": 36.55
     },
     "s30q": {
-     "sec": 32.04
+     "sec": 41.18
     },
     "s31m": {
-     "sec": 54.1
+     "sec": 55.27
     },
     "s31q": {
-     "sec": 34.27
+     "sec": 35.14
     },
     "s32m": {
-     "sec": 47.47
+     "sec": 49.85
     },
     "s32q": {
-     "sec": 31.46
+     "sec": 36.19
     },
     "s33m": {
-     "sec": 45.65
+     "sec": 76.34
     },
     "s33q": {
-     "sec": 33.0
+     "sec": 32.04
     },
     "s34m": {
-     "sec": 71.74
+     "sec": 54.1
     },
     "s34q": {
-     "sec": 32.59
+     "sec": 34.27
     },
     "s35m": {
-     "sec": 59.74
+     "sec": 47.47
     },
     "s35q": {
-     "sec": 31.27
+     "sec": 31.56
+    },
+    "s36m": {
+     "sec": 45.65
     },
     "s36q": {
-     "sec": 37.3
+     "sec": 33.0
     },
     "s37m": {
-     "sec": 51.48
+     "sec": 71.74
     },
     "s37q": {
-     "sec": 32.5
+     "sec": 32.59
     },
     "s38m": {
-     "sec": 49.42
+     "sec": 59.74
     },
     "s38q": {
-     "sec": 32.26
-    },
-    "s39m": {
-     "sec": 63.79
+     "sec": 31.27
     },
     "s39q": {
-     "sec": 32.02
+     "sec": 37.3
     },
     "s40m": {
-     "sec": 69.98
+     "sec": 51.48
     },
     "s40q": {
-     "sec": 38.62
+     "sec": 32.5
     },
     "s41m": {
-     "sec": 54.74
+     "sec": 49.42
     },
     "s41q": {
-     "sec": 39.19
+     "sec": 32.26
     },
     "s42m": {
-     "sec": 65.47
+     "sec": 63.79
     },
     "s42q": {
-     "sec": 34.63
+     "sec": 32.02
     },
     "s43m": {
-     "sec": 55.54
+     "sec": 69.98
     },
     "s43q": {
-     "sec": 26.78
+     "sec": 38.62
+    },
+    "s44m": {
+     "sec": 54.74
     },
     "s44q": {
-     "sec": 38.4
+     "sec": 39.19
     },
     "s45m": {
-     "sec": 66.29
+     "sec": 65.47
     },
     "s45q": {
-     "sec": 38.33
+     "sec": 34.63
+    },
+    "s46m": {
+     "sec": 55.54
     },
     "s46q": {
-     "sec": 47.66
+     "sec": 26.78
     },
     "s47m": {
-     "sec": 68.52
+     "sec": 68.18
     },
     "s47q": {
-     "sec": 31.99
+     "sec": 33.86
     },
     "s48q": {
-     "sec": 45.22
+     "sec": 38.4
+    },
+    "s49m": {
+     "sec": 66.19
     },
     "s49q": {
-     "sec": 40.2
+     "sec": 38.33
     },
     "s50q": {
-     "sec": 41.78
+     "sec": 47.66
     },
     "s51m": {
-     "sec": 81.91
+     "sec": 68.54
     },
     "s51q": {
+     "sec": 31.99
+    },
+    "s52m": {
+     "sec": 49.18
+    },
+    "s52q": {
+     "sec": 34.22
+    },
+    "s53q": {
+     "sec": 45.22
+    },
+    "s54q": {
+     "sec": 40.2
+    },
+    "s55q": {
+     "sec": 41.78
+    },
+    "s56m": {
+     "sec": 81.91
+    },
+    "s56q": {
      "sec": 37.73
     }
    },
@@ -356,7 +386,7 @@
     {
      "id": "s04",
      "topic": "israel",
-     "rank": 19,
+     "rank": 21,
      "title": "President Herzog promises \"zero tolerance\" for racism after attacks on Arabs",
      "tags": [
       "israeli politics"
@@ -367,7 +397,7 @@
     {
      "id": "s05",
      "topic": "israel",
-     "rank": 12,
+     "rank": 14,
      "title": "Eisenkot denies agreeing to pull troops out of Syria",
      "tags": [
       "israeli politics"
@@ -378,66 +408,70 @@
     {
      "id": "s06",
      "topic": "israel",
-     "rank": 23,
-     "title": "Fewer tourists came to Israel this year, and the government plans hotel grants",
-     "tags": [],
+     "rank": 11,
+     "title": "Military police question three Gaza commanders over human shields",
+     "tags": [
+      "israeli politics"
+     ],
      "q": "s06q",
-     "m": null
+     "m": "s06m"
     },
     {
      "id": "s07",
      "topic": "israel",
-     "rank": 27,
-     "title": "A Palestinian-American detained by Israel draws pressure from Washington",
+     "rank": 22,
+     "title": "Israel sets up a \"crime cabinet\" as Arab murders near a record",
      "tags": [
-      "us politics"
+      "israeli politics"
      ],
      "q": "s07q",
-     "m": null
+     "m": "s07m"
     },
     {
      "id": "s08",
      "topic": "israel",
-     "rank": 34,
-     "title": "A minister leaves the Knesset so a former security adviser can join",
+     "rank": 27,
+     "title": "Fewer tourists came to Israel this year, and the government plans hotel grants",
      "tags": [],
      "q": "s08q",
      "m": null
     },
     {
      "id": "s09",
+     "topic": "israel",
+     "rank": 31,
+     "title": "A Palestinian-American detained by Israel draws pressure from Washington",
+     "tags": [
+      "us politics"
+     ],
+     "q": "s09q",
+     "m": null
+    },
+    {
+     "id": "s10",
+     "topic": "israel",
+     "rank": 38,
+     "title": "A minister leaves the Knesset so a former security adviser can join",
+     "tags": [],
+     "q": "s10q",
+     "m": null
+    },
+    {
+     "id": "s11",
      "topic": "world",
      "rank": 2,
      "title": "Update: Trump says Rubio is having \"extremely good talks\" with Cuba",
      "tags": [
       "us politics"
      ],
-     "q": "s09q",
-     "m": "s09m"
-    },
-    {
-     "id": "s10",
-     "topic": "world",
-     "rank": 4,
-     "title": "Russia and Ukraine begin a New Year truce after a night of heavy attacks",
-     "tags": [],
-     "q": "s10q",
-     "m": "s10m"
-    },
-    {
-     "id": "s11",
-     "topic": "world",
-     "rank": 8,
-     "title": "Yemen's Houthis say they attacked four sites across Saudi Arabia",
-     "tags": [],
      "q": "s11q",
      "m": "s11m"
     },
     {
      "id": "s12",
      "topic": "world",
-     "rank": 13,
-     "title": "Turkey says its Russian air defense system has left the country",
+     "rank": 8,
+     "title": "Update: Iran says seven tankers caught fire after hitting mines near Hormuz",
      "tags": [],
      "q": "s12q",
      "m": "s12m"
@@ -445,53 +479,53 @@
     {
      "id": "s13",
      "topic": "world",
-     "rank": 22,
-     "title": "Iran blames Israel for killing the reported head of its chemical weapons program",
+     "rank": 4,
+     "title": "Russia and Ukraine begin a New Year truce after a night of heavy attacks",
      "tags": [],
      "q": "s13q",
-     "m": null
+     "m": "s13m"
     },
     {
      "id": "s14",
      "topic": "world",
-     "rank": 29,
-     "title": "Greece's prime minister attacks the trial over Israeli-made spyware",
+     "rank": 9,
+     "title": "Yemen's Houthis say they attacked four sites across Saudi Arabia",
      "tags": [],
      "q": "s14q",
-     "m": null
+     "m": "s14m"
     },
     {
      "id": "s15",
      "topic": "world",
-     "rank": 35,
-     "title": "Kim Jong Un says North Korea is open to ties with the US, on one condition",
+     "rank": 15,
+     "title": "Turkey says its Russian air defense system has left the country",
      "tags": [],
      "q": "s15q",
-     "m": null
+     "m": "s15m"
     },
     {
      "id": "s16",
-     "topic": "newyork",
-     "rank": 11,
-     "title": "Update: A million people and new drone powers for Times Square tonight",
+     "topic": "world",
+     "rank": 26,
+     "title": "Iran blames Israel for killing the reported head of its chemical weapons program",
      "tags": [],
      "q": "s16q",
-     "m": "s16m"
+     "m": null
     },
     {
      "id": "s17",
-     "topic": "newyork",
-     "rank": 37,
-     "title": "The 2027 Times Square ball is the biggest ever",
+     "topic": "world",
+     "rank": 33,
+     "title": "Greece's prime minister attacks the trial over Israeli-made spyware",
      "tags": [],
      "q": "s17q",
      "m": null
     },
     {
      "id": "s18",
-     "topic": "newyork",
-     "rank": 25,
-     "title": "Two men accused of attacking Jews in Manhattan point to mental illness in court",
+     "topic": "world",
+     "rank": 39,
+     "title": "Kim Jong Un says North Korea is open to ties with the US, on one condition",
      "tags": [],
      "q": "s18q",
      "m": null
@@ -499,75 +533,75 @@
     {
      "id": "s19",
      "topic": "newyork",
-     "rank": 31,
-     "title": "Hochul hints she paused the congestion toll to win House seats",
-     "tags": [
-      "us politics"
-     ],
+     "rank": 13,
+     "title": "Update: A million people and new drone powers for Times Square tonight",
+     "tags": [],
      "q": "s19q",
-     "m": null
+     "m": "s19m"
     },
     {
      "id": "s20",
-     "topic": "jewish",
-     "rank": 14,
-     "title": "Germany's Jews debate whether it is time to leave",
+     "topic": "newyork",
+     "rank": 41,
+     "title": "The 2027 Times Square ball is the biggest ever",
      "tags": [],
      "q": "s20q",
-     "m": "s20m"
+     "m": null
     },
     {
      "id": "s21",
-     "topic": "jewish",
-     "rank": 28,
-     "title": "Texas official tells the state to stop buying Israel Bonds",
-     "tags": [
-      "us politics"
-     ],
+     "topic": "newyork",
+     "rank": 29,
+     "title": "Two men accused of attacking Jews in Manhattan point to mental illness in court",
+     "tags": [],
      "q": "s21q",
      "m": null
     },
     {
      "id": "s22",
-     "topic": "jewish",
-     "rank": 42,
-     "title": "The first Jewish word of the year is Yiddish for freckles",
-     "tags": [],
+     "topic": "newyork",
+     "rank": 35,
+     "title": "Hochul hints she paused the congestion toll to win House seats",
+     "tags": [
+      "us politics"
+     ],
      "q": "s22q",
      "m": null
     },
     {
      "id": "s23",
-     "topic": "tech",
-     "rank": 7,
-     "title": "Google says a hacker stole the code of two Gemini AI models",
+     "topic": "jewish",
+     "rank": 16,
+     "title": "Germany's Jews debate whether it is time to leave",
      "tags": [],
      "q": "s23q",
      "m": "s23m"
     },
     {
      "id": "s24",
-     "topic": "tech",
-     "rank": 10,
-     "title": "Intel is building an AI chip for running agents in Israel",
-     "tags": [],
+     "topic": "jewish",
+     "rank": 32,
+     "title": "Texas official tells the state to stop buying Israel Bonds",
+     "tags": [
+      "us politics"
+     ],
      "q": "s24q",
-     "m": "s24m"
+     "m": null
     },
     {
      "id": "s25",
-     "topic": "tech",
-     "rank": 20,
-     "title": "Microsoft's AI chief: agents that earn their own money should be banned",
+     "topic": "jewish",
+     "rank": 46,
+     "title": "The first Jewish word of the year is Yiddish for freckles",
      "tags": [],
      "q": "s25q",
-     "m": "s25m"
+     "m": null
     },
     {
      "id": "s26",
      "topic": "tech",
-     "rank": 33,
-     "title": "Israel builds a testing lab for AI data centers near Sderot",
+     "rank": 7,
+     "title": "Google says a hacker stole the code of two Gemini AI models",
      "tags": [],
      "q": "s26q",
      "m": "s26m"
@@ -575,53 +609,53 @@
     {
      "id": "s27",
      "topic": "tech",
-     "rank": 43,
-     "title": "Jensen Huang gives away 126 million dollars in Nvidia shares",
+     "rank": 12,
+     "title": "Intel is building an AI chip for running agents in Israel",
      "tags": [],
      "q": "s27q",
-     "m": null
+     "m": "s27m"
     },
     {
      "id": "s28",
-     "topic": "business",
-     "rank": 18,
-     "title": "The Wiz founders who bought McDonald's Israel are spending 30 million dollars to change it",
+     "topic": "tech",
+     "rank": 23,
+     "title": "Microsoft's AI chief: agents that earn their own money should be banned",
      "tags": [],
      "q": "s28q",
      "m": "s28m"
     },
     {
      "id": "s29",
-     "topic": "business",
-     "rank": 32,
-     "title": "Wix's two CEOs get 19 million dollars a year in stock, tied to growth",
+     "topic": "tech",
+     "rank": 37,
+     "title": "Israel builds a testing lab for AI data centers near Sderot",
      "tags": [],
      "q": "s29q",
      "m": "s29m"
     },
     {
      "id": "s30",
-     "topic": "entertainment",
-     "rank": 16,
-     "title": "\"Avengers: Doomsday\" nears 700 million at home as \"Dune\" passes 400 million",
+     "topic": "tech",
+     "rank": 47,
+     "title": "Jensen Huang gives away 126 million dollars in Nvidia shares",
      "tags": [],
      "q": "s30q",
-     "m": "s30m"
+     "m": null
     },
     {
      "id": "s31",
-     "topic": "entertainment",
-     "rank": 21,
-     "title": "Country star Zach Bryan and his wife are expecting their first baby",
+     "topic": "business",
+     "rank": 20,
+     "title": "The Wiz founders who bought McDonald's Israel are spending 30 million dollars to change it",
      "tags": [],
      "q": "s31q",
      "m": "s31m"
     },
     {
      "id": "s32",
-     "topic": "entertainment",
-     "rank": 30,
-     "title": "New Year's Rockin' Eve streams on Disney+ for the first time",
+     "topic": "business",
+     "rank": 36,
+     "title": "Wix's two CEOs get 19 million dollars a year in stock, tied to growth",
      "tags": [],
      "q": "s32q",
      "m": "s32m"
@@ -629,89 +663,89 @@
     {
      "id": "s33",
      "topic": "entertainment",
-     "rank": 41,
-     "title": "Storm forces the Rose Parade off New Year's Day for the first time",
+     "rank": 18,
+     "title": "\"Avengers: Doomsday\" nears 700 million at home as \"Dune\" passes 400 million",
      "tags": [],
      "q": "s33q",
      "m": "s33m"
     },
     {
      "id": "s34",
-     "topic": "fashion",
-     "rank": 26,
-     "title": "Australia's fashion retail year: big names collapse, from David Jones to Cue",
+     "topic": "entertainment",
+     "rank": 24,
+     "title": "Country star Zach Bryan and his wife are expecting their first baby",
      "tags": [],
      "q": "s34q",
      "m": "s34m"
     },
     {
      "id": "s35",
-     "topic": "fashion",
-     "rank": 36,
-     "title": "Sneakers in twenty twenty-six: lots of small hypes, no big moment",
+     "topic": "entertainment",
+     "rank": 34,
+     "title": "New Year's Rockin' Eve streams on Disney+ for the first time",
      "tags": [],
      "q": "s35q",
      "m": "s35m"
     },
     {
      "id": "s36",
-     "topic": "fashion",
-     "rank": 44,
-     "title": "Zara's owner overtakes LVMH as fashion's most valuable company",
+     "topic": "entertainment",
+     "rank": 45,
+     "title": "Storm forces the Rose Parade off New Year's Day for the first time",
      "tags": [],
      "q": "s36q",
-     "m": null
+     "m": "s36m"
     },
     {
      "id": "s37",
-     "topic": "art",
-     "rank": 38,
-     "title": "Colombian painter David Manzur dies at ninety-seven",
+     "topic": "fashion",
+     "rank": 30,
+     "title": "Australia's fashion retail year: big names collapse, from David Jones to Cue",
      "tags": [],
      "q": "s37q",
      "m": "s37m"
     },
     {
      "id": "s38",
-     "topic": "travel",
-     "rank": 39,
-     "title": "Twenty twenty-six set a new record for the busiest day in the sky",
+     "topic": "fashion",
+     "rank": 40,
+     "title": "Sneakers in twenty twenty-six: lots of small hypes, no big moment",
      "tags": [],
      "q": "s38q",
      "m": "s38m"
     },
     {
      "id": "s39",
-     "topic": "wellness",
-     "rank": 40,
-     "title": "An Alzheimer's blood test gets it right more than ninety percent of the time",
+     "topic": "fashion",
+     "rank": 48,
+     "title": "Zara's owner overtakes LVMH as fashion's most valuable company",
      "tags": [],
      "q": "s39q",
-     "m": "s39m"
+     "m": null
     },
     {
      "id": "s40",
-     "topic": "cyber",
-     "rank": 5,
-     "title": "Proofpoint completes its 6.3 billion dollar purchase of Varonis",
+     "topic": "art",
+     "rank": 42,
+     "title": "Colombian painter David Manzur dies at ninety-seven",
      "tags": [],
      "q": "s40q",
      "m": "s40m"
     },
     {
      "id": "s41",
-     "topic": "cyber",
-     "rank": 17,
-     "title": "Toronto's NoxBastion raises 3.5 million dollars for AI security guards for small businesses",
+     "topic": "travel",
+     "rank": 43,
+     "title": "Twenty twenty-six set a new record for the busiest day in the sky",
      "tags": [],
      "q": "s41q",
      "m": "s41m"
     },
     {
      "id": "s42",
-     "topic": "cyber",
-     "rank": 9,
-     "title": "Founders leave Palo Alto Networks months after selling it their startup",
+     "topic": "wellness",
+     "rank": 44,
+     "title": "An Alzheimer's blood test gets it right more than ninety percent of the time",
      "tags": [],
      "q": "s42q",
      "m": "s42m"
@@ -719,8 +753,8 @@
     {
      "id": "s43",
      "topic": "cyber",
-     "rank": 15,
-     "title": "Proofpoint's pitch for Varonis: one place to watch people and AI agents",
+     "rank": 5,
+     "title": "Proofpoint completes its 6.3 billion dollar purchase of Varonis",
      "tags": [],
      "q": "s43q",
      "m": "s43m"
@@ -728,76 +762,121 @@
     {
      "id": "s44",
      "topic": "cyber",
-     "rank": 24,
-     "title": "Cyber companies to watch: Proofpoint, NoxBastion and Palo Alto Networks",
+     "rank": 19,
+     "title": "Toronto's NoxBastion raises 3.5 million dollars for AI security guards for small businesses",
      "tags": [],
      "q": "s44q",
-     "m": null
+     "m": "s44m"
     },
     {
      "id": "s45",
-     "topic": "uspolitics",
-     "rank": 45,
-     "title": "Trump's Washington golf course plan faces a New Year's Eve race",
+     "topic": "cyber",
+     "rank": 10,
+     "title": "Founders leave Palo Alto Networks months after selling it their startup",
      "tags": [],
      "q": "s45q",
      "m": "s45m"
     },
     {
      "id": "s46",
-     "topic": "uspolitics",
-     "rank": 46,
-     "title": "Schumer leaves Gaza war critics off a key Senate committee",
+     "topic": "cyber",
+     "rank": 17,
+     "title": "Proofpoint's pitch for Varonis: one place to watch people and AI agents",
      "tags": [],
      "q": "s46q",
-     "m": null
+     "m": "s46m"
     },
     {
      "id": "s47",
-     "topic": "nhl",
-     "rank": 47,
-     "title": "The Rangers rest up before hosting Columbus on Sunday",
+     "topic": "cyber",
+     "rank": 25,
+     "title": "Palo Alto Networks' value more than triples after a year of buying startups",
      "tags": [],
      "q": "s47q",
      "m": "s47m"
     },
     {
      "id": "s48",
-     "topic": "nhl",
-     "rank": 48,
-     "title": "Dubois scores twice as the Capitals rally past the Islanders",
+     "topic": "cyber",
+     "rank": 28,
+     "title": "Cyber companies to watch: Proofpoint, NoxBastion and Palo Alto Networks",
      "tags": [],
      "q": "s48q",
      "m": null
     },
     {
      "id": "s49",
-     "topic": "nhl",
+     "topic": "uspolitics",
      "rank": 49,
-     "title": "Tkachuk wins it in a six-round shootout for the Panthers",
+     "title": "Trump's Washington golf course plan faces a New Year's Eve race",
      "tags": [],
      "q": "s49q",
-     "m": null
+     "m": "s49m"
     },
     {
      "id": "s50",
-     "topic": "nhl",
+     "topic": "uspolitics",
      "rank": 50,
-     "title": "Colorado and Utah meet outdoors at the Winter Classic today",
+     "title": "Schumer leaves Gaza war critics off a key Senate committee",
      "tags": [],
      "q": "s50q",
      "m": null
     },
     {
      "id": "s51",
-     "topic": "judaism",
+     "topic": "nhl",
      "rank": 51,
+     "title": "The Rangers rest up before hosting Columbus on Sunday",
+     "tags": [],
+     "q": "s51q",
+     "m": "s51m"
+    },
+    {
+     "id": "s52",
+     "topic": "nhl",
+     "rank": 52,
+     "title": "Former Ranger Artemi Panarin reaches one thousand career points",
+     "tags": [],
+     "q": "s52q",
+     "m": "s52m"
+    },
+    {
+     "id": "s53",
+     "topic": "nhl",
+     "rank": 53,
+     "title": "Dubois scores twice as the Capitals rally past the Islanders",
+     "tags": [],
+     "q": "s53q",
+     "m": null
+    },
+    {
+     "id": "s54",
+     "topic": "nhl",
+     "rank": 54,
+     "title": "Tkachuk wins it in a six-round shootout for the Panthers",
+     "tags": [],
+     "q": "s54q",
+     "m": null
+    },
+    {
+     "id": "s55",
+     "topic": "nhl",
+     "rank": 55,
+     "title": "Colorado and Utah meet outdoors at the Winter Classic today",
+     "tags": [],
+     "q": "s55q",
+     "m": null
+    },
+    {
+     "id": "s56",
+     "topic": "judaism",
+     "rank": 56,
      "title": "Should Jews mark the civil New Year? What the rabbis have said",
      "tags": [
       "judaism"
      ],
-     "q": "s51q",
-     "m": "s51m"
+     "q": "s56q",
+     "m": "s56m"
     }
    ]
   },
