@@ -71,8 +71,8 @@
   },
   "AI agents": {
     "explanation": "AI tools that take actions on their own",
-    "count": 11,
-    "last_used": "2026-12-31"
+    "count": 12,
+    "last_used": "2027-01-01"
   },
   "Series C": {
     "explanation": "a company's third big funding round",
@@ -126,8 +126,8 @@
   },
   "Strait of Hormuz": {
     "explanation": "narrow Gulf waterway a fifth of world oil passes",
-    "count": 12,
-    "last_used": "2026-12-31"
+    "count": 13,
+    "last_used": "2027-01-01"
   },
   "midterms": {
     "explanation": "US congressional elections halfway through a president's term",
@@ -276,8 +276,8 @@
   },
   "unicorn": {
     "explanation": "startup worth over a billion dollars",
-    "count": 7,
-    "last_used": "2026-12-20"
+    "count": 8,
+    "last_used": "2027-01-01"
   },
   "showrunner": {
     "explanation": "the person who runs a TV series",
@@ -646,8 +646,8 @@
   },
   "Brent crude": {
     "explanation": "the global oil price benchmark",
-    "count": 8,
-    "last_used": "2026-12-30"
+    "count": 9,
+    "last_used": "2027-01-01"
   },
   "Revolutionary Guard": {
     "explanation": "Iran's elite military force",
@@ -726,8 +726,8 @@
   },
   "seed round": {
     "explanation": "a startup's very first funding",
-    "count": 8,
-    "last_used": "2026-12-31"
+    "count": 9,
+    "last_used": "2027-01-01"
   },
   "zero trust": {
     "explanation": "nobody gets more network access than needed",
@@ -876,8 +876,8 @@
   },
   "tokens": {
     "explanation": "small chunks of text AI reads and writes",
-    "count": 4,
-    "last_used": "2026-12-31"
+    "count": 5,
+    "last_used": "2027-01-01"
   },
   "stealth": {
     "explanation": "startup operating secretly before announcing itself",
@@ -1186,8 +1186,8 @@
   },
   "franchise": {
     "explanation": "the right to run a brand locally",
-    "count": 3,
-    "last_used": "2026-12-31"
+    "count": 4,
+    "last_used": "2027-01-01"
   },
   "family office": {
     "explanation": "private firm managing one family's fortune",
@@ -3251,8 +3251,8 @@
   },
   "GPU": {
     "explanation": "chips that train and run AI",
-    "count": 3,
-    "last_used": "2026-12-31"
+    "count": 4,
+    "last_used": "2027-01-01"
   },
   "foundation model": {
     "explanation": "big general-purpose AI model",
@@ -3376,8 +3376,8 @@
   },
   "Rosh Chodesh": {
     "explanation": "the start of a Hebrew month",
-    "count": 1,
-    "last_used": "2026-11-11"
+    "count": 2,
+    "last_used": "2027-01-01"
   },
   "guardian agent": {
     "explanation": "an AI agent that polices another AI agent",
@@ -5611,8 +5611,8 @@
   },
   "Settlement Administration": {
     "explanation": "office giving Smotrich control over West Bank civilian life",
-    "count": 1,
-    "last_used": "2026-12-10"
+    "count": 2,
+    "last_used": "2027-01-01"
   },
   "Israel Bar Association": {
     "explanation": "the lawyers' professional body",
@@ -7256,8 +7256,8 @@
   },
   "Torah portion": {
     "explanation": "section of the Torah read each Sabbath",
-    "count": 2,
-    "last_used": "2026-12-30"
+    "count": 3,
+    "last_used": "2027-01-01"
   },
   "civil disobedience": {
     "explanation": "openly refusing to obey a law you believe is immoral",
@@ -7621,8 +7621,8 @@
   },
   "Norwegian Law": {
     "explanation": "lets ministers quit parliament but keep their posts",
-    "count": 1,
-    "last_used": "2026-12-31"
+    "count": 2,
+    "last_used": "2027-01-01"
   },
   "counter-terrorism law": {
     "explanation": "Israel's law for prosecuting terror",
@@ -7636,8 +7636,8 @@
   },
   "inference": {
     "explanation": "running an already-trained AI model",
-    "count": 1,
-    "last_used": "2026-12-31"
+    "count": 2,
+    "last_used": "2027-01-01"
   },
   "donor-advised fund": {
     "explanation": "charity account that gives out money over time",
@@ -7768,5 +7768,110 @@
     "explanation": "unanchored sea mines that float into ships",
     "count": 1,
     "last_used": "2026-12-31"
+  },
+  "Home Front Command": {
+    "explanation": "army unit that protects civilians in wartime",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "Iron Dome": {
+    "explanation": "Israel's system for shooting down short-range rockets",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "annexation": {
+    "explanation": "a country making occupied land formally its own",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "Blue Line": {
+    "explanation": "the UN-drawn border between Israel and Lebanon",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "habeas petition": {
+    "explanation": "legal challenge asking a judge if detention is lawful",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "neocloud": {
+    "explanation": "newer companies that rent out AI computing power",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "muse": {
+    "explanation": "the star who represents a fashion house",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "placement florals": {
+    "explanation": "flowers used as a single bold print or embroidery",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "prediction market": {
+    "explanation": "site where people bet on real-world events",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "watt-hours": {
+    "explanation": "a measure of battery size",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "IATA": {
+    "explanation": "the global airline industry group",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "point product": {
+    "explanation": "a tool that solves one narrow problem",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "Series H": {
+    "explanation": "a very late-stage funding round",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "nurture campaign": {
+    "explanation": "a slow series of marketing follow-ups",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "RSAC": {
+    "explanation": "the cybersecurity industry's largest conference",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "tabled": {
+    "explanation": "set aside without a vote on the merits",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "Shabbat Mevarchim": {
+    "explanation": "Shabbat before a new Hebrew month, when it is blessed",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "Tu BiShvat": {
+    "explanation": "the New Year for Trees",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "mikveh": {
+    "explanation": "a Jewish ritual bath",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "ceasefire": {
+    "explanation": "a pause in fighting",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "shorthanded": {
+    "explanation": "scoring while your team has a player in the penalty box",
+    "count": 1,
+    "last_used": "2027-01-01"
   }
 }
