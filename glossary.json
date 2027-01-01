@@ -4351,8 +4351,8 @@
   },
   "lethal autonomous weapons": {
     "explanation": "weapons that choose targets without a human",
-    "count": 1,
-    "last_used": "2026-11-22"
+    "count": 2,
+    "last_used": "2027-01-01"
   },
   "ZOA": {
     "explanation": "Zionist Organization of America, right-wing pro-Israel group",
@@ -7866,11 +7866,31 @@
   },
   "ceasefire": {
     "explanation": "a pause in fighting",
-    "count": 1,
+    "count": 2,
     "last_used": "2027-01-01"
   },
   "shorthanded": {
     "explanation": "scoring while your team has a player in the penalty box",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "homily": {
+    "explanation": "the sermon given during Mass",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "demilitarized": {
+    "explanation": "cleared of weapons and armed groups",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "regulation": {
+    "explanation": "the normal sixty minutes of a hockey game",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "home-and-home": {
+    "explanation": "two games in a row, one in each team's building",
     "count": 1,
     "last_used": "2027-01-01"
   }
