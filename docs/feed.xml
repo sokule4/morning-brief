@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>01.01.27 · A new year on edge: Iran, Cuba and a nervous Home Front</title>
+      <description>Trump says he hasn&#x27;t decided on new strikes on Iran, Cuba puts troops on its streets as Washington threatens overwhelming force, and Israel&#x27;s Home Front Command prepares for a possible chemical attack.</description>
+      <pubDate>Fri, 01 Jan 2027 05:01:00 +0000</pubDate>
+      <guid isPermaLink="false">2027-01-01</guid>
+      <enclosure url="https://sokule4.github.io/morning-brief/audio/2027-01-01.mp3" length="10803312" type="audio/mpeg"/>
+      <itunes:duration>1800</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12.31.26 · Iran alert, Rubio&#x27;s Cuba talks, a stolen AI model</title>
       <description>Israel goes on high alert as Trump weighs new strikes on Iran; Trump says Rubio is having good talks with Cuba while Havana denies it; Israel&#x27;s chief justice calls violent settlers Jewish terrorists.</description>
       <pubDate>Thu, 31 Dec 2026 05:01:00 +0000</pubDate>
@@ -538,15 +547,6 @@
       <guid isPermaLink="false">2026-11-06-cyber</guid>
       <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-06-cyber.mp3" length="3450909" type="audio/mpeg"/>
       <itunes:duration>575</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11.05.26 · Herzog&#x27;s final round, a Senate flip, Trump&#x27;s &quot;heavy hit</title>
-      <description>Herzog finishes coalition consultations today with Eisenkot climbing toward 61 as the Arab parties back him; Democrats win the Senate and JD Vance blames the Iran war and Israel; Trump talks of a &quot;heavy hit&quot; on Iran as Qatar pushes a three-day peace plan.</description>
-      <pubDate>Thu, 05 Nov 2026 05:01:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-05</guid>
-      <enclosure url="https://sokule4.github.io/morning-brief/audio/2026-11-05.mp3" length="7122909" type="audio/mpeg"/>
-      <itunes:duration>1187</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

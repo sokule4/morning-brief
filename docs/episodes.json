@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "A new year on edge: Iran, Cuba and a nervous Home Front",
+    "summary": "Trump says he hasn't decided on new strikes on Iran, Cuba puts troops on its streets as Washington threatens overwhelming force, and Israel's Home Front Command prepares for a possible chemical attack.",
+    "url": "https://sokule4.github.io/morning-brief/audio/2027-01-01.mp3",
+    "bytes": 10803312,
+    "seconds": 1800
+  },
+  {
     "date": "2026-12-31",
     "title": "Iran alert, Rubio's Cuba talks, a stolen AI model",
     "summary": "Israel goes on high alert as Trump weighs new strikes on Iran; Trump says Rubio is having good talks with Cuba while Havana denies it; Israel's chief justice calls violent settlers Jewish terrorists.",
@@ -470,13 +478,5 @@
     "url": "https://sokule4.github.io/morning-brief/audio/2026-11-06-cyber.mp3",
     "bytes": 3450909,
     "seconds": 575
-  },
-  {
-    "date": "2026-11-05",
-    "title": "Herzog's final round, a Senate flip, Trump's \"heavy hit",
-    "summary": "Herzog finishes coalition consultations today with Eisenkot climbing toward 61 as the Arab parties back him; Democrats win the Senate and JD Vance blames the Iran war and Israel; Trump talks of a \"heavy hit\" on Iran as Qatar pushes a three-day peace plan.",
-    "url": "https://sokule4.github.io/morning-brief/audio/2026-11-05.mp3",
-    "bytes": 7122909,
-    "seconds": 1187
   }
 ]
