@@ -7893,5 +7893,15 @@
     "explanation": "two games in a row, one in each team's building",
     "count": 1,
     "last_used": "2027-01-01"
+  },
+  "Shabbat": {
+    "explanation": "the Jewish day of rest",
+    "count": 1,
+    "last_used": "2027-01-01"
+  },
+  "House Oversight Committee": {
+    "explanation": "main House committee that investigates the government",
+    "count": 1,
+    "last_used": "2027-01-01"
   }
 }
