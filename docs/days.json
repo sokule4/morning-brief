@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2027-01-01",
-   "hash": "e434b6a7c475",
+   "hash": "6202e0a6fb1c",
    "title": "A new year on edge: Iran, Cuba and a nervous Home Front",
    "clips": {
     "bridge": {
@@ -93,237 +93,264 @@
      "sec": 29.64
     },
     "s05m": {
-     "sec": 69.7
+     "sec": 77.02
     },
     "s05q": {
-     "sec": 35.71
+     "sec": 44.3
     },
     "s06m": {
-     "sec": 45.12
+     "sec": 69.7
     },
     "s06q": {
-     "sec": 28.25
-    },
-    "s07m": {
-     "sec": 56.14
-    },
-    "s07q": {
-     "sec": 30.62
-    },
-    "s08q": {
-     "sec": 31.56
-    },
-    "s09m": {
-     "sec": 82.58
-    },
-    "s09q": {
-     "sec": 32.09
-    },
-    "s10m": {
-     "sec": 80.88
-    },
-    "s10q": {
-     "sec": 28.49
-    },
-    "s11m": {
-     "sec": 80.42
-    },
-    "s11q": {
-     "sec": 30.67
-    },
-    "s12m": {
-     "sec": 53.33
-    },
-    "s12q": {
-     "sec": 28.27
-    },
-    "s13m": {
-     "sec": 42.17
-    },
-    "s13q": {
-     "sec": 35.83
-    },
-    "s14q": {
-     "sec": 22.8
-    },
-    "s15m": {
-     "sec": 51.24
-    },
-    "s15q": {
-     "sec": 26.26
-    },
-    "s16m": {
-     "sec": 30.02
-    },
-    "s16q": {
-     "sec": 20.95
-    },
-    "s17m": {
-     "sec": 59.42
-    },
-    "s17q": {
-     "sec": 33.02
-    },
-    "s18m": {
-     "sec": 50.45
-    },
-    "s18q": {
-     "sec": 32.5
-    },
-    "s19m": {
-     "sec": 43.27
-    },
-    "s19q": {
-     "sec": 23.86
-    },
-    "s20m": {
-     "sec": 34.73
-    },
-    "s20q": {
-     "sec": 24.91
-    },
-    "s21m": {
-     "sec": 24.79
-    },
-    "s21q": {
-     "sec": 38.62
-    },
-    "s22m": {
-     "sec": 46.13
-    },
-    "s22q": {
-     "sec": 29.74
-    },
-    "s23m": {
-     "sec": 52.75
-    },
-    "s23q": {
-     "sec": 23.78
-    },
-    "s24m": {
-     "sec": 34.1
-    },
-    "s24q": {
-     "sec": 23.74
-    },
-    "s25q": {
-     "sec": 26.76
-    },
-    "s26m": {
-     "sec": 68.93
-    },
-    "s26q": {
-     "sec": 28.18
-    },
-    "s27m": {
-     "sec": 19.54
-    },
-    "s27q": {
-     "sec": 31.34
-    },
-    "s28m": {
-     "sec": 47.09
-    },
-    "s28q": {
-     "sec": 24.62
-    },
-    "s29m": {
-     "sec": 28.63
-    },
-    "s29q": {
-     "sec": 25.49
-    },
-    "s30q": {
-     "sec": 26.3
-    },
-    "s31m": {
-     "sec": 34.92
-    },
-    "s31q": {
-     "sec": 25.8
-    },
-    "s32m": {
-     "sec": 46.3
-    },
-    "s32q": {
-     "sec": 24.46
-    },
-    "s33q": {
-     "sec": 31.7
-    },
-    "s34m": {
-     "sec": 32.9
-    },
-    "s34q": {
-     "sec": 30.34
-    },
-    "s35m": {
-     "sec": 48.1
-    },
-    "s35q": {
-     "sec": 27.41
-    },
-    "s36q": {
-     "sec": 33.02
-    },
-    "s37q": {
-     "sec": 35.26
-    },
-    "s38m": {
-     "sec": 68.9
-    },
-    "s38q": {
-     "sec": 32.14
-    },
-    "s39m": {
-     "sec": 66.05
-    },
-    "s39q": {
-     "sec": 28.27
-    },
-    "s40m": {
-     "sec": 47.62
-    },
-    "s40q": {
-     "sec": 33.62
-    },
-    "s41q": {
-     "sec": 36.31
-    },
-    "s42m": {
-     "sec": 37.03
-    },
-    "s42q": {
      "sec": 35.71
     },
+    "s07m": {
+     "sec": 45.12
+    },
+    "s07q": {
+     "sec": 28.25
+    },
+    "s08m": {
+     "sec": 56.14
+    },
+    "s08q": {
+     "sec": 30.62
+    },
+    "s09q": {
+     "sec": 31.56
+    },
+    "s10m": {
+     "sec": 82.58
+    },
+    "s10q": {
+     "sec": 32.09
+    },
+    "s11m": {
+     "sec": 80.88
+    },
+    "s11q": {
+     "sec": 28.49
+    },
+    "s12m": {
+     "sec": 80.42
+    },
+    "s12q": {
+     "sec": 30.67
+    },
+    "s13m": {
+     "sec": 53.33
+    },
+    "s13q": {
+     "sec": 28.27
+    },
+    "s14m": {
+     "sec": 51.34
+    },
+    "s14q": {
+     "sec": 43.8
+    },
+    "s15m": {
+     "sec": 42.17
+    },
+    "s15q": {
+     "sec": 35.83
+    },
+    "s16m": {
+     "sec": 45.48
+    },
+    "s16q": {
+     "sec": 35.69
+    },
+    "s17q": {
+     "sec": 22.8
+    },
+    "s18m": {
+     "sec": 51.24
+    },
+    "s18q": {
+     "sec": 26.26
+    },
+    "s19m": {
+     "sec": 30.02
+    },
+    "s19q": {
+     "sec": 20.95
+    },
+    "s20m": {
+     "sec": 59.42
+    },
+    "s20q": {
+     "sec": 33.02
+    },
+    "s21q": {
+     "sec": 45.43
+    },
+    "s22m": {
+     "sec": 50.45
+    },
+    "s22q": {
+     "sec": 32.5
+    },
+    "s23m": {
+     "sec": 43.27
+    },
+    "s23q": {
+     "sec": 23.86
+    },
+    "s24m": {
+     "sec": 34.73
+    },
+    "s24q": {
+     "sec": 24.91
+    },
+    "s25m": {
+     "sec": 24.79
+    },
+    "s25q": {
+     "sec": 38.62
+    },
+    "s26m": {
+     "sec": 46.13
+    },
+    "s26q": {
+     "sec": 29.74
+    },
+    "s27m": {
+     "sec": 52.75
+    },
+    "s27q": {
+     "sec": 23.78
+    },
+    "s28m": {
+     "sec": 34.1
+    },
+    "s28q": {
+     "sec": 23.74
+    },
+    "s29q": {
+     "sec": 26.76
+    },
+    "s30m": {
+     "sec": 68.93
+    },
+    "s30q": {
+     "sec": 28.18
+    },
+    "s31m": {
+     "sec": 19.54
+    },
+    "s31q": {
+     "sec": 31.34
+    },
+    "s32m": {
+     "sec": 47.09
+    },
+    "s32q": {
+     "sec": 24.62
+    },
+    "s33m": {
+     "sec": 28.63
+    },
+    "s33q": {
+     "sec": 25.49
+    },
+    "s34q": {
+     "sec": 26.3
+    },
+    "s35m": {
+     "sec": 34.92
+    },
+    "s35q": {
+     "sec": 25.8
+    },
+    "s36m": {
+     "sec": 46.3
+    },
+    "s36q": {
+     "sec": 24.46
+    },
+    "s37q": {
+     "sec": 31.7
+    },
+    "s38m": {
+     "sec": 32.9
+    },
+    "s38q": {
+     "sec": 30.34
+    },
+    "s39m": {
+     "sec": 48.1
+    },
+    "s39q": {
+     "sec": 27.41
+    },
+    "s40q": {
+     "sec": 33.02
+    },
+    "s41q": {
+     "sec": 35.26
+    },
+    "s42m": {
+     "sec": 68.9
+    },
+    "s42q": {
+     "sec": 32.14
+    },
+    "s43m": {
+     "sec": 66.05
+    },
     "s43q": {
-     "sec": 33.98
+     "sec": 28.27
     },
     "s44m": {
-     "sec": 32.54
+     "sec": 47.62
     },
     "s44q": {
-     "sec": 22.94
-    },
-    "s45m": {
-     "sec": 28.73
+     "sec": 33.62
     },
     "s45q": {
-     "sec": 22.82
+     "sec": 36.31
     },
     "s46m": {
-     "sec": 23.57
+     "sec": 37.03
     },
     "s46q": {
-     "sec": 24.29
+     "sec": 35.71
     },
     "s47q": {
-     "sec": 24.17
+     "sec": 33.98
     },
     "s48m": {
-     "sec": 43.7
+     "sec": 59.78
     },
     "s48q": {
+     "sec": 39.17
+    },
+    "s49m": {
+     "sec": 32.54
+    },
+    "s49q": {
+     "sec": 22.94
+    },
+    "s50m": {
+     "sec": 28.73
+    },
+    "s50q": {
+     "sec": 22.82
+    },
+    "s51m": {
+     "sec": 23.57
+    },
+    "s51q": {
+     "sec": 24.29
+    },
+    "s52q": {
+     "sec": 24.17
+    },
+    "s53m": {
+     "sec": 43.7
+    },
+    "s53q": {
      "sec": 33.1
     }
    },
@@ -374,19 +401,17 @@
     {
      "id": "s05",
      "topic": "israel",
-     "rank": 11,
-     "title": "Israel's defense minister takes over settlement policy from Smotrich's office",
-     "tags": [
-      "israeli politics"
-     ],
+     "rank": 9,
+     "title": "Israeli strikes kill at least fourteen in Gaza on New Year's Day",
+     "tags": [],
      "q": "s05q",
      "m": "s05m"
     },
     {
      "id": "s06",
      "topic": "israel",
-     "rank": 15,
-     "title": "Eisenkot calls twenty twenty-seven \"the year of healing\"",
+     "rank": 12,
+     "title": "Israel's defense minister takes over settlement policy from Smotrich's office",
      "tags": [
       "israeli politics"
      ],
@@ -396,8 +421,8 @@
     {
      "id": "s07",
      "topic": "israel",
-     "rank": 20,
-     "title": "A Haredi party is set to get its first-ever full minister",
+     "rank": 17,
+     "title": "Eisenkot calls twenty twenty-seven \"the year of healing\"",
      "tags": [
       "israeli politics"
      ],
@@ -407,30 +432,30 @@
     {
      "id": "s08",
      "topic": "israel",
-     "rank": 47,
-     "title": "Lapid tells a consul not to help lawmakers' visits without approval",
+     "rank": 22,
+     "title": "A Haredi party is set to get its first-ever full minister",
      "tags": [
       "israeli politics"
      ],
      "q": "s08q",
-     "m": null
+     "m": "s08m"
     },
     {
      "id": "s09",
-     "topic": "world",
-     "rank": 1,
-     "title": "Trump says he hasn't decided on new strikes on Iran",
+     "topic": "israel",
+     "rank": 52,
+     "title": "Lapid tells a consul not to help lawmakers' visits without approval",
      "tags": [
-      "us politics"
+      "israeli politics"
      ],
      "q": "s09q",
-     "m": "s09m"
+     "m": null
     },
     {
      "id": "s10",
      "topic": "world",
-     "rank": 2,
-     "title": "Cuba puts troops on Havana's streets as the US threatens \"overwhelming force\"",
+     "rank": 1,
+     "title": "Trump says he hasn't decided on new strikes on Iran",
      "tags": [
       "us politics"
      ],
@@ -440,17 +465,19 @@
     {
      "id": "s11",
      "topic": "world",
-     "rank": 6,
-     "title": "The UN peacekeeping mission in Lebanon reaches its end date",
-     "tags": [],
+     "rank": 2,
+     "title": "Cuba puts troops on Havana's streets as the US threatens \"overwhelming force\"",
+     "tags": [
+      "us politics"
+     ],
      "q": "s11q",
      "m": "s11m"
     },
     {
      "id": "s12",
      "topic": "world",
-     "rank": 10,
-     "title": "Saudi strikes kill twelve in Yemen, and a tanker is hit at a Saudi port",
+     "rank": 6,
+     "title": "The UN peacekeeping mission in Lebanon reaches its end date",
      "tags": [],
      "q": "s12q",
      "m": "s12m"
@@ -458,8 +485,8 @@
     {
      "id": "s13",
      "topic": "world",
-     "rank": 21,
-     "title": "The world welcomes twenty twenty-seven, under heavy security",
+     "rank": 11,
+     "title": "Saudi strikes kill twelve in Yemen, and a tanker is hit at a Saudi port",
      "tags": [],
      "q": "s13q",
      "m": "s13m"
@@ -467,321 +494,368 @@
     {
      "id": "s14",
      "topic": "world",
-     "rank": 38,
-     "title": "Syria says Israeli forces killed one person in a village in the south",
-     "tags": [],
+     "rank": 13,
+     "title": "Update: Raúl Castro breaks his silence after the US strike on Havana",
+     "tags": [
+      "us politics"
+     ],
      "q": "s14q",
-     "m": null
+     "m": "s14m"
     },
     {
      "id": "s15",
-     "topic": "newyork",
-     "rank": 14,
-     "title": "New York City and State put almost two million dollars into fighting ICE detentions",
+     "topic": "world",
+     "rank": 23,
+     "title": "The world welcomes twenty twenty-seven, under heavy security",
      "tags": [],
      "q": "s15q",
      "m": "s15m"
     },
     {
      "id": "s16",
-     "topic": "newyork",
-     "rank": 26,
-     "title": "Mamdani's first year in office was run on video",
+     "topic": "world",
+     "rank": 31,
+     "title": "Pope Leo opens twenty twenty-seven with a warning about the \"worship of power\"",
      "tags": [],
      "q": "s16q",
      "m": "s16m"
     },
     {
      "id": "s17",
-     "topic": "newyork",
-     "rank": 27,
-     "title": "From the Knicks' title to a record nurses' strike: New York's biggest stories of twenty twenty-six",
+     "topic": "world",
+     "rank": 42,
+     "title": "Syria says Israeli forces killed one person in a village in the south",
      "tags": [],
      "q": "s17q",
-     "m": "s17m"
+     "m": null
     },
     {
      "id": "s18",
-     "topic": "jewish",
-     "rank": 17,
-     "title": "Anti-Jewish crimes hit records at many British police forces",
+     "topic": "newyork",
+     "rank": 16,
+     "title": "New York City and State put almost two million dollars into fighting ICE detentions",
      "tags": [],
      "q": "s18q",
      "m": "s18m"
     },
     {
      "id": "s19",
-     "topic": "jewish",
-     "rank": 22,
-     "title": "US Jewish leaders see no real improvement on antisemitism, despite lower FBI numbers",
+     "topic": "newyork",
+     "rank": 28,
+     "title": "Mamdani's first year in office was run on video",
      "tags": [],
      "q": "s19q",
      "m": "s19m"
     },
     {
      "id": "s20",
-     "topic": "jewish",
-     "rank": 24,
-     "title": "Sylvan Adams runs to lead the World Jewish Congress",
+     "topic": "newyork",
+     "rank": 29,
+     "title": "From the Knicks' title to a record nurses' strike: New York's biggest stories of twenty twenty-six",
      "tags": [],
      "q": "s20q",
      "m": "s20m"
     },
     {
      "id": "s21",
-     "topic": "jewish",
-     "rank": 29,
-     "title": "Palermo is set to get its first synagogue in more than five hundred years",
-     "tags": [
-      "judaism"
-     ],
+     "topic": "newyork",
+     "rank": 34,
+     "title": "About a million people ring in twenty twenty-seven in Times Square",
+     "tags": [],
      "q": "s21q",
-     "m": "s21m"
+     "m": null
     },
     {
      "id": "s22",
-     "topic": "tech",
-     "rank": 16,
-     "title": "Almost one hundred ninety new American unicorns were born in twenty twenty-six",
+     "topic": "jewish",
+     "rank": 19,
+     "title": "Anti-Jewish crimes hit records at many British police forces",
      "tags": [],
      "q": "s22q",
      "m": "s22m"
     },
     {
      "id": "s23",
-     "topic": "tech",
-     "rank": 18,
-     "title": "AI is getting cheaper to use and more expensive to build",
+     "topic": "jewish",
+     "rank": 24,
+     "title": "US Jewish leaders see no real improvement on antisemitism, despite lower FBI numbers",
      "tags": [],
      "q": "s23q",
      "m": "s23m"
     },
     {
      "id": "s24",
-     "topic": "tech",
-     "rank": 23,
-     "title": "Oracle reportedly borrows up to sixteen billion dollars for OpenAI's own chips",
+     "topic": "jewish",
+     "rank": 26,
+     "title": "Sylvan Adams runs to lead the World Jewish Congress",
      "tags": [],
      "q": "s24q",
      "m": "s24m"
     },
     {
      "id": "s25",
-     "topic": "tech",
-     "rank": 31,
-     "title": "Tesla's robotaxis have passed twenty million self-driving miles, Tesla says",
-     "tags": [],
+     "topic": "jewish",
+     "rank": 32,
+     "title": "Palermo is set to get its first synagogue in more than five hundred years",
+     "tags": [
+      "judaism"
+     ],
      "q": "s25q",
-     "m": null
+     "m": "s25m"
     },
     {
      "id": "s26",
-     "topic": "business",
-     "rank": 12,
-     "title": "Carrefour's French owners threaten to cut off its Israeli franchise",
+     "topic": "tech",
+     "rank": 18,
+     "title": "Almost one hundred ninety new American unicorns were born in twenty twenty-six",
      "tags": [],
      "q": "s26q",
      "m": "s26m"
     },
     {
      "id": "s27",
-     "topic": "business",
-     "rank": 32,
-     "title": "InterContinental Hotels buys Plum Guide and moves into luxury home rentals",
+     "topic": "tech",
+     "rank": 20,
+     "title": "AI is getting cheaper to use and more expensive to build",
      "tags": [],
      "q": "s27q",
      "m": "s27m"
     },
     {
      "id": "s28",
-     "topic": "entertainment",
-     "rank": 13,
-     "title": "Netflix's Christmas football game breaks an all-time record",
+     "topic": "tech",
+     "rank": 25,
+     "title": "Oracle reportedly borrows up to sixteen billion dollars for OpenAI's own chips",
      "tags": [],
      "q": "s28q",
      "m": "s28m"
     },
     {
      "id": "s29",
-     "topic": "entertainment",
-     "rank": 25,
-     "title": "A record fifty-five performances for New Year's Rockin' Eve",
+     "topic": "tech",
+     "rank": 35,
+     "title": "Tesla's robotaxis have passed twenty million self-driving miles, Tesla says",
      "tags": [],
      "q": "s29q",
-     "m": "s29m"
-    },
-    {
-     "id": "s30",
-     "topic": "entertainment",
-     "rank": 37,
-     "title": "Brad Bird's animated noir \"Ray Gunn\" climbs the Netflix chart",
-     "tags": [],
-     "q": "s30q",
      "m": null
     },
     {
+     "id": "s30",
+     "topic": "business",
+     "rank": 14,
+     "title": "Carrefour's French owners threaten to cut off its Israeli franchise",
+     "tags": [],
+     "q": "s30q",
+     "m": "s30m"
+    },
+    {
      "id": "s31",
-     "topic": "entertainment",
-     "rank": 48,
-     "title": "Nikki Glaser hosts the Golden Globes again, with \"The Odyssey\" leading the nominations",
+     "topic": "business",
+     "rank": 36,
+     "title": "InterContinental Hotels buys Plum Guide and moves into luxury home rentals",
      "tags": [],
      "q": "s31q",
      "m": "s31m"
     },
     {
      "id": "s32",
-     "topic": "fashion",
-     "rank": 46,
-     "title": "Rihanna and her daughter Rocki star in Dior's new Lady Dior campaign",
+     "topic": "entertainment",
+     "rank": 15,
+     "title": "Netflix's Christmas football game breaks an all-time record",
      "tags": [],
      "q": "s32q",
      "m": "s32m"
     },
     {
      "id": "s33",
-     "topic": "fashion",
-     "rank": 33,
-     "title": "Deep-pleated \"big fold\" trousers are Europe's fastest-growing trend",
+     "topic": "entertainment",
+     "rank": 27,
+     "title": "A record fifty-five performances for New Year's Rockin' Eve",
      "tags": [],
      "q": "s33q",
-     "m": null
+     "m": "s33m"
     },
     {
      "id": "s34",
-     "topic": "art",
-     "rank": 30,
-     "title": "The art market's forecast for twenty twenty-seven: \"more of the same, but a bit worse\"",
+     "topic": "entertainment",
+     "rank": 41,
+     "title": "Brad Bird's animated noir \"Ray Gunn\" climbs the Netflix chart",
      "tags": [],
      "q": "s34q",
-     "m": "s34m"
+     "m": null
     },
     {
      "id": "s35",
-     "topic": "travel",
-     "rank": 28,
-     "title": "Tighter rules on power banks in flights start today",
+     "topic": "entertainment",
+     "rank": 53,
+     "title": "Nikki Glaser hosts the Golden Globes again, with \"The Odyssey\" leading the nominations",
      "tags": [],
      "q": "s35q",
      "m": "s35m"
     },
     {
      "id": "s36",
-     "topic": "travel",
-     "rank": 36,
-     "title": "Sri Lanka breaks its all-time tourism record",
+     "topic": "fashion",
+     "rank": 51,
+     "title": "Rihanna and her daughter Rocki star in Dior's new Lady Dior campaign",
      "tags": [],
      "q": "s36q",
-     "m": null
+     "m": "s36m"
     },
     {
      "id": "s37",
-     "topic": "wellness",
-     "rank": 35,
-     "title": "A good night's sleep may do more for tomorrow's steps than motivation",
+     "topic": "fashion",
+     "rank": 37,
+     "title": "Deep-pleated \"big fold\" trousers are Europe's fastest-growing trend",
      "tags": [],
      "q": "s37q",
      "m": null
     },
     {
      "id": "s38",
-     "topic": "cyber",
-     "rank": 5,
-     "title": "CrowdStrike's stock soared one hundred thirty-two percent in a year of big buying",
+     "topic": "art",
+     "rank": 33,
+     "title": "The art market's forecast for twenty twenty-seven: \"more of the same, but a bit worse\"",
      "tags": [],
      "q": "s38q",
      "m": "s38m"
     },
     {
      "id": "s39",
-     "topic": "cyber",
-     "rank": 9,
-     "title": "Israeli cyber startups raised five point one billion dollars in twenty twenty-six",
+     "topic": "travel",
+     "rank": 30,
+     "title": "Tighter rules on power banks in flights start today",
      "tags": [],
      "q": "s39q",
      "m": "s39m"
     },
     {
      "id": "s40",
-     "topic": "cyber",
-     "rank": 19,
-     "title": "With RSAC three months away, cyber marketers are already booking meetings",
+     "topic": "travel",
+     "rank": 40,
+     "title": "Sri Lanka breaks its all-time tourism record",
      "tags": [],
      "q": "s40q",
-     "m": "s40m"
+     "m": null
     },
     {
      "id": "s41",
-     "topic": "cyber",
-     "rank": 34,
-     "title": "Cyber companies to watch: CrowdStrike, Glow and Cyera",
+     "topic": "wellness",
+     "rank": 39,
+     "title": "A good night's sleep may do more for tomorrow's steps than motivation",
      "tags": [],
      "q": "s41q",
      "m": null
     },
     {
      "id": "s42",
-     "topic": "uspolitics",
-     "rank": 39,
-     "title": "Al Green files impeachment articles over the Cuba strike as his last act in Congress",
+     "topic": "cyber",
+     "rank": 5,
+     "title": "CrowdStrike's stock soared one hundred thirty-two percent in a year of big buying",
      "tags": [],
      "q": "s42q",
      "m": "s42m"
     },
     {
      "id": "s43",
-     "topic": "uspolitics",
-     "rank": 40,
-     "title": "A new Congress begins Sunday, with Democrats in charge of the House",
+     "topic": "cyber",
+     "rank": 10,
+     "title": "Israeli cyber startups raised five point one billion dollars in twenty twenty-six",
      "tags": [],
      "q": "s43q",
-     "m": null
+     "m": "s43m"
     },
     {
      "id": "s44",
-     "topic": "nhl",
-     "rank": 41,
-     "title": "Utah wins the Winter Classic in the final minute",
+     "topic": "cyber",
+     "rank": 21,
+     "title": "With RSAC three months away, cyber marketers are already booking meetings",
      "tags": [],
      "q": "s44q",
      "m": "s44m"
     },
     {
      "id": "s45",
-     "topic": "nhl",
-     "rank": 42,
-     "title": "The Lightning suspend Nikita Kucherov until he's traded",
+     "topic": "cyber",
+     "rank": 38,
+     "title": "Cyber companies to watch: CrowdStrike, Glow and Cyera",
      "tags": [],
      "q": "s45q",
-     "m": "s45m"
+     "m": null
     },
     {
      "id": "s46",
-     "topic": "nhl",
-     "rank": 43,
-     "title": "The Capitals crush the Blue Jackets eight to three",
+     "topic": "uspolitics",
+     "rank": 44,
+     "title": "Al Green files impeachment articles over the Cuba strike as his last act in Congress",
      "tags": [],
      "q": "s46q",
      "m": "s46m"
     },
     {
      "id": "s47",
-     "topic": "nhl",
-     "rank": 44,
-     "title": "Senators and Hurricanes win on New Year's Eve",
+     "topic": "uspolitics",
+     "rank": 45,
+     "title": "A new Congress begins Sunday, with Democrats in charge of the House",
      "tags": [],
      "q": "s47q",
      "m": null
     },
     {
      "id": "s48",
+     "topic": "nhl",
+     "rank": 43,
+     "title": "The Rangers rally past Dallas for a fourth straight win",
+     "tags": [],
+     "q": "s48q",
+     "m": "s48m"
+    },
+    {
+     "id": "s49",
+     "topic": "nhl",
+     "rank": 46,
+     "title": "Utah wins the Winter Classic in the final minute",
+     "tags": [],
+     "q": "s49q",
+     "m": "s49m"
+    },
+    {
+     "id": "s50",
+     "topic": "nhl",
+     "rank": 47,
+     "title": "The Lightning suspend Nikita Kucherov until he's traded",
+     "tags": [],
+     "q": "s50q",
+     "m": "s50m"
+    },
+    {
+     "id": "s51",
+     "topic": "nhl",
+     "rank": 48,
+     "title": "The Capitals crush the Blue Jackets eight to three",
+     "tags": [],
+     "q": "s51q",
+     "m": "s51m"
+    },
+    {
+     "id": "s52",
+     "topic": "nhl",
+     "rank": 49,
+     "title": "Senators and Hurricanes win on New Year's Eve",
+     "tags": [],
+     "q": "s52q",
+     "m": null
+    },
+    {
+     "id": "s53",
      "topic": "judaism",
-     "rank": 45,
+     "rank": 50,
      "title": "This Shabbat blesses the new Hebrew month of Shevat",
      "tags": [
       "judaism"
      ],
-     "q": "s48q",
-     "m": "s48m"
+     "q": "s53q",
+     "m": "s53m"
     }
    ]
   },
