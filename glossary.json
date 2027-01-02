@@ -116,8 +116,8 @@
   },
   "Visa Waiver Program": {
     "explanation": "lets Israelis visit the US without a visa",
-    "count": 1,
-    "last_used": "2026-10-08"
+    "count": 2,
+    "last_used": "2027-01-02"
   },
   "enrichment": {
     "explanation": "turning uranium into nuclear fuel or bomb material",
@@ -2676,8 +2676,8 @@
   },
   "Fortune Cyber 60": {
     "explanation": "Fortune's annual ranking of promising venture-backed cyber companies",
-    "count": 1,
-    "last_used": "2026-11-04"
+    "count": 2,
+    "last_used": "2027-01-02"
   },
   "endpoint": {
     "explanation": "employees' laptops and devices",
@@ -3311,8 +3311,8 @@
   },
   "Supreme National Security Council": {
     "explanation": "Iran's top body setting defense and security policy",
-    "count": 2,
-    "last_used": "2026-11-12"
+    "count": 3,
+    "last_used": "2027-01-02"
   },
   "Iron Gate": {
     "explanation": "US task force blocking smuggling over Iran's land borders",
@@ -3376,8 +3376,8 @@
   },
   "Rosh Chodesh": {
     "explanation": "the start of a Hebrew month",
-    "count": 2,
-    "last_used": "2027-01-01"
+    "count": 3,
+    "last_used": "2027-01-02"
   },
   "guardian agent": {
     "explanation": "an AI agent that polices another AI agent",
@@ -5441,8 +5441,8 @@
   },
   "Cecil B. DeMille Award": {
     "explanation": "the Golden Globes' lifetime achievement prize",
-    "count": 1,
-    "last_used": "2026-12-08"
+    "count": 2,
+    "last_used": "2027-01-02"
   },
   "Crown corporation": {
     "explanation": "a company owned by the Canadian government",
@@ -5676,8 +5676,8 @@
   },
   "war powers resolution": {
     "explanation": "vote demanding the president stop fighting without Congress's approval",
-    "count": 2,
-    "last_used": "2026-12-28"
+    "count": 3,
+    "last_used": "2027-01-02"
   },
   "prisoner exchange": {
     "explanation": "a swap of captured soldiers",
@@ -6531,8 +6531,8 @@
   },
   "regime change": {
     "explanation": "replacing a country's government",
-    "count": 1,
-    "last_used": "2026-12-22"
+    "count": 2,
+    "last_used": "2027-01-02"
   },
   "weather waiver": {
     "explanation": "lets you change flights free during storms",
@@ -7006,8 +7006,8 @@
   },
   "ballistic missile": {
     "explanation": "fast rocket flying a high arc, hard to stop",
-    "count": 2,
-    "last_used": "2026-12-30"
+    "count": 3,
+    "last_used": "2027-01-02"
   },
   "NYPD": {
     "explanation": "New York Police Department",
@@ -7146,13 +7146,13 @@
   },
   "humanoid robot": {
     "explanation": "robot built in a human shape",
-    "count": 1,
-    "last_used": "2026-12-28"
+    "count": 2,
+    "last_used": "2027-01-02"
   },
   "CES": {
     "explanation": "giant tech trade show in Las Vegas",
-    "count": 1,
-    "last_used": "2026-12-28"
+    "count": 2,
+    "last_used": "2027-01-02"
   },
   "credit default swap": {
     "explanation": "insurance that pays out if a borrower defaults",
@@ -7226,8 +7226,8 @@
   },
   "Medicaid": {
     "explanation": "US government health program for low-income Americans",
-    "count": 2,
-    "last_used": "2026-12-29"
+    "count": 3,
+    "last_used": "2027-01-02"
   },
   "press secretary": {
     "explanation": "official who speaks for the president to reporters",
@@ -7471,8 +7471,8 @@
   },
   "prisoners of war": {
     "explanation": "soldiers captured by the enemy",
-    "count": 1,
-    "last_used": "2026-12-31"
+    "count": 2,
+    "last_used": "2027-01-02"
   },
   "Orthodox Christmas": {
     "explanation": "Christmas celebrated in January by Orthodox Christians",
@@ -7771,8 +7771,8 @@
   },
   "Home Front Command": {
     "explanation": "army unit that protects civilians in wartime",
-    "count": 1,
-    "last_used": "2027-01-01"
+    "count": 2,
+    "last_used": "2027-01-02"
   },
   "Iron Dome": {
     "explanation": "Israel's system for shooting down short-range rockets",
@@ -7891,8 +7891,8 @@
   },
   "home-and-home": {
     "explanation": "two games in a row, one in each team's building",
-    "count": 1,
-    "last_used": "2027-01-01"
+    "count": 2,
+    "last_used": "2027-01-02"
   },
   "Shabbat": {
     "explanation": "the Jewish day of rest",
@@ -7903,5 +7903,85 @@
     "explanation": "main House committee that investigates the government",
     "count": 1,
     "last_used": "2027-01-01"
+  },
+  "B-1 bomber": {
+    "explanation": "long-range heavy bomber",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "Communist Control Act": {
+    "explanation": "Cold War law against communist groups",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "Paid Family Leave": {
+    "explanation": "state program paying you while caring for family",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "evangelicals": {
+    "explanation": "large group of conservative Protestant Christians",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "RAISE Act": {
+    "explanation": "New York's AI safety law for the biggest developers",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "algorithmic feed": {
+    "explanation": "endless stream of posts picked by the app",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "mergers and acquisitions": {
+    "explanation": "companies buying or combining with each other",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "cross-border deal": {
+    "explanation": "buyer and target in different countries",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "moat": {
+    "explanation": "advantage that is hard to copy or replace",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "SMART goals": {
+    "explanation": "specific, measurable, time-limited goals",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "International Date Line": {
+    "explanation": "Pacific line where the calendar jumps a day",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "retroactive coverage": {
+    "explanation": "insurance paying for care just before signing up",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "Rashi": {
+    "explanation": "great eleventh-century French Torah commentator",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "non-conventional weapons": {
+    "explanation": "chemical or biological arms",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "Critics Choice Awards": {
+    "explanation": "awards voted on by film and TV critics",
+    "count": 1,
+    "last_used": "2027-01-02"
+  },
+  "GBU-43": {
+    "explanation": "largest non-nuclear US bomb, the \"Mother of All Bombs\"",
+    "count": 1,
+    "last_used": "2027-01-02"
   }
 }
