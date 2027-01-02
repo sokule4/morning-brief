@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2027-01-02",
-   "hash": "b984778d944c",
+   "hash": "3a8c7f5c8e77",
    "title": "Israel and the US strike Iran, and Iran fires back",
    "clips": {
     "bridge": {
@@ -81,225 +81,261 @@
      "sec": 45.48
     },
     "s03m": {
-     "sec": 40.37
+     "sec": 57.72
     },
     "s03q": {
-     "sec": 27.02
+     "sec": 45.67
     },
     "s04m": {
-     "sec": 37.56
+     "sec": 40.37
     },
     "s04q": {
-     "sec": 34.8
+     "sec": 27.02
     },
     "s05m": {
-     "sec": 41.23
+     "sec": 37.56
     },
     "s05q": {
-     "sec": 31.3
+     "sec": 34.8
     },
     "s06m": {
-     "sec": 52.25
+     "sec": 62.18
     },
     "s06q": {
-     "sec": 27.77
+     "sec": 41.38
     },
     "s07m": {
-     "sec": 57.74
+     "sec": 41.23
     },
     "s07q": {
-     "sec": 35.26
+     "sec": 31.3
     },
     "s08m": {
-     "sec": 40.92
+     "sec": 52.25
     },
     "s08q": {
-     "sec": 22.37
+     "sec": 27.77
     },
     "s09m": {
-     "sec": 38.09
+     "sec": 57.74
     },
     "s09q": {
-     "sec": 32.95
+     "sec": 35.26
     },
     "s10m": {
-     "sec": 50.16
+     "sec": 40.92
     },
     "s10q": {
-     "sec": 26.64
+     "sec": 22.37
     },
     "s11m": {
-     "sec": 48.43
+     "sec": 38.09
     },
     "s11q": {
-     "sec": 28.97
+     "sec": 32.95
+    },
+    "s12m": {
+     "sec": 57.24
     },
     "s12q": {
-     "sec": 30.34
+     "sec": 38.78
+    },
+    "s13m": {
+     "sec": 55.13
     },
     "s13q": {
-     "sec": 34.32
+     "sec": 36.94
     },
     "s14m": {
-     "sec": 39.67
+     "sec": 50.16
     },
     "s14q": {
-     "sec": 32.81
+     "sec": 26.64
     },
     "s15m": {
-     "sec": 37.01
+     "sec": 43.82
     },
     "s15q": {
-     "sec": 38.14
+     "sec": 28.32
+    },
+    "s16m": {
+     "sec": 48.43
     },
     "s16q": {
-     "sec": 28.82
+     "sec": 28.97
     },
     "s17q": {
-     "sec": 34.08
-    },
-    "s18m": {
-     "sec": 37.85
+     "sec": 30.34
     },
     "s18q": {
-     "sec": 29.42
+     "sec": 34.32
     },
     "s19m": {
-     "sec": 63.5
+     "sec": 39.67
     },
     "s19q": {
-     "sec": 31.87
+     "sec": 32.81
     },
     "s20m": {
-     "sec": 40.58
+     "sec": 37.01
     },
     "s20q": {
-     "sec": 31.85
+     "sec": 38.14
     },
     "s21q": {
-     "sec": 38.81
-    },
-    "s22m": {
-     "sec": 52.03
+     "sec": 28.82
     },
     "s22q": {
-     "sec": 32.23
+     "sec": 34.08
     },
     "s23m": {
-     "sec": 46.06
+     "sec": 37.85
     },
     "s23q": {
-     "sec": 27.1
+     "sec": 29.42
     },
     "s24m": {
-     "sec": 74.38
+     "sec": 63.5
     },
     "s24q": {
-     "sec": 37.18
+     "sec": 31.87
     },
     "s25m": {
-     "sec": 42.94
+     "sec": 40.58
     },
     "s25q": {
-     "sec": 30.6
+     "sec": 31.85
     },
     "s26q": {
-     "sec": 35.45
+     "sec": 38.81
     },
     "s27m": {
-     "sec": 46.37
+     "sec": 52.03
     },
     "s27q": {
-     "sec": 31.44
+     "sec": 32.23
     },
     "s28m": {
-     "sec": 23.93
+     "sec": 46.06
     },
     "s28q": {
-     "sec": 25.49
+     "sec": 27.1
     },
     "s29m": {
-     "sec": 36.43
+     "sec": 74.38
     },
     "s29q": {
-     "sec": 26.98
+     "sec": 37.18
     },
     "s30m": {
-     "sec": 53.21
+     "sec": 42.94
     },
     "s30q": {
-     "sec": 38.71
-    },
-    "s31m": {
-     "sec": 37.61
+     "sec": 30.6
     },
     "s31q": {
-     "sec": 41.14
+     "sec": 35.45
     },
     "s32m": {
-     "sec": 41.74
+     "sec": 46.37
     },
     "s32q": {
-     "sec": 46.42
+     "sec": 31.44
     },
     "s33m": {
-     "sec": 41.18
+     "sec": 23.93
     },
     "s33q": {
-     "sec": 33.38
+     "sec": 25.49
     },
     "s34m": {
-     "sec": 47.81
+     "sec": 36.43
     },
     "s34q": {
-     "sec": 37.8
+     "sec": 26.98
     },
     "s35m": {
-     "sec": 64.49
+     "sec": 53.21
     },
     "s35q": {
-     "sec": 31.99
+     "sec": 38.71
     },
     "s36m": {
-     "sec": 38.23
+     "sec": 37.61
     },
     "s36q": {
-     "sec": 30.24
+     "sec": 41.14
+    },
+    "s37m": {
+     "sec": 41.74
     },
     "s37q": {
-     "sec": 33.96
+     "sec": 46.42
     },
     "s38m": {
-     "sec": 44.74
+     "sec": 45.14
     },
     "s38q": {
-     "sec": 30.19
+     "sec": 31.82
+    },
+    "s39m": {
+     "sec": 41.18
     },
     "s39q": {
-     "sec": 35.52
+     "sec": 33.38
     },
     "s40m": {
-     "sec": 27.86
+     "sec": 47.81
     },
     "s40q": {
-     "sec": 32.59
+     "sec": 37.8
+    },
+    "s41m": {
+     "sec": 64.22
     },
     "s41q": {
-     "sec": 30.46
+     "sec": 31.99
+    },
+    "s42m": {
+     "sec": 38.23
     },
     "s42q": {
-     "sec": 26.81
+     "sec": 30.24
     },
     "s43q": {
-     "sec": 25.92
+     "sec": 33.96
+    },
+    "s44m": {
+     "sec": 44.74
     },
     "s44q": {
-     "sec": 22.2
-    },
-    "s45m": {
-     "sec": 36.67
+     "sec": 30.19
     },
     "s45q": {
+     "sec": 35.52
+    },
+    "s46m": {
+     "sec": 27.86
+    },
+    "s46q": {
+     "sec": 32.59
+    },
+    "s47q": {
+     "sec": 30.46
+    },
+    "s48q": {
+     "sec": 26.81
+    },
+    "s49q": {
+     "sec": 25.92
+    },
+    "s50q": {
+     "sec": 22.2
+    },
+    "s51m": {
+     "sec": 36.67
+    },
+    "s51q": {
      "sec": 29.47
     }
    },
@@ -330,8 +366,8 @@
     {
      "id": "s03",
      "topic": "israel",
-     "rank": 6,
-     "title": "Lapid says Israel doesn't want to open more fronts",
+     "rank": 4,
+     "title": "Update: Iran keeps firing, and a man is seriously hurt in East Jerusalem",
      "tags": [
       "israeli politics"
      ],
@@ -341,17 +377,19 @@
     {
      "id": "s04",
      "topic": "israel",
-     "rank": 11,
-     "title": "Reports say a strike in Mashhad targeted Iran's Supreme Leader",
-     "tags": [],
+     "rank": 8,
+     "title": "Lapid says Israel doesn't want to open more fronts",
+     "tags": [
+      "israeli politics"
+     ],
      "q": "s04q",
      "m": "s04m"
     },
     {
      "id": "s05",
      "topic": "israel",
-     "rank": 25,
-     "title": "Israel's population reaches ten point three seven million",
+     "rank": 15,
+     "title": "Reports say a strike in Mashhad targeted Iran's Supreme Leader",
      "tags": [],
      "q": "s05q",
      "m": "s05m"
@@ -359,32 +397,28 @@
     {
      "id": "s06",
      "topic": "israel",
-     "rank": 26,
-     "title": "A US senator wants Israel suspended from the visa-free travel program",
-     "tags": [
-      "israeli politics",
-      "us politics"
-     ],
+     "rank": 13,
+     "title": "Update: Khamenei's fate is still unknown as Israel confirms it targeted him",
+     "tags": [],
      "q": "s06q",
      "m": "s06m"
     },
     {
      "id": "s07",
-     "topic": "world",
-     "rank": 2,
-     "title": "Trump lists his reasons for striking Iran",
-     "tags": [
-      "us politics"
-     ],
+     "topic": "israel",
+     "rank": 31,
+     "title": "Israel's population reaches ten point three seven million",
+     "tags": [],
      "q": "s07q",
      "m": "s07m"
     },
     {
      "id": "s08",
-     "topic": "world",
-     "rank": 4,
-     "title": "Democratic leaders vow to push to end the war with Iran",
+     "topic": "israel",
+     "rank": 32,
+     "title": "A US senator wants Israel suspended from the visa-free travel program",
      "tags": [
+      "israeli politics",
       "us politics"
      ],
      "q": "s08q",
@@ -393,17 +427,19 @@
     {
      "id": "s09",
      "topic": "world",
-     "rank": 5,
-     "title": "Iran warns of an \"unprecedented global economic crisis\"",
-     "tags": [],
+     "rank": 2,
+     "title": "Trump lists his reasons for striking Iran",
+     "tags": [
+      "us politics"
+     ],
      "q": "s09q",
      "m": "s09m"
     },
     {
      "id": "s10",
      "topic": "world",
-     "rank": 7,
-     "title": "Cuba says it's ready for \"serious\" talks after the US strike",
+     "rank": 5,
+     "title": "Democratic leaders vow to push to end the war with Iran",
      "tags": [
       "us politics"
      ],
@@ -413,8 +449,8 @@
     {
      "id": "s11",
      "topic": "world",
-     "rank": 8,
-     "title": "Russia and Ukraine trade blame over their New Year truce",
+     "rank": 7,
+     "title": "Iran warns of an \"unprecedented global economic crisis\"",
      "tags": [],
      "q": "s11q",
      "m": "s11m"
@@ -422,26 +458,26 @@
     {
      "id": "s12",
      "topic": "world",
-     "rank": 27,
-     "title": "Iran's foreign minister says Iran is \"more ready than at any other time\" for war",
+     "rank": 6,
+     "title": "Iran strikes back at seven countries, and a man is killed in Dubai",
      "tags": [],
      "q": "s12q",
-     "m": null
+     "m": "s12m"
     },
     {
      "id": "s13",
      "topic": "world",
-     "rank": 28,
-     "title": "Saudi Arabia and Yemen's Houthis trade new strikes",
+     "rank": 11,
+     "title": "Iran threatens tankers at the Gulf's oil terminals",
      "tags": [],
      "q": "s13q",
-     "m": null
+     "m": "s13m"
     },
     {
      "id": "s14",
      "topic": "world",
-     "rank": 41,
-     "title": "The US reportedly drops its biggest non-nuclear bomb on an Iranian base",
+     "rank": 9,
+     "title": "Cuba says it's ready for \"serious\" talks after the US strike",
      "tags": [
       "us politics"
      ],
@@ -450,290 +486,346 @@
     },
     {
      "id": "s15",
-     "topic": "newyork",
-     "rank": 13,
-     "title": "New York's new laws for twenty twenty-seven: leave, gas alarms and inhalers",
+     "topic": "world",
+     "rank": 18,
+     "title": "Lebanon's president warns against being dragged into the Iran war",
      "tags": [],
      "q": "s15q",
      "m": "s15m"
     },
     {
      "id": "s16",
-     "topic": "newyork",
-     "rank": 16,
-     "title": "Crossing the Hudson gets more expensive on Sunday",
+     "topic": "world",
+     "rank": 10,
+     "title": "Russia and Ukraine trade blame over their New Year truce",
      "tags": [],
      "q": "s16q",
-     "m": null
+     "m": "s16m"
     },
     {
      "id": "s17",
-     "topic": "newyork",
-     "rank": 39,
-     "title": "Mayor Mamdani gets two cats after months of allergy shots",
+     "topic": "world",
+     "rank": 33,
+     "title": "Iran's foreign minister says Iran is \"more ready than at any other time\" for war",
      "tags": [],
      "q": "s17q",
      "m": null
     },
     {
      "id": "s18",
-     "topic": "newyork",
-     "rank": 45,
-     "title": "New Medicaid work rules start in New York",
-     "tags": [
-      "us politics"
-     ],
+     "topic": "world",
+     "rank": 34,
+     "title": "Saudi Arabia and Yemen's Houthis trade new strikes",
+     "tags": [],
      "q": "s18q",
-     "m": "s18m"
+     "m": null
     },
     {
      "id": "s19",
-     "topic": "jewish",
-     "rank": 30,
-     "title": "Evangelical leaders say their support for Israel doesn't depend on Netanyahu",
+     "topic": "world",
+     "rank": 47,
+     "title": "The US reportedly drops its biggest non-nuclear bomb on an Iranian base",
      "tags": [
-      "israeli politics"
+      "us politics"
      ],
      "q": "s19q",
      "m": "s19m"
     },
     {
      "id": "s20",
-     "topic": "jewish",
-     "rank": 37,
-     "title": "Antisemitic incidents rose almost twenty-five percent worldwide last year, a watchdog says",
+     "topic": "newyork",
+     "rank": 17,
+     "title": "New York's new laws for twenty twenty-seven: leave, gas alarms and inhalers",
      "tags": [],
      "q": "s20q",
      "m": "s20m"
     },
     {
      "id": "s21",
-     "topic": "jewish",
-     "rank": 38,
-     "title": "Israel's foreign minister Lapid will speak at a Manhattan synagogue",
-     "tags": [
-      "israeli politics"
-     ],
+     "topic": "newyork",
+     "rank": 21,
+     "title": "Crossing the Hudson gets more expensive on Sunday",
+     "tags": [],
      "q": "s21q",
      "m": null
     },
     {
      "id": "s22",
-     "topic": "tech",
-     "rank": 10,
-     "title": "New York's big AI safety law takes effect",
+     "topic": "newyork",
+     "rank": 45,
+     "title": "Mayor Mamdani gets two cats after months of allergy shots",
      "tags": [],
      "q": "s22q",
-     "m": "s22m"
+     "m": null
     },
     {
      "id": "s23",
-     "topic": "tech",
-     "rank": 29,
-     "title": "An Israeli investor warns of startups that rise to a hundred million dollars and crash",
-     "tags": [],
+     "topic": "newyork",
+     "rank": 51,
+     "title": "New Medicaid work rules start in New York",
+     "tags": [
+      "us politics"
+     ],
      "q": "s23q",
      "m": "s23m"
     },
     {
      "id": "s24",
-     "topic": "tech",
-     "rank": 43,
-     "title": "CES opens next week, and AI's hunger for memory chips will make gadgets pricier",
-     "tags": [],
+     "topic": "jewish",
+     "rank": 36,
+     "title": "Evangelical leaders say their support for Israel doesn't depend on Netanyahu",
+     "tags": [
+      "israeli politics"
+     ],
      "q": "s24q",
      "m": "s24m"
     },
     {
      "id": "s25",
-     "topic": "business",
-     "rank": 14,
-     "title": "Deal-making hit five trillion dollars last year, and bankers expect more",
+     "topic": "jewish",
+     "rank": 43,
+     "title": "Antisemitic incidents rose almost twenty-five percent worldwide last year, a watchdog says",
      "tags": [],
      "q": "s25q",
      "m": "s25m"
     },
     {
      "id": "s26",
-     "topic": "business",
+     "topic": "jewish",
      "rank": 44,
-     "title": "Sony skips CES, with no new console and pricier chips",
-     "tags": [],
+     "title": "Israel's foreign minister Lapid will speak at a Manhattan synagogue",
+     "tags": [
+      "israeli politics"
+     ],
      "q": "s26q",
      "m": null
     },
     {
      "id": "s27",
-     "topic": "entertainment",
-     "rank": 9,
-     "title": "\"Avengers: Doomsday\" passes seven hundred million dollars in North America",
+     "topic": "tech",
+     "rank": 14,
+     "title": "New York's big AI safety law takes effect",
      "tags": [],
      "q": "s27q",
      "m": "s27m"
     },
     {
      "id": "s28",
-     "topic": "entertainment",
-     "rank": 15,
-     "title": "Andy Cohen is engaged, and proposed with a watch",
+     "topic": "tech",
+     "rank": 35,
+     "title": "An Israeli investor warns of startups that rise to a hundred million dollars and crash",
      "tags": [],
      "q": "s28q",
      "m": "s28m"
     },
     {
      "id": "s29",
-     "topic": "entertainment",
-     "rank": 17,
-     "title": "Awards season starts Sunday with the Critics Choice Awards",
+     "topic": "tech",
+     "rank": 49,
+     "title": "CES opens next week, and AI's hunger for memory chips will make gadgets pricier",
      "tags": [],
      "q": "s29q",
      "m": "s29m"
     },
     {
      "id": "s30",
-     "topic": "fashion",
-     "rank": 42,
-     "title": "Hermès and Versace lead January's big designer debuts in Paris",
+     "topic": "business",
+     "rank": 19,
+     "title": "Deal-making hit five trillion dollars last year, and bankers expect more",
      "tags": [],
      "q": "s30q",
      "m": "s30m"
     },
     {
      "id": "s31",
-     "topic": "art",
-     "rank": 40,
-     "title": "The art shows to plan a trip around in twenty twenty-seven",
+     "topic": "business",
+     "rank": 50,
+     "title": "Sony skips CES, with no new console and pricier chips",
      "tags": [],
      "q": "s31q",
-     "m": "s31m"
+     "m": null
     },
     {
      "id": "s32",
-     "topic": "travel",
-     "rank": 32,
-     "title": "Dozens of flights took off in twenty twenty-seven and landed in twenty twenty-six",
+     "topic": "entertainment",
+     "rank": 12,
+     "title": "\"Avengers: Doomsday\" passes seven hundred million dollars in North America",
      "tags": [],
      "q": "s32q",
      "m": "s32m"
     },
     {
      "id": "s33",
-     "topic": "wellness",
-     "rank": 33,
-     "title": "Most people kept their resolutions for a year, a Swedish study finds",
+     "topic": "entertainment",
+     "rank": 20,
+     "title": "Andy Cohen is engaged, and proposed with a watch",
      "tags": [],
      "q": "s33q",
      "m": "s33m"
     },
     {
      "id": "s34",
-     "topic": "cyber",
-     "rank": 12,
-     "title": "Irregular raises two hundred million dollars to stress-test AI models",
+     "topic": "entertainment",
+     "rank": 22,
+     "title": "Awards season starts Sunday with the Critics Choice Awards",
      "tags": [],
      "q": "s34q",
      "m": "s34m"
     },
     {
      "id": "s35",
-     "topic": "cyber",
-     "rank": 18,
-     "title": "Almost half of Fortune's top cyber startups were founded by Israelis",
+     "topic": "fashion",
+     "rank": 48,
+     "title": "Hermès and Versace lead January's big designer debuts in Paris",
      "tags": [],
      "q": "s35q",
      "m": "s35m"
     },
     {
      "id": "s36",
-     "topic": "cyber",
-     "rank": 19,
-     "title": "Bankers say cybersecurity will lead the deal-making in twenty twenty-seven",
+     "topic": "art",
+     "rank": 46,
+     "title": "The art shows to plan a trip around in twenty twenty-seven",
      "tags": [],
      "q": "s36q",
      "m": "s36m"
     },
     {
      "id": "s37",
-     "topic": "cyber",
-     "rank": 31,
-     "title": "Yext and UPS name new security chiefs",
+     "topic": "travel",
+     "rank": 38,
+     "title": "Dozens of flights took off in twenty twenty-seven and landed in twenty twenty-six",
      "tags": [],
      "q": "s37q",
-     "m": null
+     "m": "s37m"
     },
     {
      "id": "s38",
-     "topic": "cyber",
-     "rank": 20,
-     "title": "Why \"best of\" lists are a marketing weapon for cyber startups",
+     "topic": "travel",
+     "rank": 25,
+     "title": "Gulf flights are disrupted as Iran's attacks close airspace",
      "tags": [],
      "q": "s38q",
      "m": "s38m"
     },
     {
      "id": "s39",
-     "topic": "cyber",
-     "rank": 21,
-     "title": "Cyber companies to watch: Corma Labs, Neo and Act Security",
+     "topic": "wellness",
+     "rank": 39,
+     "title": "Most people kept their resolutions for a year, a Swedish study finds",
      "tags": [],
      "q": "s39q",
-     "m": null
+     "m": "s39m"
     },
     {
      "id": "s40",
-     "topic": "uspolitics",
-     "rank": 22,
-     "title": "US intelligence briefs Congress on Cuba, without proof of an imminent attack",
+     "topic": "cyber",
+     "rank": 16,
+     "title": "Irregular raises two hundred million dollars to stress-test AI models",
      "tags": [],
      "q": "s40q",
      "m": "s40m"
     },
     {
      "id": "s41",
-     "topic": "nhl",
+     "topic": "cyber",
      "rank": 23,
-     "title": "The Rangers go for a fifth straight win on Sunday",
+     "title": "Almost half of Fortune's top cyber startups were founded by Israelis",
      "tags": [],
      "q": "s41q",
-     "m": null
+     "m": "s41m"
     },
     {
      "id": "s42",
-     "topic": "nhl",
-     "rank": 34,
-     "title": "Stamkos wins it in a shootout as Nashville beats Florida",
+     "topic": "cyber",
+     "rank": 24,
+     "title": "Bankers say cybersecurity will lead the deal-making in twenty twenty-seven",
      "tags": [],
      "q": "s42q",
-     "m": null
+     "m": "s42m"
     },
     {
      "id": "s43",
-     "topic": "nhl",
-     "rank": 35,
-     "title": "Patrick Kane scores in his return as Chicago beats Boston",
+     "topic": "cyber",
+     "rank": 37,
+     "title": "Yext and UPS name new security chiefs",
      "tags": [],
      "q": "s43q",
      "m": null
     },
     {
      "id": "s44",
-     "topic": "nhl",
-     "rank": 36,
-     "title": "Minnesota, Anaheim and Philadelphia also win on New Year's Day",
+     "topic": "cyber",
+     "rank": 26,
+     "title": "Why \"best of\" lists are a marketing weapon for cyber startups",
      "tags": [],
      "q": "s44q",
-     "m": null
+     "m": "s44m"
     },
     {
      "id": "s45",
+     "topic": "cyber",
+     "rank": 27,
+     "title": "Cyber companies to watch: Corma Labs, Neo and Act Security",
+     "tags": [],
+     "q": "s45q",
+     "m": null
+    },
+    {
+     "id": "s46",
+     "topic": "uspolitics",
+     "rank": 28,
+     "title": "US intelligence briefs Congress on Cuba, without proof of an imminent attack",
+     "tags": [],
+     "q": "s46q",
+     "m": "s46m"
+    },
+    {
+     "id": "s47",
+     "topic": "nhl",
+     "rank": 29,
+     "title": "The Rangers go for a fifth straight win on Sunday",
+     "tags": [],
+     "q": "s47q",
+     "m": null
+    },
+    {
+     "id": "s48",
+     "topic": "nhl",
+     "rank": 40,
+     "title": "Stamkos wins it in a shootout as Nashville beats Florida",
+     "tags": [],
+     "q": "s48q",
+     "m": null
+    },
+    {
+     "id": "s49",
+     "topic": "nhl",
+     "rank": 41,
+     "title": "Patrick Kane scores in his return as Chicago beats Boston",
+     "tags": [],
+     "q": "s49q",
+     "m": null
+    },
+    {
+     "id": "s50",
+     "topic": "nhl",
+     "rank": 42,
+     "title": "Minnesota, Anaheim and Philadelphia also win on New Year's Day",
+     "tags": [],
+     "q": "s50q",
+     "m": null
+    },
+    {
+     "id": "s51",
      "topic": "judaism",
-     "rank": 24,
+     "rank": 30,
      "title": "Next week's Torah portion, Va'era, and a people too tired to listen",
      "tags": [
       "judaism"
      ],
-     "q": "s45q",
-     "m": "s45m"
+     "q": "s51q",
+     "m": "s51m"
     }
    ]
   },
