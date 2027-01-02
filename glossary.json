@@ -127,7 +127,7 @@
   "Strait of Hormuz": {
     "explanation": "narrow Gulf waterway a fifth of world oil passes",
     "count": 13,
-    "last_used": "2027-01-01"
+    "last_used": "2027-01-02"
   },
   "midterms": {
     "explanation": "US congressional elections halfway through a president's term",
@@ -182,7 +182,7 @@
   "Magen David Adom": {
     "explanation": "Israel's ambulance service",
     "count": 3,
-    "last_used": "2026-12-31"
+    "last_used": "2027-01-02"
   },
   "state comptroller": {
     "explanation": "official watchdog who audits the government",
@@ -447,7 +447,7 @@
   "Hezbollah": {
     "explanation": "Iran-backed armed group in Lebanon",
     "count": 3,
-    "last_used": "2026-10-20"
+    "last_used": "2027-01-02"
   },
   "RSF": {
     "explanation": "Rapid Support Forces, Sudan's paramilitary group",
@@ -652,7 +652,7 @@
   "Revolutionary Guard": {
     "explanation": "Iran's elite military force",
     "count": 9,
-    "last_used": "2026-12-28"
+    "last_used": "2027-01-02"
   },
   "submunition": {
     "explanation": "small bomblet scattered by a cluster rocket",
@@ -2377,7 +2377,7 @@
   "supreme leader": {
     "explanation": "Iran's top authority",
     "count": 3,
-    "last_used": "2026-11-27"
+    "last_used": "2027-01-02"
   },
   "fatwa": {
     "explanation": "a binding religious ruling",
@@ -7771,7 +7771,7 @@
   },
   "Home Front Command": {
     "explanation": "army unit that protects civilians in wartime",
-    "count": 2,
+    "count": 3,
     "last_used": "2027-01-02"
   },
   "Iron Dome": {
